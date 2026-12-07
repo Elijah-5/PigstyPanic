@@ -1,10 +1,10 @@
 # Pigsty Panic
 
-使用 Unreal Engine **5.2.1** 制作的单人农场塔防游戏，主要开发平台为 **macOS Apple Silicon**。操控小猪建造防御、种植和收集玉米，抵御沿固定路线推进的敌人；包含分支升级、首领机制、独立存档和实时战斗统计。
+A single-player 3D farm tower defense game built with **Unreal Engine 5.2.1**, developed primarily for **macOS Apple Silicon**. Control a pig, collect corn, construct defenses, and protect the pigsty from waves of human invaders. The game includes branching upgrades, boss abilities, separate save slots, and live combat statistics.
 
-## 运行与构建
+## Build and Run
 
-需要安装 UE 5.2 和 Xcode；引擎默认位置为 `/Users/Shared/Epic Games/UE_5.2`，其他位置可通过 `UE_ROOT` 指定。
+Install Unreal Engine 5.2, Xcode, and Python 3. The tools expect the engine at `/Users/Shared/Epic Games/UE_5.2`; set `UE_ROOT` to use another installation path.
 
 ```sh
 git clone https://github.com/Elijah-5/PigstyPanic.git
@@ -13,52 +13,72 @@ python3 Scripts/build_macos.py
 python3 Scripts/play.py
 ```
 
-也可打开 `PigstyPanic.uproject` 并点击 Play。默认地图为 `/Game/Maps/Farm`，场景和游戏对象在运行时生成。首次打开 C++ 工程时，请允许 UE 编译模块。
+You can also open `PigstyPanic.uproject` and use Play in the editor. Allow Unreal to compile project modules when prompted. The default map is `/Game/Maps/Farm`; the farm and gameplay objects are created at runtime.
 
 ```sh
-# 本地 Mac 应用打包
+# Package a local Mac application
 python3 Scripts/package_macos.py
-# 规则与队列检查；结果写入 Saved/Validation
+# Run targeted rules and queue checks
 python3 Scripts/validate_project.py frontend-rules queue
 ```
 
-已有本地可玩应用位于 `Build/PigstyPanic.app`；安装包和编译产物不包含在 Git 中。构建工具使用临时宿主工程及进程内 Xcode 版本兼容层，具体见 `Scripts/ue_tools.py`。
+The packaging script writes `Build/Mac/PigstyPanic.app`. Packaged applications and build outputs are excluded from Git. Build compatibility helpers are in [Scripts/ue_tools.py](Scripts/ue_tools.py).
 
-## 操作
+## Controls
 
-| 操作 | 按键 |
+| Action | Input |
 |---|---|
-| 移动 | WASD / 方向键 |
-| 拉近／拉远 | 鼠标滚轮 |
-| 选择七种防御 | 1–7 |
-| 放置／取消建造 | 鼠标左键／右键 |
-| 选择已建建筑 | 退出建造后左键 |
-| 升级 | E 或升级按钮 |
-| 开始下一波 | 空格 |
-| 选中后暂停特写／返回 | F |
-| 实时战斗统计 | Tab |
-| 暂停／继续 | Esc |
+| Move | WASD / arrow keys |
+| Zoom | Mouse wheel |
+| Select a defense | 1–7 |
+| Place / cancel construction | Left / right mouse button |
+| Select a built defense | Left-click outside construction mode |
+| Upgrade | E or the upgrade button |
+| Start the next wave | Space |
+| Enter / leave inspection | F with a selected object |
+| Toggle combat statistics | Tab |
+| Pause / resume | Esc |
 
-干草墙放在道路上，其余防御放在路外。靠近掉落玉米即可拾取；建造与升级需要接近目标。详情面板和图鉴显示当前数值与完整机制。
+Place hay barricades on the road and other defenses off the road. Walk near dropped corn to collect it. Construction and upgrades require proximity; details panels and catalogs show the current mechanics and values.
 
-## 项目文件
+## AI-Generated and AI-Assisted Assets
 
-| 目录 | 内容 |
+Coding AI: **Codex**. Images: **OpenAI built-in imagegen**. Models and textures: **Meshy**, operated by the author using AI reference images and low-poly/texture-generation features.
+
+| Asset category | Tool | Repository location |
+|---|---|---|
+| 22 model designs and texture sets | Meshy | Imported [models](Content/Pigsty/Models/), [accessories](Content/Pigsty/Accessories/), and [source records](SourceArt/Incoming/) |
+| 28 UI source images, including one superseded atlas | OpenAI imagegen | [Images and prompts](SourceArt/UI/); [UE imports](Content/Pigsty/UI/) |
+| 12 effect textures | OpenAI imagegen | [Images and prompts](SourceArt/FX/); [UE effects](Content/Pigsty/FX/); [evolution assets](Content/Pigsty/Evolution/) |
+| 73 concept/reference images | OpenAI imagegen | **Prompts and provenance only:** [model references](SourceArt/Meshy/), [accessory references](SourceArt/Accessories/), and [upgrade concepts](SourceArt/Concepts/). Original PNGs are local-only. |
+| Saboteur texture correction | OpenAI imagegen + Codex | [Prompt and provenance](SourceArt/Derived/18_saboteur/); [imported textures](Content/Pigsty/Models/18_saboteur/). Repair-source PNG is local-only. |
+| 14 procedural geometry designs | Codex-authored scripts | [OBJ sources](SourceArt/Handcrafted/), [additional sources](SourceArt/Derived/), and [generation scripts](Scripts/); imported in [accessories](Content/Pigsty/Accessories/), [effects](Content/Pigsty/FX/), and [evolution](Content/Pigsty/Evolution/) |
+| Three vector symbol sheets and a rendered portrait | Codex + Blender | [SVG sheets, portrait, and source records](SourceArt/UI/) |
+| 30 procedurally synthesized audio files | Codex-authored Python | [Source WAVs](SourceArt/Audio/); [UE audio](Content/Pigsty/Audio/); [synthesis script](Scripts/synthesize_audio.py) |
+| Code, materials, and analysis tools | Codex | [Gameplay source](Plugins/PigstyGameplay/Source/PigstyGameplay/), [project targets](Source/), [scripts](Scripts/), and [materials](Content/Pigsty/Materials/) |
+
+See the [AI asset index](Docs/AI/AI_GENERATED_ASSETS.md) for individual model locations, additional scripts, and attribution. Counts include labelled historical source versions; they do not represent generation attempts or atlas cells.
+
+Supplied Meshy/Mixamo-labelled animation exports were integrated with Codex assistance; their original motions are not claimed as LLM-generated. Audio was synthesized without external samples. Engine shapes, fonts, and engine resources retain their own provenance. Meshy exports are not labelled CC0.
+
+## Repository Layout
+
+| Directory | Contents |
 |---|---|
-| `Content/` | 完整 UE 地图、导入模型、动画、材质、UI、音效、平衡资产及初始存档 |
-| `Plugins/PigstyGameplay/Source/` | 游戏逻辑、界面、特效与原生检查场景 |
-| `Source/`、`Config/` | 构建目标、引擎设置、平衡配置及路线历史 |
-| `Scripts/` | 编译、打包、验证、分析及素材处理工具 |
-| `SourceArt/` | 轻量数据、提示词、来源记录、程序几何及 UI／特效／音频源文件 |
-| `Docs/` | 架构、玩法、美术台账、开发记录与分析报告 |
+| [Content/](Content/) | Imported UE maps, models, animations, materials, UI, audio, balance assets, and save seed |
+| [Plugins/PigstyGameplay/Source/](Plugins/PigstyGameplay/Source/) | Gameplay, interface, effects, and native validation scenarios |
+| [Source/](Source/) and [Config/](Config/) | Build targets, engine settings, balance configuration, and route history |
+| [Scripts/](Scripts/) | Build, packaging, validation, analysis, and asset-processing tools |
+| [SourceArt/](SourceArt/) | Lightweight data, prompts, provenance, procedural geometry, and retained UI/effect/audio sources |
+| [Docs/](Docs/) | Architecture, gameplay, asset records, development history, and analysis reports |
 
-仓库保留运行与构建所需的已导入资源。大型 Blender／FBX 原文件、模型原贴图、概念图、预览截图、原始审计轨迹、构建缓存和备份留在本地，并通过 `.gitignore` 排除；聊天原始记录也不提交。重新导入模型或运行依赖原始美术文件的工具时，需要补齐对应的本地 `SourceArt` 文件。历史报告中的截图与原始轨迹链接也需要本地材料。
+The repository includes the imported assets needed to build and run the game. Large Blender/FBX originals, model source textures, concept images, preview captures, raw audit traces, caches, backups, and raw chat exports remain local and are excluded by [.gitignore](.gitignore). Reimporting original models or running tools that require those files needs the corresponding local source library. Some historical report links also require these local files.
 
-## 开发资料
+## Documentation
 
-- [架构](Docs/ARCHITECTURE.md)、[关卡与玩法记录](Docs/CAMPAIGN.md)
-- [素材台账](Docs/ASSETS.md)、[开发日志](Docs/AI/DEVELOPMENT_LOG.md)
-- [战斗统计](Docs/COMBAT_STATISTICS.md)、[平衡工具](Docs/BALANCE_TOOL.md)
-- [验证记录](Docs/Validation/README.md)、[文件整理说明](Docs/Workspace/README.md)
+- [Architecture](Docs/ARCHITECTURE.md) and [campaign history](Docs/CAMPAIGN.md)
+- [AI asset index](Docs/AI/AI_GENERATED_ASSETS.md), [asset ledger](Docs/ASSETS.md), and [development log](Docs/AI/DEVELOPMENT_LOG.md)
+- [Combat statistics](Docs/COMBAT_STATISTICS.md) and [balance tools](Docs/BALANCE_TOOL.md)
+- [Validation records](Docs/Validation/README.md) and [workspace organization](Docs/Workspace/README.md)
 
-历史验证对应各自版本，不代表当前版本已重新完成全部关卡、分辨率与性能测试。模型素材由用户提供，不声明为 CC0；生成插画保留提示词和来源记录，音频由项目脚本原创合成。
+Historical validation applies to its recorded revision. It does not establish that the current game has been fully retested across every level, resolution, or long-session performance case.
