@@ -1,0 +1,15 @@
+{
+	"scenario": "campaign",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 174.44163513183594,
+	"wave": 5,
+	"defeated": 56,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"real budget and real projectiles complete this independent level"
+	],
+	"failures": []
+}

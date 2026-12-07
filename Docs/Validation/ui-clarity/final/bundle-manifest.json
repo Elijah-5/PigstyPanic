@@ -1,0 +1,1818 @@
+{
+  "Contents/Info.plist": {
+    "sha256": "6727739de2686144be09a4f322b127ff948453f81e4a050487ab8132e9e1f12d",
+    "mode": 420
+  },
+  "Contents/MacOS/PigstyPanic": {
+    "sha256": "9a4f86265ba7d89ba962e28e730fca644e3b8978aa0f8cdb3f98d440a0338f78",
+    "mode": 493
+  },
+  "Contents/PkgInfo": {
+    "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+    "mode": 420
+  },
+  "Contents/Resources/PigstyPanic.icns": {
+    "sha256": "efea696a9933b4fe22401507be2d2e8d0c18c481c805bf4fe087d838b77bd48a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/Intel/TBB/Mac/libtbb.dylib": {
+    "sha256": "2725befe8e0851c4fcd422bdea8c2df72dcb08ac8882ad95fbc02eb86da5ab80",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/Intel/TBB/Mac/libtbbmalloc.dylib": {
+    "sha256": "8e0ed83bbaf2de7c31cf85fb6cb54ddf4f127b69a2eaef27ebb1af7a5d4260fb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/README.md": {
+    "sha256": "090de77b2ebc918281b24ad73648d33d5cab8cada01a349600b98ee1357c1e28",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/disney_brdf_2012.mtlx": {
+    "sha256": "fb4ad3056da82161a36b8f341d1258a74d28416ca749c5b73ca39cd1404c807b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/disney_brdf_2015.mtlx": {
+    "sha256": "ca2b5000f4df51ed873a3e09f92d4297a970daabbf3acd9032260915eab21103",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/gltf_pbr.mtlx": {
+    "sha256": "bda8102232a96568978d2a528c89c0b4443588a88a298c9db907981c55a5591b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_add.mtlx": {
+    "sha256": "e2e7b2355af23b3811141ebde38eae7e0b99fc79f8396985d62402f0d9a916a3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_conductor.mtlx": {
+    "sha256": "1c98d27ba0d1e7b282e91bdfc0922b23bdce9d60eb6cc8db00f01809baeeafac",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_dielectric.mtlx": {
+    "sha256": "c32b81e4194dbb933764a3668f19543bd6d5c6a426a25aca5554d4ce2cdda6e5",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_diffuse.mtlx": {
+    "sha256": "01b284869e8ae22df7e6eb0386fe0259ffa7ee339878205b9acf4dbb0d9a9637",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_emission.mtlx": {
+    "sha256": "8ac3a46d004e1aa19973d4f037046918fe3084cf61ac7db68e532c08a9e5b9bb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_layer.mtlx": {
+    "sha256": "aad5249f83c1ad5eb2ee8b8641524c65bda214fcc74560457d073c8aef848c3c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_mix.mtlx": {
+    "sha256": "b46c9107bbd29a7b79cc72984321d7c548c6c125c00db784270ed73129decffe",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_sheen.mtlx": {
+    "sha256": "16903875d3e99d206a356b34e09652d3194e00f081a94d3af0963acbffb1ab18",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_sss.mtlx": {
+    "sha256": "395f6e1db6fb9b27a485561cd1c31c2bcd83cf1147fcdc77e043de35859635fa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/lama/lama_translucent.mtlx": {
+    "sha256": "ae1666c4b3733d2acee9488762928bea7d3f00669538631d15010c4948f18e60",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/standard_surface.mtlx": {
+    "sha256": "07d24f1a2e32f1b01264b6cb5b83572fb3f07cefc5370bde91a2f50a4dc5739f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/translation/standard_surface_to_usd.mtlx": {
+    "sha256": "417a59a92ca7cbce7969abcfe329dbacbc46956122ce94668f349650def6e229",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/bxdf/usd_preview_surface.mtlx": {
+    "sha256": "7e6f9f1a3d825f6def88a6e43ca95058bc1b973baabaad6cca03e7c56ee4e362",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/lights/genglsl/lights_genglsl_impl.mtlx": {
+    "sha256": "b2c7e72945c883f48392cf60effd2ee55ede139cea137996ed484ca22c7cda73",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/lights/genglsl/mx_directional_light.glsl": {
+    "sha256": "7173423a256b038597e65880e470655412c21cdf51ae5523b387004eebc65b49",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/lights/genglsl/mx_point_light.glsl": {
+    "sha256": "9302fbac8bfa161ca1ecd08c6e8f65ea74fa5e8c0521828e89ea5ad40fc9b886",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/lights/genglsl/mx_spot_light.glsl": {
+    "sha256": "89dbfa651a42b50c29daa2bd4a6cac4ae77c6b6b365c1aee9a6c880988a58f89",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/lights/lights_defs.mtlx": {
+    "sha256": "80fac64d3b204dfb00722b2a6b2320d35738f9d6798a94af94ab012e01cdc2cd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/cm.mdl": {
+    "sha256": "1b836011e57b9026c9c8643314d3de9890eae3e04a4ce35abf4ff8a4467fb8d6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/core.mdl": {
+    "sha256": "f3ae62d35b309e092bb8b83c653e142430b42d0106796263fae72117417e2ed8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/hsv.mdl": {
+    "sha256": "55fa6b256294a77d7a5a597b03c2ad16c8cdbda898c524d2a4873441bb186ff6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/noise.mdl": {
+    "sha256": "9a6f93c460a53eab7a30182a3c9d98d91151d50cb4a682c003770c291cc13d7b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/pbrlib.mdl": {
+    "sha256": "b18fd44066d1843fa086f062b560b542a9e40d4e006b2e579438905ef6140c05",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/sampling.mdl": {
+    "sha256": "ade83eb17901e7338b2973932ff4925fbc92765e779e04a047b6f9d280af05d3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/stdlib.mdl": {
+    "sha256": "8f60a27d9ddd0adf76e9003f95896f728180b5a02885723483db248d1e2cb5c5",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/mdl/materialx/swizzle.mdl": {
+    "sha256": "b1432b29c1083d65ccb383cff1c78d6dfbf2217030adb20fb603c2b22bf610be",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_environment_fis.glsl": {
+    "sha256": "08c4f322c4248fb8194ec3163c81333ac965d3b488f45530e8c426a39ee200f8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_environment_none.glsl": {
+    "sha256": "c4bb6aaf4d21dd5f1bcc39dc9a53ce7dad102089df20b9449612be32dafdccd8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_environment_prefilter.glsl": {
+    "sha256": "3165ddb99417090215c72aed274fc2c71aa69a1b4c2900bf840ea522fc5e6a1b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_microfacet.glsl": {
+    "sha256": "65b1fba161f8a246ee40330476142bbdb45c39cd75e41147aafdc009bfeabfc6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_microfacet_diffuse.glsl": {
+    "sha256": "4a78e068e822338e00c86716c1d880485f2c445ab98fa4444b2fa3ed826a2725",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_microfacet_sheen.glsl": {
+    "sha256": "7e9aba852f4afbb3d2769df919ea6621434b5c802b3952286dda967551d2f4bf",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_microfacet_specular.glsl": {
+    "sha256": "5288d79c7fc525757657022652aeccde833ca9eb4c1ccf0ca4714c7e1b572198",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_shadow.glsl": {
+    "sha256": "08dec3017552f7e53feefa098b3e914fad588fe8d1d4d3ab2186e5ea30244093",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_table.glsl": {
+    "sha256": "c2f6a16040a4ac49b457ca64ee669a128b11126cf7468b2f2561f76d4bdfb8ea",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_transmission_opacity.glsl": {
+    "sha256": "bdc6610a685a25aa2f22b9d4d30b630de0d7298775043ecdae58952438ea69c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/lib/mx_transmission_refract.glsl": {
+    "sha256": "23d3fe7dd2a57fb3327e2fb35c3e9c76cfec779bc45d40b37c10e7dbf6e8163d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_add_edf.glsl": {
+    "sha256": "cb2d680bddaf52cb601dffcf42a3c0c8f29d091cbe7deece6ede20d16c38f6de",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_anisotropic_vdf.glsl": {
+    "sha256": "181f793f81637d817b08599a9ae1053e9dff9bb137ee5c4fbf70d11b170105df",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_artistic_ior.glsl": {
+    "sha256": "02d412d88c80b47af3a23b793303e94a0cefec2149ca79f25f87d1433ccdebf3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_burley_diffuse_bsdf.glsl": {
+    "sha256": "f1920aae90430d4356a47dfd6c5a4e0757da126c63e75ac87e69c990ac6be5d9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_conductor_bsdf.glsl": {
+    "sha256": "72dd47db1514a03fa4cbd3b6b8f80a1f19296704c5b917eb7b747d932463f6d1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_dielectric_bsdf.glsl": {
+    "sha256": "2d7850a776f57715fa13928e7bdcacb965b2d19f8cc0ebe9d2eeb0f84fe70d82",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_displacement_float.glsl": {
+    "sha256": "b3def716823a93f5d6c36b92ae0ea2737a2729c7777daefe0f7577e65ff61938",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_displacement_vector3.glsl": {
+    "sha256": "3ce9389e63acbdc483de3f3107c683ba5dc5c6a4a97d6d27cdf4d40026482ac0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_generalized_schlick_bsdf.glsl": {
+    "sha256": "2130bc3b033e0646c69898ed971c031049755f873914b4f831a0e2f04a477e1f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_oren_nayar_diffuse_bsdf.glsl": {
+    "sha256": "74cb84278120ebbd94a28991a5026806d929154ec326fca265cf62c63941147e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_roughness_anisotropy.glsl": {
+    "sha256": "3f0044ed81ef9e29e678c736600536c55a49d8b8b8ba38947c17eb2c9af54a89",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_roughness_dual.glsl": {
+    "sha256": "47bc7d99c69efcbb6aafb5bb238510935848278025c73c2d89454a7f4c35664f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_sheen_bsdf.glsl": {
+    "sha256": "26b6c89e147ac89fca4b80cbfce75d3d31a94a9d8614aa05d75005a74f7a7631",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_subsurface_bsdf.glsl": {
+    "sha256": "cdb9d68af9a17a0394e8d5dd563bc34d6a3b1d9e0038bbe18dd8d7c5250947c9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_translucent_bsdf.glsl": {
+    "sha256": "cfc5a2099a248bf1a437d0d4d9060e09a166103c0749730df5bb100b45ad2ca6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/mx_uniform_edf.glsl": {
+    "sha256": "ca24f0ba00560c4a506a00cab63af0359b991419d79da1e536244325f46f2525",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genglsl/pbrlib_genglsl_impl.mtlx": {
+    "sha256": "9503ad75d8fb9bca5dc2aeebd622f1950137272c5f7df1f16321df77eb2df365",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genmdl/pbrlib_genmdl_impl.mtlx": {
+    "sha256": "5c4b5370632b5502dc520a648d55454239e6ac270a820d7b2ebe89eda5912bcb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/lib/mx_microfacet.osl": {
+    "sha256": "4c25d5c1daa06e963f2fc175da9fe3c30b0e3c50c4dc1e4393d4df01d676e31f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/lib/mx_microfacet_sheen.osl": {
+    "sha256": "ec8d24700d5793b1c80b4377cd3d059773f6194fdc9e883f5c94284ca24af2fd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/lib/mx_microfacet_specular.osl": {
+    "sha256": "c8bcdc2e3a7619b7eaffc9327ff3947bed54073673f6160da68e5c6df9763faa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_anisotropic_vdf.osl": {
+    "sha256": "ab27b16adc84de11b28b7689459f0bd349ed5c29e43747abdad50a8af05e4b77",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_artistic_ior.osl": {
+    "sha256": "f8c4c5383ba912e1dfc890b2a2eba44b7dcfd01acbc349631aea223e698d7731",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_burley_diffuse_bsdf.osl": {
+    "sha256": "91e0cf9b7219835acb6dbccec916ed104f978b1b242b6c20b51fecd81c6e37d9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_conductor_bsdf.osl": {
+    "sha256": "8ae6ce3bdd87fcd503f625acb16db0710e02bd8e635232e04346ceceb6d331f4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_dielectric_bsdf.osl": {
+    "sha256": "91f88cd1d494d180425eae997a64a8c5091ab004d0e75308fe7a119a91c46e44",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_displacement_float.osl": {
+    "sha256": "5801dc518df4a2b3ac4293434e791d5ee26b1ca250e977529dd59458a5928536",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_displacement_vector3.osl": {
+    "sha256": "f3fd9820d949ddd4ea10d119ac82704f32fe4ae7f1317b331b6c64678385b662",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_generalized_schlick_bsdf.osl": {
+    "sha256": "864687a8c93c1f4524b76a91fda8633b21b55a9bc6f0b920237e1be7859b9cd7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_oren_nayar_diffuse_bsdf.osl": {
+    "sha256": "ce96dc2725d5d183efcc5569d594e52572e890dd2b4e04303c20dcbeac1d48e1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_roughness_anisotropy.osl": {
+    "sha256": "9145fb7ede2fc50900b67deb5b0a5a896d77fa04e0c6fe945c73b3a7b793896e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_roughness_dual.osl": {
+    "sha256": "83071a647a3650240cf7d5a0f5e6adca44bb965cd7f078cd6e05703054b2e0ce",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_sheen_bsdf.osl": {
+    "sha256": "889d665358afdb523dd35503048643ced4a41447498f9602685d7d49a9b83333",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_subsurface_bsdf.osl": {
+    "sha256": "601837f5c55dfee6f7021b6df8106ea6748d20b6317e2f38a83da50339ce0081",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_surface.osl": {
+    "sha256": "594a4c0039be9816fcb869cb48c0fc50ff4ba5e7dd70235070491e6cbba04cd3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_translucent_bsdf.osl": {
+    "sha256": "63c043a625a56ab8f9e2a0aadd86631a4437b2abd3162efa1b720da30945e612",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/mx_uniform_edf.inline": {
+    "sha256": "0cf6bb439b739b9077867343723bb910184d770243e95f7256d7e04ed888ec0f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/genosl/pbrlib_genosl_impl.mtlx": {
+    "sha256": "59d0bf357c3ce088aca00db849440bfdc38c183e897528e6247ef2ec56fbcd9a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/pbrlib_defs.mtlx": {
+    "sha256": "df7bdc4349ecc846736c607d4c63ff9dd4ef9d082fbbdd1abeed37fb11540e0c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/pbrlib/pbrlib_ng.mtlx": {
+    "sha256": "822a6d59a811d0c890c42964ada22e1a1a57cb59f6420d52ff4560dec2aad52d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_hsv.glsl": {
+    "sha256": "d2b80bbfe02dfd772b046bb0709384b36273c769b2e7ff47bcbdd32680f28ca0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_math.glsl": {
+    "sha256": "a26e8aa2fa3a92a4c713379be1642dcdb3a790581337df23470df8b560620d19",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_noise.glsl": {
+    "sha256": "d425e71da63bd8d02de2a8cecb12acc2d40133cbca4301ed1a638b8b2f24288f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_sampling.glsl": {
+    "sha256": "e28104e9176dbd0b72c99f79ee6ca2d52c5d65204e227acecbf83ec7f3950673",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_transform_color.glsl": {
+    "sha256": "d329fce446d1558acc03bcd077838c8f2d633d55c65e3a84c1a39c66c7a19101",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_transform_uv.glsl": {
+    "sha256": "024ce28b275063f93703c1ec8d094875d06b8d02f61fa71cb41a9ebc0af50602",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/lib/mx_transform_uv_vflip.glsl": {
+    "sha256": "c82fbc94f12d2f6b672490cc4577dd91007ac1ef4beeb4e145624b20911ed630",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_aastep.glsl": {
+    "sha256": "0e5437b9f71c4343f8727c3defe37427ab234ff86af94ae7fd837656d60d30b9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_absval.inline": {
+    "sha256": "8f3df0914ecf6f75301923d1343afa7c00aac46c90fead76b70b0fbd2b06eaf8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_acos.inline": {
+    "sha256": "adf40552710f80fba4e172d80250c4959af728083688caa046c1abd49739f888",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_add.inline": {
+    "sha256": "d0dfca0603eaa0c752ca4c5fee155f0d7624281eba4cae367b60d1b5db2344e4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_add_surfaceshader.glsl": {
+    "sha256": "a703db0b71a802edad11c730e3f7b11ee1be83f4e59dcc1c4fcd725382e366df",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ap1_to_rec709_color3.glsl": {
+    "sha256": "5e2ed32e24931f3abadac80797bced7070560e68fbdad9e49ad509eef1094ac3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ap1_to_rec709_color4.glsl": {
+    "sha256": "789f6f6e26e02654d09902b662ebbf9487042a23f8bc362288336435232957d8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_asin.inline": {
+    "sha256": "45ed791a3947987baffad4c4422fa0d1188e0441c8aaf2515ffc8fcd158b4166",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_atan2.inline": {
+    "sha256": "80c99b4912f499790274b523a0fb4f3076f720fc46b086a23456308b238b5bac",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_burn_color3.glsl": {
+    "sha256": "2d729bf63b306c167b4edb81b24ed6943d12e9c6caba2fa939387c774af45e18",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_burn_color4.glsl": {
+    "sha256": "95fe2a31b285a0526b91bd2753b43981fb0c1b802a56ad17c57d94c6eb3ec67f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_burn_float.glsl": {
+    "sha256": "44cb7459146ad415835ac8052963a4020507ba99489479672025bbc905983f4b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ceil.inline": {
+    "sha256": "5e0d375f942a154d3324bfec4acd5cf17d316c8c0aeb36301cab4df25eaf6723",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_cellnoise2d_float.glsl": {
+    "sha256": "246bebbe09ab72eaaaa4b51bef245cb2c957f498546b70f43d3feb7852525b8a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_cellnoise3d_float.glsl": {
+    "sha256": "4bcba7ae89bb524e774a1a5ce346334fb8ea7a23ea69f957736d33546916da11",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_clamp.inline": {
+    "sha256": "4a019f403c1bd996e7262dcb939dd8b11f8e79d795e5841379ebce6fc53d469e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_constant.inline": {
+    "sha256": "d5614bd59b29d9c8c5b9b4311aa9a03c800428667ac891b068543f5d94bbca9e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_cos.inline": {
+    "sha256": "879861480dcf01ad6532ff5af31a71147c910024aa06e49f1dbe60717ccf71da",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_crossproduct.inline": {
+    "sha256": "3b3b879c8756d1e791026c0436b37ed645565356b6c429f47316de940108ea76",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_determinant.inline": {
+    "sha256": "ebd050446c658e30e74b61b64d4bda1e67c351ef824fc7b463ebe0bdde3e6d18",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_difference.inline": {
+    "sha256": "4d7478a406bd7cc8ef3b0a7f995ea58ce6db70d03eae7159ca5e07f4015039a8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_disjointover_color4.glsl": {
+    "sha256": "c6625ef34dd2c4ea343f74d244866db4a700047559dfb138cac32b6bead20a99",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_divide.inline": {
+    "sha256": "8f9031c15b108071bab86a1a36c9a4e4aba067cf63d8040b562f912efcb16249",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dodge.inline": {
+    "sha256": "98ee8b4e436039ec1372c573d6e6fbb526087471b78c86bef18fe3a4a302e9cc",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dodge_color3.glsl": {
+    "sha256": "e6c6ab244849973be24ccea4ebb7d9d8578e42ea41003479e987d019b671742b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dodge_color4.glsl": {
+    "sha256": "3e2e51d3bccc96e3681394329607493da49e48db8ee429d7f469adc2f61842f8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dodge_float.glsl": {
+    "sha256": "00fb547d81c55eb0710fea5d803fb3806133e326cca5331a0fb57f07bdcf0449",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dot.inline": {
+    "sha256": "d8cb76cc9094d7d6f531d7d1d787b0402d18967f788d3bc830ec9545b3baa9a0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_dotproduct.inline": {
+    "sha256": "af9e4c702af06e11615c9fdca3fe2dbc1702812095dcf363540f9402d240a3c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_exp.inline": {
+    "sha256": "53dfb9a95e2d9db13f81922356674d288f427ed942a6298073eac52b9eab032e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_floor.inline": {
+    "sha256": "6857e06e71d5aeddf5cffb05de47fadfa21af4865c9b05a55709117178826084",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_fa_vector2.glsl": {
+    "sha256": "e7a13592d94bcae2aefb9a12a6bdf22b27575ea4ba977b322551907250f34ad3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_fa_vector3.glsl": {
+    "sha256": "68fe8ef7a93bdcd615073cc9a7d4b3c7145af7719f331129fd7763544287d131",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_fa_vector4.glsl": {
+    "sha256": "98b67fa961de414098a4db9b26d3752ec37c43558941d2f118afb98b78257fa3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_float.glsl": {
+    "sha256": "c5e08b8dcfbf7b640d32a957d4209de47c494a69e2f0e9ffb6892683f1497314",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_vector2.glsl": {
+    "sha256": "b43419d6e11d21cbc5cbb3dc57c4ea1b64b015ea4d8d0d2fd321327c01322fae",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_vector3.glsl": {
+    "sha256": "838cf371f40782bc8f723a4f9e1c07b4fca68c4dc38675f9f5f4710b0a684490",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_fractal3d_vector4.glsl": {
+    "sha256": "36ace3966c93dbd2145ed1b0e3370539466a725641a5c7d58f6b8b7ca9cf06b9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_g22_ap1_to_lin_rec709_color3.glsl": {
+    "sha256": "97106dbb08916cdf77813b1747af26a2c35a21e26046095f79120f88f4d42ba4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_g22_ap1_to_lin_rec709_color4.glsl": {
+    "sha256": "4a1288a2308715879bc641a039d70f40a8ce4acf604741803cddde5f6fc56184",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma18_to_linear_color3.glsl": {
+    "sha256": "3fa3d8c1ef55df1643ac5a3ddceea39566942d66ab00e2fb9810334aae1ad146",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma18_to_linear_color4.glsl": {
+    "sha256": "8a1e29689f99c6c58c562946315ed5472441b1e5ccc2baa982859b74ddd8ca4d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma22_to_linear_color3.glsl": {
+    "sha256": "6453847c9d6c40eb75ef9d4433fbe263a583069eb9688c3643d055513b38f8fa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma22_to_linear_color4.glsl": {
+    "sha256": "27eba6eee8034ae9818966bd05ea8780d64f2b8f94520e59e1db1becd66ce71b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma24_to_linear_color3.glsl": {
+    "sha256": "913932d2c71cc68c137152f50f24c39e73dc8bb4186a74a2170e1b7695746c2e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_gamma24_to_linear_color4.glsl": {
+    "sha256": "fd41fb97ab4624398adf69ac1a64e3f4f26cacc6b66d1339f23de95fc0abf708",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_hsvtorgb_color3.glsl": {
+    "sha256": "86ab0afc3ae68a012a21293c7dc5a4649563bae59b140043923d267eb669a10f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_hsvtorgb_color4.glsl": {
+    "sha256": "1820704343e520733e7392fd8982fae66bacba90eb6feb6638971fafac89e7b5",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_color3.glsl": {
+    "sha256": "2846942ae0a6e9f9d786f86e66422f210adb70e5ff64e8c513ff267385ff316c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_color4.glsl": {
+    "sha256": "6c239be4259aaefe937ebd8f7925d2b323243e878768ff2212c8b6085b7231f2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_float.glsl": {
+    "sha256": "87d973a9b1f7c769e1de68706e7296fc7a03f10a28bec3085205573f16870dec",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_vector2.glsl": {
+    "sha256": "90bb461aea4ce090a0fb072d37524fae487292dfaa75cc0df6b66652a77626c9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_vector3.glsl": {
+    "sha256": "a7472aaeb5bee33501b9a234c6840df1a15c4c92c6b4bda6362856dec40f7bf3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_image_vector4.glsl": {
+    "sha256": "abc778d6febdeaff151aea64896c6ff5db16403d12188e8f176a0a67bb12639a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_in_color4.inline": {
+    "sha256": "108fae16ad56dcfff94d15fc86c890dccee31b5f9f493ebb824b3d6056ecb747",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_inside.inline": {
+    "sha256": "d873635797fa017ea2bc95bc62a83ba8266fd40dd8f089f9b12b123cf87a6a0f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_invert.inline": {
+    "sha256": "985005fa3b17c73ec5a783372caefb511221f17aa972835ed8f7185717798658",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_invertM.inline": {
+    "sha256": "e625558ae255fff269b7719e3cfeed1553d44030ef33cbf694b8e93ebf73f700",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ln.inline": {
+    "sha256": "9b5c44646fdf1262c8c0108db110882df154876ae18c7ab8459b66059948bf45",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_luminance_color3.glsl": {
+    "sha256": "0e24c185b8f687b97039f0e81a0ec27423f5f83b61d66b3c9d05e57ff5ace26e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_luminance_color4.glsl": {
+    "sha256": "8a99bddb5043e10820bf85b95b4c983af26e719f75cb9bcb74d600f9c77fa7c0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_magnitude.inline": {
+    "sha256": "ae9c2df5d4fb78de814a98fdc4a7c266d9eed95a548162826efd1fd5b24d254b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_mask_color4.inline": {
+    "sha256": "c6daddc01f8d8827d7ce0e6449a88c8caf2e119a7ede18e58a412aa8460a235e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_matte_color4.inline": {
+    "sha256": "eaa4c986d53aec2fb26ed27541f10a941c2267f5836ba9d53b94ebe0bee6edee",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_max.inline": {
+    "sha256": "a83ff3ce7d52da2d2a6006a701855ff88b81b054b4d9b77a8fc804fe2bc242f7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_min.inline": {
+    "sha256": "f6add02a10b18d31b4daf4f8b0429d685847ce9251df0e41065af7df530a9446",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_minus.inline": {
+    "sha256": "83e2ef5d07aeaa171ba1ca11d8fd4642c80a9d444c0442fb7e3be6d0928dd5cd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_mix.inline": {
+    "sha256": "ef07e2d498ab3659ba69d95fd161a16096199e79d372d3a21081c7f05944db45",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_mix_surfaceshader.glsl": {
+    "sha256": "1ad85762192ee845f908d53765f4ca2034109343d8a9e1e53e4f81ff2e120432",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_modulo.inline": {
+    "sha256": "d5cef6dac5d001b00c8153305f61173da627db767a1c9385ed5357773116e288",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_multiply.inline": {
+    "sha256": "2b5c7396fe0673fae0f5b8a32880cfe7d3ee409447926e0913691592bdb5220f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_multiply_surfaceshader_color3.glsl": {
+    "sha256": "7e4b85c7d231a37cb88e09e012dc6882154cde3bbeab7e6dd257b687a6ed1da4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_multiply_surfaceshader_float.glsl": {
+    "sha256": "741a439e7322f8e9762f16af4dd57eac9bfd23c8aa5d9524bfa366871e350bd3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_fa_vector2.glsl": {
+    "sha256": "702675895c8529d7ba683aa9cbb9ff22ccd463ed65397555ebde67454a5c8916",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_fa_vector3.glsl": {
+    "sha256": "a06c18feea1ba17c49208dd3d0cde233f07698a9fb5dc27af458ff694dbb4ace",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_fa_vector4.glsl": {
+    "sha256": "33ba6879277898016d033b8af69387af1d9b41ae3c4add91e6cb544a2be38827",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_float.glsl": {
+    "sha256": "75b1a2f7a35415bef79e2fe72bd34dfbf4eaa91c019a08cfbf294d8dd2821c12",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_vector2.glsl": {
+    "sha256": "4d5bd9b563d7a95a2e951b75b4abf35158f5eb41e4026c198fbc29a44db6f01e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_vector3.glsl": {
+    "sha256": "cca817bef416dee3465d79a36710729ddcc25cc9b7122aef61d2f2d5e2e0f3e2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise2d_vector4.glsl": {
+    "sha256": "7d058aa564f7af0969b56dd5e0fb1681d4e6bffd40d54df4173736efc3650e03",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_fa_vector2.glsl": {
+    "sha256": "5f4bd5d2a99676b60f123170f0c02c1f941622a11c4ad13d909df9fd1d006ece",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_fa_vector3.glsl": {
+    "sha256": "19db9ef88b5c5d9ac154225c8609d7f18ff9a66d75417435f949511e01a9d994",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_fa_vector4.glsl": {
+    "sha256": "b97ba2d2a259aa551dbdc40cc93a700b7e31a7be25c196e8c29409a5ab9f81ff",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_float.glsl": {
+    "sha256": "4f612d94ddce4c52c0cd1a2ee12ecfbb729a2c368fdff5d1d2e8d3ac12b27437",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_vector2.glsl": {
+    "sha256": "5529c90e0161fae68e0e05b5f58793ca02d02159f8425492acf3c09b50014aeb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_vector3.glsl": {
+    "sha256": "80cab8ac5e17e57881e3dac3b30f67d58d65318c716d7d4d382b0e4351a1b301",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_noise3d_vector4.glsl": {
+    "sha256": "2efbe800b4ff85d28844b6f0c9e2cb2c8bc76a8e7783e8947593e9cb66d326a6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_normalize.inline": {
+    "sha256": "50b5f57e37e0c618512d908a109109ea4a2982e53ce6535f4e96b743482f7b84",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_normalmap.glsl": {
+    "sha256": "167934360cd5679a6c0c45c35bb4eee74de797e1dd4e1d635d40d490c5fe35a0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_out_color2.inline": {
+    "sha256": "d218df715282c5c0972f34d8180aed262d1d20c63528398aa2af569e9a694052",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_out_color4.inline": {
+    "sha256": "06c4e982baaa8362d05227af6b75446c14e070f1c88334f42f8e3a109d151f81",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_outside.inline": {
+    "sha256": "754ce10323115802ee265855bd221de1c35979646c7e989d4eec5290de491e1c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_over_color2.inline": {
+    "sha256": "6d6c48e28a1ac4f2af882335f5180e850acf2ef75fa0617f80b8f8a58992039f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_over_color4.inline": {
+    "sha256": "b74c43830f04cd8dff5ed6ad0d6d58f81c107b4d4ef6ac9515cf966d961d7ba7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_overlay.glsl": {
+    "sha256": "9c8058bdcbc17e4d3dde28942cfb2e5b422d7446969dce22b00a157bd4e1aecb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_overlay_color3.glsl": {
+    "sha256": "3c0e2fc469bba1283bfcd3d491e62a471c60859811948f283b5881c36ac7207a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_overlay_color4.glsl": {
+    "sha256": "ebb3cceb5b76dd5ebbc7145fcd56ad120c2a11ca1e74a3404c78e2432e4d849f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_overlay_float.inline": {
+    "sha256": "f25cd8923892455542f3d7b7dd7f6c04b824d8ed9fdfc493beb8faade1f7fe9d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_plus.inline": {
+    "sha256": "e6a8f14c0d66fc74674c337db25996ea466ce893db6b7dd278899a3d97acf76a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power.inline": {
+    "sha256": "6e472042ac58b5e25831bc54f4a683ee787c2f8640e02f5bd20e17e5a08b253a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power_color3_float.inline": {
+    "sha256": "c03fd0c85c285f378a67fb4e6fdd70f668ec6bd820db2676bfb4aea376d6d7a6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power_color4_float.inline": {
+    "sha256": "1b478091d8d9ad780bf5e104610ae92eb1e7cac4c2e343d1253a717e4ff23d5d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power_vector2_float.inline": {
+    "sha256": "3c6954b257b278fea5c26c0d7be99b9edae849d1f8e801e45c1db4425caa4bc1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power_vector3_float.inline": {
+    "sha256": "c03fd0c85c285f378a67fb4e6fdd70f668ec6bd820db2676bfb4aea376d6d7a6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_power_vector4_float.inline": {
+    "sha256": "1b478091d8d9ad780bf5e104610ae92eb1e7cac4c2e343d1253a717e4ff23d5d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_premult_color4.glsl": {
+    "sha256": "ade834666f6925bc99945af4bb2582157ff9bd323b2776f7a0185be19509e9c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramplr_float.glsl": {
+    "sha256": "caa4812548c76869dfa761ff3511406ccf824a2cf4b5ca026f65204f1190b4cd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramplr_vector2.glsl": {
+    "sha256": "a2c5a772817b51aab2fa85561b2a313cace9bf85fc2b4766a8962e1af54fb832",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramplr_vector3.glsl": {
+    "sha256": "8dcc3e6bc4e602bbcf8944da92f6f24caf356b36ff6f9a5fa88a0cbbae0c8cae",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramplr_vector4.glsl": {
+    "sha256": "264115563e80c39d77e7c75a2221b15b07b88987c0c5b1f65809cbb854bf8bbe",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramptb_float.glsl": {
+    "sha256": "6009958ea04f74d999c3d2742157ec6f87676152f09068d2c462d8bda5fbbc4b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramptb_vector2.glsl": {
+    "sha256": "f6531cb1b1fe311d9ad5a5c35ebd92f77f99edead6d295158776a3729fb9c6cd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramptb_vector3.glsl": {
+    "sha256": "661cdf8696b4b909530c6f60f5b8e8869c289fded3bd6a316e6b94d66814d778",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_ramptb_vector4.glsl": {
+    "sha256": "9ed9d97ef8372b1e28cfd346406dd42c4a241b6b017b9d7c733dc519d1340f77",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_remap.inline": {
+    "sha256": "641ca8e92170af73a077acbffa6ae526fce77f0ad800a5e99f931ba538a9dca9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_rgbtohsv_color3.glsl": {
+    "sha256": "7d8a2422f18a14cb4520c24a1e42d996c52c0f2e2aa5a032ffd13ee94fbc07f9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_rgbtohsv_color4.glsl": {
+    "sha256": "fcb7d2ab1e34579e2a5772ef3ba40d550f65f7ce53ae89951f0d40a0516f5a1e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_rotate_vector2.glsl": {
+    "sha256": "b649d674dc7b93a29edec6f2f0aa4002087b9a35542dd11ec43ef6e9be63113e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_rotate_vector3.glsl": {
+    "sha256": "7b1e4952ea1012590fcdb7e377ade21a390ba5c32e7543c401aaf8b1cf2296a4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_screen.inline": {
+    "sha256": "7434caebdc0875b19a99d6e5b31304d16eaccbb854fa8c15f3fc4554be419aa6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_sign.inline": {
+    "sha256": "cbbf9038ba67c467e7ea91fa3e274ce244ae3bbc9d96aabee4b7b79f7cbaa0d7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_sin.inline": {
+    "sha256": "11b4b7e6cb49e118d95bdf6fa80ae199874c56d66ca9872aba30071dbde819da",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_float.glsl": {
+    "sha256": "edf67f44f9ed132bd2f2c3805685c6a9af5c1d3a874aabb4c31ed50876ebf398",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec2.glsl": {
+    "sha256": "2898e82e6981f6a7e583326247ff3a9e06e4cc3e01ffd97d28459faeec166e8f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec2FA.glsl": {
+    "sha256": "70bbcd3af98ddd49ce93ccdb25ea2abb8aec5fb4f383f47848f7147c473f65b2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec3.glsl": {
+    "sha256": "21cc02ea417e0417f26ffc2464c6c9c52d8d15de6f5062606e6ba94fb8f7d896",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec3FA.glsl": {
+    "sha256": "9152a6971a9f1f8bc4e02ed2c16c2b995f99a97f2f7f26a9a0d909726d165e83",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec4.glsl": {
+    "sha256": "e17511e36b650fe6bdbbb311d067e1c03ca0bc5ac71f8569d022d322db50098c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_smoothstep_vec4FA.glsl": {
+    "sha256": "6aeb3718b4f3554207adaf9042b374a9bf929cb20c2ed02bc06377e82af60450",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splitlr_float.glsl": {
+    "sha256": "00e2bffaf7acc990293503451b5120d32d2c801e43b74b9eb3c1a8e265dd0468",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splitlr_vector2.glsl": {
+    "sha256": "0d7f724c82e198dd0bfe522a4a4fde3491da5aeee541739eff95fb2f7d52abe6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splitlr_vector3.glsl": {
+    "sha256": "a888f1df5342993a216581b64f86663af77f0c5ccaf0975fb4cd0b7295bf29ca",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splitlr_vector4.glsl": {
+    "sha256": "48cd4bc0f51b6d606b33396bc19f1fdded68afdfbfa4a8094635be1880b88a16",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splittb_float.glsl": {
+    "sha256": "430bddf556a27962c1a3ceaa3da0429eee61c3d0c2910859196a7967d1a7d01c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splittb_vector2.glsl": {
+    "sha256": "5997a428de94c8903bc764e8cc8f67bdd7d5428f0c780fd607cb63093ae609e2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splittb_vector3.glsl": {
+    "sha256": "00dfd4d3975ecf1d89281c36c248193ec26a9d33cebf8ed7e6f8bc3d53fc714a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_splittb_vector4.glsl": {
+    "sha256": "f5d982ada0936028b1433eb67915b3f525f794b721082eeb2228254320df607a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_sqrt.inline": {
+    "sha256": "6d167f945a0b5fdece0460b98acae70a820df3b50db91f09fb2b181bc91c29f1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_srgb_texture_to_lin_rec709_color3.glsl": {
+    "sha256": "2350fc221a804e6415244fa136643104e58427bb91b238b36b10150b8db6ba80",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_srgb_texture_to_lin_rec709_color4.glsl": {
+    "sha256": "c11e98c5234ac243dafc15c0eb7c008baab8550cbbed95b24dbca139a526c36b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_subtract.inline": {
+    "sha256": "c2ff5f4d3ffdd62876ff942dc7ee3f3caf622c657f7e4a96d386dea714d553d9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_tan.inline": {
+    "sha256": "f2f5d2207ab5c824a9b47350a77f9339a3405e904c567b61e272c5b7b8575ce8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_transformmatrix.inline": {
+    "sha256": "21fcd123db4ca5f0dce8722646ff02d7e8e99835a50577a002a7eb2833840b73",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_transformmatrix_vector2M3.glsl": {
+    "sha256": "c41cce28467d50e2e8fd595ac5824e56ac929315552636243401c6e9d69d30fe",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_transformmatrix_vector3M4.glsl": {
+    "sha256": "63d0abd9e908ba49ed2016c32622095bdd8001129b03bcff78807036baa2ec17",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_transpose.inline": {
+    "sha256": "c5baef2a98c3685c6d85f89611193dd771be62ef33927566c1d4d94e0168e2f0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_unpremult_color4.glsl": {
+    "sha256": "14c9f8f42a326b79cd557d694b77b8486f16cf7fd5214d1c0d9c80775a33e688",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise2d_float.glsl": {
+    "sha256": "416f2329a63ea6e9b05e9868ca1399f798dc194c6fa54928f9d2036ed6192e8b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise2d_vector2.glsl": {
+    "sha256": "116fc1aee973d7e20aac386f6bd203b03b8c78ce6f7e86d60a9dd1f3668305a2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise2d_vector3.glsl": {
+    "sha256": "4d564f24897ca8faf8967dc8a9d8fc8d3ddf5de4432e59ff7f13a34e1a66998c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise3d_float.glsl": {
+    "sha256": "b2186d273aa980d09ee95deed0ab340403140820fd81a083b349743984c32cbe",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise3d_vector2.glsl": {
+    "sha256": "f43a19a766e776bcd00ea32dd6867e792053cd48536e8a5dbc130e6b0f9dcd58",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/mx_worleynoise3d_vector3.glsl": {
+    "sha256": "f871f3ff1b898ae0a61ce3f59eef60a4fa60910906d9b955272e12d39f43cfa6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/stdlib_genglsl_cm_impl.mtlx": {
+    "sha256": "609e4e90b1e4ceed2c5891b30c6cefd66f35276ccdbbb6e3a936a3fcc442445f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/stdlib_genglsl_impl.mtlx": {
+    "sha256": "9066e9af79e395c443df99538c7a217ca8284c4e64e5ab88d06455b95a6ce0b4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genglsl/stdlib_genglsl_unit_impl.mtlx": {
+    "sha256": "7e52afeaa82f558f53ce3e30efbdfe8d0da960a9798b1a1675b31fb69729b5d0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genmdl/stdlib_genmdl_cm_impl.mtlx": {
+    "sha256": "719e4090b869f8b4c3b15ad18579f079c9bbeec45436dbfcd59a8bdf12e68db8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genmdl/stdlib_genmdl_impl.mtlx": {
+    "sha256": "f0e8e524edc34a7ef06e90dbdd7e4cf928dd2e55eb19f867af8e2d1ab66ae66a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genmdl/stdlib_genmdl_unit_impl.mtlx": {
+    "sha256": "13ff5fc059c7180c904b7c5d1ad200f96edfa33167b5e594a310f49c563ecac7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/include/color4.h": {
+    "sha256": "67833744149a1d2aaf55ca2dbe19965852732f45d77c70da1e4636a752b1ca2c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/include/matrix33.h": {
+    "sha256": "5b4a12d1b991839b3cd8f44fe7b2e67eec4fa309d63671b14a2fbfe06ff926e9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/include/mx_funcs.h": {
+    "sha256": "387eeb0ff845317a4dc1b88831749c5e75b695a1614b0931bc6fc69ba9ae863d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/include/vector2.h": {
+    "sha256": "3b1326530b41dcd942b8978824c7d351bd3fb74d37e861af71249695eca73e98",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/include/vector4.h": {
+    "sha256": "404846efc760796c9410ea29d66d3b9e413ce6a540f820ccf9953435348f2aac",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/lib/mx_sampling.osl": {
+    "sha256": "59205718c5a167d4c4e5c8009ebca5ef9c27086168b7bbbf778adbadd0c521fa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/lib/mx_transform_color.osl": {
+    "sha256": "03de10682b02bba9ee097fd894dbc29877710dadb91538198689f9a21ff4d1fe",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/lib/mx_transform_uv.osl": {
+    "sha256": "a4a3ceda91064a33180d5c5a975e70088381f214da9525dd7e8e8df92435c7b1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/lib/mx_transform_uv_vflip.osl": {
+    "sha256": "d7ab0c5d07f441bfe2ddbf43b665516a889310939249ca078e293850252ff23d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_absval.inline": {
+    "sha256": "8f3df0914ecf6f75301923d1343afa7c00aac46c90fead76b70b0fbd2b06eaf8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_acos.inline": {
+    "sha256": "adf40552710f80fba4e172d80250c4959af728083688caa046c1abd49739f888",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_add.inline": {
+    "sha256": "31d5b3605d28df95593996ef77be1b0d7363ff06df4d919c358e43b01f1f2bee",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ambientocclusion_float.osl": {
+    "sha256": "adc944c6d25ca30b7533611c774213f5b85e1c05c49e6fc0838832333dc7c5a1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ap1_to_rec709_color3.osl": {
+    "sha256": "2dec4165387bfd520308a4355460a513e3ba9ca6e9ea9d7e8dbd879dded1135b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ap1_to_rec709_color4.osl": {
+    "sha256": "a3b5914fee0b1d39e13895d80887790a9b9a552ac9460bfcce977d43ba121e5e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_asin.inline": {
+    "sha256": "45ed791a3947987baffad4c4422fa0d1188e0441c8aaf2515ffc8fcd158b4166",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_atan2.inline": {
+    "sha256": "00bdd21c689e4a3de68798ca9689a050b1af197cd0895f851aa7a52a8c12392f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_bitangent_vector3.inline": {
+    "sha256": "e87d14bb49655df298e1e7749008875c1826ba1d390d944d2b66218a955e2fe1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_burn_color3.osl": {
+    "sha256": "0b26fbd1ea54074230559b4014eb50e048149fc8c82a372b051662b824e39846",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_burn_color4.osl": {
+    "sha256": "3e9381afd422d594f98a7b894d8ea17b3e39a0e6d600f7175676b20a440fbf2b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_burn_float.osl": {
+    "sha256": "ff803888640e74af80a2abc2bb773e21486ea21d4af070ff0f2d0c83fcd6410a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ceil.inline": {
+    "sha256": "5e0d375f942a154d3324bfec4acd5cf17d316c8c0aeb36301cab4df25eaf6723",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_cellnoise2d_float.osl": {
+    "sha256": "f322dbb344910b6ec336442f65e47e7c16f4e8f28af6722ee6dd504fafda2569",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_cellnoise3d_float.osl": {
+    "sha256": "3f040f806c28b668429e736820d3edd6702cd8ed49e8b2634baf568d6874cbb2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_clamp.inline": {
+    "sha256": "4a019f403c1bd996e7262dcb939dd8b11f8e79d795e5841379ebce6fc53d469e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_constant.inline": {
+    "sha256": "d5614bd59b29d9c8c5b9b4311aa9a03c800428667ac891b068543f5d94bbca9e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_contrast.inline": {
+    "sha256": "2585c9727e5cb3dc970c014ad9e9a831354d875265d974744d1382e69ff8bf28",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_cos.inline": {
+    "sha256": "879861480dcf01ad6532ff5af31a71147c910024aa06e49f1dbe60717ccf71da",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_crossproduct.inline": {
+    "sha256": "3b3b879c8756d1e791026c0436b37ed645565356b6c429f47316de940108ea76",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_determinant.inline": {
+    "sha256": "ebd050446c658e30e74b61b64d4bda1e67c351ef824fc7b463ebe0bdde3e6d18",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_difference.inline": {
+    "sha256": "4d7478a406bd7cc8ef3b0a7f995ea58ce6db70d03eae7159ca5e07f4015039a8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_disjointover_color4.osl": {
+    "sha256": "e0f8ef57d489aa7717110cff7668f61497ddf33ab482de7754d9036bb40fe667",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_divide.inline": {
+    "sha256": "8f9031c15b108071bab86a1a36c9a4e4aba067cf63d8040b562f912efcb16249",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_dodge_color3.osl": {
+    "sha256": "68ce31db494796c56d7847ce119faa9238fadf867c3746de2fd88b173c7fcab4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_dodge_color4.osl": {
+    "sha256": "876c792e2e9565e66ae737e273c1807d5563d9dbfd835ffaa2b022621d5bba08",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_dodge_float.osl": {
+    "sha256": "b7ac6be489f3f84ef6e12e2a46a1c08bd6c00b47c4d3b3778f437b13e1082ef2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_dot.inline": {
+    "sha256": "d8cb76cc9094d7d6f531d7d1d787b0402d18967f788d3bc830ec9545b3baa9a0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_dotproduct.inline": {
+    "sha256": "af9e4c702af06e11615c9fdca3fe2dbc1702812095dcf363540f9402d240a3c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_exp.inline": {
+    "sha256": "53dfb9a95e2d9db13f81922356674d288f427ed942a6298073eac52b9eab032e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_floor.inline": {
+    "sha256": "6857e06e71d5aeddf5cffb05de47fadfa21af4865c9b05a55709117178826084",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_color3.osl": {
+    "sha256": "81fe6ad6210ab05d4fe8d5265211f3d3280c57bf5742bf98f1db252ac2ac8796",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_color4.osl": {
+    "sha256": "dbfad1f73d85d947fb8df6a572255618ec8e89862d8bb97266daf1e283815ab2",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_fa_color3.osl": {
+    "sha256": "f35d111bc6a7d145a7fbebd4e85f67ee561ceaa5cb39e9bde01c1bcdf15ec673",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_fa_color4.osl": {
+    "sha256": "c25f8bac40ca7855ead77b598fceaa465bb381c3205c314eb7388a1591e55018",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_fa_vector2.osl": {
+    "sha256": "8ca0f9c4f43417837f34596cf3e740ba469902cafb81011333482104d8973c71",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_fa_vector3.osl": {
+    "sha256": "b4a800c44a8d27283a31c6b9325a51c5cee171ca4a3a841f19a1f6e83441507f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_fa_vector4.osl": {
+    "sha256": "f97c855fc8229e4bb3db149f2208905964f1159845e58cfcbae51455c43120b9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_float.osl": {
+    "sha256": "fd1d5106683dc11ca1f3eaf6c0a7bcf392a73afd890c280b5b379860a57091ee",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_vector2.osl": {
+    "sha256": "b0ef690bcc1bac2267f290990d7356948cf8b0d733d4f4b343f818cd74752f51",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_vector3.osl": {
+    "sha256": "b6af95b6d3c308a9b4b616e6618f05cc8cbf94f0d382d40a17a2efb1f4aba496",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_fractal3d_vector4.osl": {
+    "sha256": "0ed47dd9664aa8f01d568b14562557d627d26b2e11e7fe6d68f0f47f31d9ffd8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_frame_float.osl": {
+    "sha256": "2f694098dd05aad93cbaf3604f8b96df1823c3521d56cb5ec19cc613c0dbeafa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_g22_ap1_to_lin_rec709_color3.osl": {
+    "sha256": "8837e026184b1d9fdb63948e523a77736d9cca5e225f837c595d5bcd7e562e86",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_g22_ap1_to_lin_rec709_color4.osl": {
+    "sha256": "67af96ef86835a43d1f4babd96de5a4fad449639fdf5c8c57119a3adc8fe0efd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma18_to_linear_color3.osl": {
+    "sha256": "4e14d9b1e70feeb818180060461cf4b86cf005df76dadf9213b3fbdeadf0c339",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma18_to_linear_color4.osl": {
+    "sha256": "492f2de78142efddb382810706037627f1b101753178bdecca667e85d1c4a7d5",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma22_to_linear_color3.osl": {
+    "sha256": "ad4a98a971566ede220b9e68c1aca94a4faf6c2f8f0c4e045f4e73b36a07b3c9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma22_to_linear_color4.osl": {
+    "sha256": "e9db652480d4c04382d67fc35dfbe9d6d9ad7c1fd7734cb88dd89099f4cdbbee",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma24_to_linear_color3.osl": {
+    "sha256": "2623c4ca879009c012a4dc86d44ed0b44a00866d23fa4dddbf21800743170a5e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_gamma24_to_linear_color4.osl": {
+    "sha256": "bc10e05ae9cdf39d1e44b9a5ca8548eac3cb6fa64bef5b33b8601bdd88458cc1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geomcolor_color3.osl": {
+    "sha256": "d1467562686110db0535c4024e48a293e811b4bf8a2c8ae3764d55330ea20596",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geomcolor_color4.osl": {
+    "sha256": "4afb884f0957c07fe30003bbc9aee34b313dca14f260e49ab165e06c40d73c1f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geomcolor_float.osl": {
+    "sha256": "b0994709aa57288c8c4beec1d5b48b248561c062aa9eea07300eb6581d29a956",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_boolean.osl": {
+    "sha256": "679358acc4edf57442461ed4bee31dc42434ea1e0518a83ea08f13133930a9ce",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_color3.osl": {
+    "sha256": "7fbe6aed5dc0ba9484fdc954c3c28899f6651dffea18b078118a2652cbc15eea",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_color4.osl": {
+    "sha256": "f373875d041fb00e4900c8659169705c3b30ebec30807107176610bf0fd70f65",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_float.osl": {
+    "sha256": "64c6ace6ee5448cc257f14f78ded4f9b1a8e06be81a940b21979c2e528ba60c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_integer.osl": {
+    "sha256": "aaed8cb47ae7ccc8f66b311b9678f5b2644bc70b7085371ae341499ff7f50d47",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_string.osl": {
+    "sha256": "b18ac68311a387b4b5c37466fe4120aada7017e41f59744545981c3aaeed116f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_vector2.osl": {
+    "sha256": "17afcbc5ae917a5e20cfa0f794205262401eac01e5c4742b6ce5e3f2f989a607",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_vector3.osl": {
+    "sha256": "55d710ad15449a22c10ee0efce022dcec78c81b66c88e247e375bd68ce9f985f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_geompropvalue_vector4.osl": {
+    "sha256": "bba71844af943223bfa7c80a0de54ca9b1d41628100b45624c730b5c5564a96b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_heighttonormal_vector3.osl": {
+    "sha256": "c360cd085c0b1d3c9644c90ed63c840af5b3d47be17a50957827b1f22df3bd19",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_hsvtorgb_color3.osl": {
+    "sha256": "dbb17635459e2908abfa0d9b130b6fc658de25a653bfe37266954bb6aba9a13d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_hsvtorgb_color4.osl": {
+    "sha256": "6c31a7d642c8bdd9bf8e47acce4fb8eafd604e543281c778e857226d1bd07671",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_color3.osl": {
+    "sha256": "e9c5b000af3ca4425cf181fdfb8bbd813583b4466bb599a876f43b5e4e3d5f47",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_color4.osl": {
+    "sha256": "09145d50fb7f799dd1cd3518eb948c37a87227e13c8974ce95075bdb2c57be7c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_float.osl": {
+    "sha256": "0402f4ef4378a386c50e1e067869afed90d6e2526555e1a8fa160d0c3186d2db",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_vector2.osl": {
+    "sha256": "029f494b2c201e2092e4dd3f895ca8097f028f385833b37187796ce9e52c0a3d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_vector3.osl": {
+    "sha256": "8f91cfdf4329d2a7d06b5ea4731ccb69c4e194bf6b4a480f6b3b4db1d982c7b4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_image_vector4.osl": {
+    "sha256": "11c22e7761054fe8e2d48bc2ef47b885c1bdf3f1e499754a40ce4456ebad1143",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_in.inline": {
+    "sha256": "21dbe45998796428697f4552b3e2752eab196b4397939625b3ad4853b0e25bbd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_inside.inline": {
+    "sha256": "d873635797fa017ea2bc95bc62a83ba8266fd40dd8f089f9b12b123cf87a6a0f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_invert.inline": {
+    "sha256": "985005fa3b17c73ec5a783372caefb511221f17aa972835ed8f7185717798658",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_invertM.inline": {
+    "sha256": "aaf93ffbfaefcf199e7be73e8c08e9a036bb1ec9f90cada906ed34e572854e87",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ln.inline": {
+    "sha256": "9b5c44646fdf1262c8c0108db110882df154876ae18c7ab8459b66059948bf45",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_luminance_color3.osl": {
+    "sha256": "9e576841c8a8d3665ade3115638046d698a94069068f0b8e3e0dbbb76ac3bd5f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_luminance_color4.osl": {
+    "sha256": "ae296677ea994e95ac97289c80f190dc5f06eec1086d7db32d1ab794d6afa892",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_magnitude.inline": {
+    "sha256": "ae9c2df5d4fb78de814a98fdc4a7c266d9eed95a548162826efd1fd5b24d254b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_mask.inline": {
+    "sha256": "c6daddc01f8d8827d7ce0e6449a88c8caf2e119a7ede18e58a412aa8460a235e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_matte_color4.inline": {
+    "sha256": "46de1b3002aa5f752dd180b8c5a158718938eab79abaefb1b8f80afa2cac6f9f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_max.inline": {
+    "sha256": "a83ff3ce7d52da2d2a6006a701855ff88b81b054b4d9b77a8fc804fe2bc242f7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_min.inline": {
+    "sha256": "f6add02a10b18d31b4daf4f8b0429d685847ce9251df0e41065af7df530a9446",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_minus.inline": {
+    "sha256": "83e2ef5d07aeaa171ba1ca11d8fd4642c80a9d444c0442fb7e3be6d0928dd5cd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_mix.inline": {
+    "sha256": "ef07e2d498ab3659ba69d95fd161a16096199e79d372d3a21081c7f05944db45",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_modulo.inline": {
+    "sha256": "d5cef6dac5d001b00c8153305f61173da627db767a1c9385ed5357773116e288",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_modulo_color3FA.inline": {
+    "sha256": "0f74b0d125a701d1d5e52b76b19976041728bc90c5ae2a8946f238e1dae79b9c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_modulo_vector3FA.inline": {
+    "sha256": "36718203dd200bc44b127b3fa0a40ffb1dc9fca216a7b1687df8cf790c6b3d67",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_multiply.inline": {
+    "sha256": "2b5c7396fe0673fae0f5b8a32880cfe7d3ee409447926e0913691592bdb5220f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_color3.osl": {
+    "sha256": "bf104353b615f77f785ab464762df04096069151c3923ba6fa61f8a0b6c01bf8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_color4.osl": {
+    "sha256": "a5ce16aa2e219f889db2810151b0f1a566f507cbb95488cdf2f8e085a657c885",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_fa_color3.osl": {
+    "sha256": "adba17286af80c6d457b15a4276cd20c84c4f6430d580713374df4cbacbec5cc",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_fa_color4.osl": {
+    "sha256": "5efc329b47702d9ab152d2990f12b32d6c475f7945bbc5b567fae6fe7cea0f08",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_fa_vector2.osl": {
+    "sha256": "e3610d8a4922684bad7b3a4138acef45660bd44aec0b53a7479fbe42562d3514",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_fa_vector3.osl": {
+    "sha256": "44e664364e7937ad98a22c97f48c557c50176de8d95498c17925cd0a21ad8886",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_fa_vector4.osl": {
+    "sha256": "dbf253129ce48976dac5940bcc248cb2a4c25a893ee17794da5ff3ca3a659d2f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_float.osl": {
+    "sha256": "8796294171f500b6b0460c985d4b135e1f684cc58e2737f8f59adce29bde5954",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_vector2.osl": {
+    "sha256": "1e5e26ff9011644f81c10fefa2e36d5cc6cb8c919b70996902e3425b64231b6e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_vector3.osl": {
+    "sha256": "ee081bbf0506a8a06e493eeb9f29476b0c73861cf55961549db97fff289633a7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise2d_vector4.osl": {
+    "sha256": "054cbadd65714aae9236a6bf9fbb4b541d09b5aca9ce5f879bedd19a3a29f2f3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_color3.osl": {
+    "sha256": "8c63c6ae17d982cafb232f274195c6a1858d0f5514f314f3cb77c0f418bd0dd6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_color4.osl": {
+    "sha256": "0d242bb2bf4c199546f102616f46fad750f08f97628eaf806f40007f559cb1fb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_fa_color3.osl": {
+    "sha256": "47a63c5383fe293ad720ae10b2c07e1927b9bdff76de14b893b35ca5c8c8fdd8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_fa_color4.osl": {
+    "sha256": "4bd2ce76a4aed4dc1d80b3cc84e9f2f1dee62d74db446446e04346c244566e8e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_fa_vector2.osl": {
+    "sha256": "70e9f5415f6007e43e00c954bbd41d18049d71d83b3ccbab93cdbf8fff1806a8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_fa_vector3.osl": {
+    "sha256": "98a0881b71f7d02dece1c33e7b75285343592c55537f2b64239ee6e3971fd340",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_fa_vector4.osl": {
+    "sha256": "d523ec4c0fd0d1ec21fc4b87c069f3e98ce5c54c2c133c51d622c95fdab322ed",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_float.osl": {
+    "sha256": "3dc48e89bc0434b0283401309e8276664c76f32fab161fde8b8bfabf6bfca891",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_vector2.osl": {
+    "sha256": "c9f7844f0910fa0ac4846219bf62fd39cac400abaa70cd284d7009c5b20fa88f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_vector3.osl": {
+    "sha256": "24e21bb78f6ba7da44cac577e668afd669581b53e4b5de45c6c07498f86329b9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_noise3d_vector4.osl": {
+    "sha256": "bdd477b51a196f72436d7879a68ba1feb2aded69b4bfe976b3c9516c087488a0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_normal_vector3.inline": {
+    "sha256": "dd3248bfa9abc74560f0479759d44325e40f14fb844ed063b32eef2ecd176aa3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_normalize.inline": {
+    "sha256": "50b5f57e37e0c618512d908a109109ea4a2982e53ce6535f4e96b743482f7b84",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_normalmap.osl": {
+    "sha256": "7414b73be24fb5ffba091d5084bb9405a3e9e524d9d1f403f61645fdfead1251",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_out.inline": {
+    "sha256": "2b4c10c3cfeebd80733670f9732a5544ba9f4b1fb6fb0d2819e2596686632dba",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_outside.inline": {
+    "sha256": "754ce10323115802ee265855bd221de1c35979646c7e989d4eec5290de491e1c",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_over.inline": {
+    "sha256": "85626b2f33d4e04decfae5d575d143adf99057017a20898fde8e285a34a02c4f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_overlay.inline": {
+    "sha256": "f25cd8923892455542f3d7b7dd7f6c04b824d8ed9fdfc493beb8faade1f7fe9d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_overlay_color3.osl": {
+    "sha256": "a8b48a68ee5e36104fb43ffb44a7a91a129b7a1cc01890c75c841751aa176bdf",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_overlay_color4.osl": {
+    "sha256": "4ee98958623780035927ef20b7c6f2b985b71309304c15845abab57bbebe71f8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_plus.inline": {
+    "sha256": "e6a8f14c0d66fc74674c337db25996ea466ce893db6b7dd278899a3d97acf76a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_position_vector3.inline": {
+    "sha256": "3ff2699368c47e94f82bae61ea32bb0ae8fc757e21ea73e6432fa5caa5eb3472",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_power.inline": {
+    "sha256": "6e472042ac58b5e25831bc54f4a683ee787c2f8640e02f5bd20e17e5a08b253a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_premult_color4.osl": {
+    "sha256": "4637167f949b8298ddc26296e3857f6207d788bf52d3d11f8a74a4dace447916",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ramplr.inline": {
+    "sha256": "58fbee21dde55e452c1c8928550fa92c50b5964b8527c677f6d57609e7226e2a",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_ramptb.inline": {
+    "sha256": "65983cb495cf27b26979c0d63c19fc29c2aa72ecf8fa15ac8304f08978af9722",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_remap.inline": {
+    "sha256": "1341315376cf42fb26cdbc0580ca0e6ceff696ef7030a5b0704ff60c3d13379f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_rgbtohsv_color3.osl": {
+    "sha256": "b8125272ddc449acfc71eafee498607e059d4c921d9bf6c9e38a337493b92052",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_rgbtohsv_color4.osl": {
+    "sha256": "7e67af6e39f5d0e5520d3a0e4c4e64a2a85e8f5c193aa5fc533198fdd4d3ca0d",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_rotate_vector2.osl": {
+    "sha256": "04be60ca5172c1a08b31ed7a1a38d2fdc8c479c22698ed7f68a12f99cbe99542",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_rotate_vector3.osl": {
+    "sha256": "b762a09c462d4b40d27864db967c6748dc68a9dd2dbf753b401825e6dd234852",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_screen.inline": {
+    "sha256": "fb82f1eab5d0a3b90e977414b45d237c5b2c33ff12917082b3a4dd54ebc8b3ad",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_sign.inline": {
+    "sha256": "cbbf9038ba67c467e7ea91fa3e274ce244ae3bbc9d96aabee4b7b79f7cbaa0d7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_sin.inline": {
+    "sha256": "11b4b7e6cb49e118d95bdf6fa80ae199874c56d66ca9872aba30071dbde819da",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_smoothstep.inline": {
+    "sha256": "dbce5ed1135401a2a1400e98a0590d9bcb0d3895b27a0e4dcd120e74a1642d4b",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_splitlr.inline": {
+    "sha256": "2eb67866ce5aef8c5dc5cac0ead61aec91011cb2825d374ca77a7620de513d09",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_splittb.inline": {
+    "sha256": "60ad362e879dd51dacb0feec3bb99ed46709833752e8695358b226d790c41798",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_sqrt.inline": {
+    "sha256": "6d167f945a0b5fdece0460b98acae70a820df3b50db91f09fb2b181bc91c29f1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_srgb_texture_to_lin_rec709_color3.osl": {
+    "sha256": "d99715f75b2fdcb5ee90a4a20fd560f4701a674212ff66a75a838ac7b98190fa",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_srgb_texture_to_lin_rec709_color4.osl": {
+    "sha256": "bd20db1c90acf6f2de383a410bb791e806fcee75153c76c6d514f7ffa66938b6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_subtract.inline": {
+    "sha256": "c1a4e062bb37d99e683d465200a2746059a5ac248caf513751e025d0045c7fcd",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_surface_unlit.osl": {
+    "sha256": "97d26ab78b5e59fca536d38d0a98cd3a53ea6699e45805761cf401eefb380c73",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_tan.inline": {
+    "sha256": "f2f5d2207ab5c824a9b47350a77f9339a3405e904c567b61e272c5b7b8575ce8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_tangent_vector3.inline": {
+    "sha256": "f127cf3ccda08fc44b9ca5e70a7f678a0d28dccbce7001fad1508672dc053462",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_texcoord_vector2.inline": {
+    "sha256": "1d379ecac0c30ed16b6db61f2012230d63525987b0f454405e8a52590e64af74",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_texcoord_vector3.inline": {
+    "sha256": "ce01efc8119e273ced133d2563cb556eea3824e531ef5eefa9b7bcd89e56a04f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_time_float.osl": {
+    "sha256": "1b2d536fd8754753bab35addd729ec920ff8895c77015a4985ac69650af83468",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transformmatrix.inline": {
+    "sha256": "a9a74e25f6084c0cf5be0366a6ba2d2eff77247ba02ef14e7665dd5e02ee4d5e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transformmatrix_vector2M3.osl": {
+    "sha256": "d973bf23a5093883f5407c4015d68a9443088e342f1e2e69a1c3f5d52e94d078",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transformnormal.inline": {
+    "sha256": "5ed4bd670d81fa677a19c3e32b2df1e4b9f088c358e55d1497a4c17e8c0bce8f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transformpoint.inline": {
+    "sha256": "26e1f1806314b8e88b3feee693123fd8b6b71ea47f99460c2c2893328b25626f",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transformvector.inline": {
+    "sha256": "0b0f4e859df8da734180225a742ee76101655bf32a8fa1639bd4c8e2cb59c86e",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_transpose.inline": {
+    "sha256": "c5baef2a98c3685c6d85f89611193dd771be62ef33927566c1d4d94e0168e2f0",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_unpremult_color4.osl": {
+    "sha256": "3f0e36ccdd742fa2a442762861f689386dcde463f3ff69a76ab73e31b9f8decc",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise2d_float.osl": {
+    "sha256": "71d153e588c65b7c1fde351ef34b62b58f6f7cf8e9212ee634c6d0c7da6edd16",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise2d_vector2.osl": {
+    "sha256": "ab02b2b8b1d4d303749d3b8c707644168e08d5fc6397f5cc8b6f3ff3dadc0753",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise2d_vector3.osl": {
+    "sha256": "2a26993139e5255d5d8499d27a2af0f889f448d7e620b3d23936a800a52d88f1",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise3d_float.osl": {
+    "sha256": "b67e945d538c0488ed31d392b3bde00a9dc55aee3cc0387bdf2d741eb73e3f09",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise3d_vector2.osl": {
+    "sha256": "a17f6ec3785903755281ed2748e4fd005cfaffb0b4914c58f358ec46e91e26c3",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/mx_worleynoise3d_vector3.osl": {
+    "sha256": "ba696d9b107fc4fdd33f692444f278b9ff0bb3d6968ec96ceb6785bf24bfec51",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/stdlib_genosl_cm_impl.mtlx": {
+    "sha256": "3644815765d890993fda08e6ba28535b00a56e7c68cc22e40b5bc464de7a0126",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/stdlib_genosl_impl.mtlx": {
+    "sha256": "a34f9141e0a3e05740679b87b48a17cdb3f7b03c9cd9af5394083b33909e4bcb",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/genosl/stdlib_genosl_unit_impl.mtlx": {
+    "sha256": "4f3efd7c38d472e7dc5f292a4af3b1e18143006f6636105a94fe60127bb4be27",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/stdlib_defs.mtlx": {
+    "sha256": "8523dda281dc842a75a4734124cdec54cf54f2ff67f7508aa226894ca9f7a4e7",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/stdlib/stdlib_ng.mtlx": {
+    "sha256": "230159304f2801cda409ad4f57c1cc626ac46206925832acd19b81837a61e8d6",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/targets/essl.mtlx": {
+    "sha256": "48a13d8cb215ecf699afe63482878a017597a250a5d08908a41d111205a0a1b9",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/targets/genglsl.mtlx": {
+    "sha256": "af1099702347e336efe19eb53a24a3707f1993d18c59acbd1ddd611806489a93",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/targets/genmdl.mtlx": {
+    "sha256": "533f4a6b7bef575be6f9cda4f8d49780a2e388ebf2882574082d84d11f1d38f4",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/MaterialX/libraries/targets/genosl.mtlx": {
+    "sha256": "581148959b68cda19c916acc24a06daf40faa8af7add79f5b0202fcbdb6e7516",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/Ogg/Mac/libogg.dylib": {
+    "sha256": "46a79243d75b2ef63bd0f715e7db683cb2900a43067262a0a13191dfa3b984a8",
+    "mode": 420
+  },
+  "Contents/UE/Engine/Binaries/ThirdParty/Vorbis/Mac/libvorbis.dylib": {
+    "sha256": "70fd739cbe36d11a559c7d3e92cb9eb06c2fa3fb9373262a29448166544a4677",
+    "mode": 420
+  },
+  "Contents/UE/Manifest_NonUFSFiles_Mac.txt": {
+    "sha256": "18b3ba0668d92b4650e18e2c861e465648373724327d6761e10836465f9d1b69",
+    "mode": 420
+  },
+  "Contents/UE/Manifest_UFSFiles_Mac.txt": {
+    "sha256": "f24171dc66083ca5a05fb796c36b06f32b0767f6e80f4a629f78dbd6d4b958ec",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_atomic-mt-a64.dylib": {
+    "sha256": "7e1a20580a6cd52319571fe22e5243b470ec639f49c2bbc918152ddfcf5071da",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_chrono-mt-a64.dylib": {
+    "sha256": "f4bb2534f116ff3598be53d0f5ad33ff184e05152f387f3c0bde39039af27e52",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_filesystem-mt-a64.dylib": {
+    "sha256": "42fc95b4ee82c461c592f2098ba7225a3c8848b0f6d73480841f7e94ce08eb25",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_iostreams-mt-a64.dylib": {
+    "sha256": "c5d404eff71a593747b982026ab90ab9663abae482f784926464ce03ea9173ee",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_program_options-mt-a64.dylib": {
+    "sha256": "845e18fe7c8b901c04973af7d5ec494f964e37015edd215c5b9fd0307a00ed84",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_python39-mt-a64.dylib": {
+    "sha256": "aad811eb2791720ebaf72236db60918ddba5e09bf9a7a59eeb9d526360c58b85",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_regex-mt-a64.dylib": {
+    "sha256": "7ba031b1bfa8d5ea12d134dc6b2647b11409c1e45ecb8d110a60028fc8ca391e",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_system-mt-a64.dylib": {
+    "sha256": "35b1f5f8c1bce2afca2788b6ea5d9184b28ac662dd42bed00d79f60daf28ac35",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Binaries/Mac/libboost_thread-mt-a64.dylib": {
+    "sha256": "3c717e7320c3e9526bfe7bec2a59c29a1502296fd66beabfadb3e918f67dd614",
+    "mode": 493
+  },
+  "Contents/UE/PigstyPanic/Content/Paks/PigstyPanic-Mac.pak": {
+    "sha256": "5b4f747f8a137ba413dbf0ef4a248813b5ffb45d8f2bd596f292fc5cc6fe8ac7",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/Paks/PigstyPanic-Mac.ucas": {
+    "sha256": "3ffefc38e17ceaea695508781c7e6fa939075fa6536daa4b9fecb14e5ead1e9a",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/Paks/PigstyPanic-Mac.utoc": {
+    "sha256": "95a319e678c540edcf79ed0252183fa2cbec82903bddfc7e143e55482ccae505",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/Paks/global.ucas": {
+    "sha256": "9d2f97faac06a396717111de1bf971ffe31e59fa592964d7b335b08f65025b8a",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/Paks/global.utoc": {
+    "sha256": "4dc181ffa57f3d3524d379e9df4724565bd9106e1b475dd3a5b98c8b8b5b9096",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/SaveSeeds/PigstyCampaign.sav": {
+    "sha256": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/global_sf_metal_sm5-metal_sm5.0.metallib": {
+    "sha256": "fd4ef5af4c1e3fdedc43ed2acb4123838df4c7974964d470faf057f400946293",
+    "mode": 420
+  },
+  "Contents/UE/PigstyPanic/Content/pigstypanic_sf_metal_sm5-metal_sm5.0.metallib": {
+    "sha256": "76ced73de13f00837541344325c5f5956ff9635823058429348a91d3e1e3eb06",
+    "mode": 420
+  },
+  "Contents/_CodeSignature/CodeResources": {
+    "sha256": "de0aa783716fb8be5facec1b39a18f4740aaabb8dea77d8ac24f325e55542d6a",
+    "mode": 420
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "file": "SourceArt/Derived/16_mud_healing/HealingBottle.fbx",
+  "triangles": 212,
+  "original_cap_triangles": 104,
+  "reused_source": "16_mud_healing",
+  "additional_model_budget": 0,
+  "body": "Simple faceted round bottle; eight-sided neck",
+  "cap_uv_retained": true,
+  "asset": "/Game/Pigsty/Accessories/LotusHealing/HealingBottle.HealingBottle",
+  "height_cm": 36,
+  "material_slots": [
+    "Material_001",
+    "BottleMint"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "source": "UE 5.2 editor game runtime, native Metal rendering; original screenshots with full HUD",
+  "loadout": "unchanged normal A, 14 towers, 3795 corn",
+  "antiheal_active": true,
+  "precharged_seals": false,
+  "forced_revivals": false,
+  "presentation_changes": false,
+  "captures": [
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 31.62557029724121,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Charged.png",
+      "phase": "sealed",
+      "hp": 28419.296875,
+      "layers": 5,
+      "seal": 985,
+      "revive_windup": 0,
+      "revive_soul": -1,
+      "weak_seconds": 0
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 40.285247802734375,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Revive_Target.png",
+      "phase": "sealed",
+      "hp": 26900.751953125,
+      "layers": 4,
+      "seal": 647,
+      "revive_windup": 1.3412120342254639,
+      "revive_soul": 7,
+      "weak_seconds": 0,
+      "target_kind": 4,
+      "target_tier": 3
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 57.2454948425293,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Weak.png",
+      "phase": "weak",
+      "hp": 19211.22265625,
+      "layers": 0,
+      "seal": 0,
+      "revive_windup": 0,
+      "revive_soul": -1,
+      "weak_seconds": 7.59983491897583
+    }
+  ],
+  "completed_revivals_observed": 1,
+  "sha256": {
+    "Priest_Charged.png": "7ce7f67290fd9e76b5ff4b5f9895774213a640731821ee0f534eaf4a7d578e2d",
+    "Priest_Revive_Target.png": "710c16dbce242e7f610659279da3853b5f2a275ab708d51f777930c7a1c9197b",
+    "Priest_Weak.png": "f49d48300b750f0cc0e4ff961e1a37c77582e3a1c5aa3f623e943c040d6c16bb"
+  },
+  "assessment": {
+    "seals": "gold segmented overhead bar and SEALS text; small during crowding",
+    "revival": "REVIVE LV.3 target plate, source-target line, cast timer and details; line is thin and overlaps gold combat FX",
+    "weakness": "cyan countdown bar and WEAK / cannot act text; body animation/pose distinction is limited"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mesh": "/Game/Pigsty/FX/MiniPumpkin.MiniPumpkin",
+  "material": "/Game/Pigsty/FX/M_MiniPumpkinSurface.M_MiniPumpkinSurface",
+  "slots": 1,
+  "instanced_static_mesh_usage": true,
+  "saved": true
+}

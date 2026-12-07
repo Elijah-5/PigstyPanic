@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "hz": 30,
+      "stage": "1-4-1",
+      "targets": 1,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 30,
+      "stage": "1-4-1",
+      "targets": 6,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 30,
+      "stage": "1-5-1",
+      "targets": 1,
+      "dps10": 252,
+      "expected": 252
+    },
+    {
+      "hz": 30,
+      "stage": "1-5-1",
+      "targets": 6,
+      "dps10": 492,
+      "expected": 492
+    },
+    {
+      "hz": 120,
+      "stage": "1-4-1",
+      "targets": 1,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 120,
+      "stage": "1-4-1",
+      "targets": 6,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 120,
+      "stage": "1-5-1",
+      "targets": 1,
+      "dps10": 252,
+      "expected": 252
+    },
+    {
+      "hz": 120,
+      "stage": "1-5-1",
+      "targets": 6,
+      "dps10": 492,
+      "expected": 492
+    },
+    {
+      "hz": 60,
+      "stage": "1-4-1",
+      "targets": 1,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 60,
+      "stage": "1-4-1",
+      "targets": 6,
+      "dps10": 162,
+      "expected": 162
+    },
+    {
+      "hz": 60,
+      "stage": "1-5-1",
+      "targets": 1,
+      "dps10": 252,
+      "expected": 252
+    },
+    {
+      "hz": 60,
+      "stage": "1-5-1",
+      "targets": 6,
+      "dps10": 492,
+      "expected": 492
+    }
+  ]
+}

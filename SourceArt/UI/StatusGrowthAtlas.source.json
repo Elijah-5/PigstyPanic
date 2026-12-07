@@ -1,0 +1,25 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-68d1c4c3-34c7-4d47-a91e-bedb6ff56f9b.png",
+  "sha256": "4fd7fe3b49775972360fb82afe6626fab1a3198b0ffde48d009bd379487d856e",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 6,
+  "layout": "3 x 3 equal square cells; preserve each cell at 1:1",
+  "prompt": "StatusGrowthAtlas.prompt.txt",
+  "runtime_max_size": 512,
+  "cells": [
+    "NectarReady",
+    "NectarEmpty",
+    "BeamCharge",
+    "Fatigue",
+    "BriarVulnerability",
+    "ApiaryHaste",
+    "CriticalChance",
+    "CriticalDamage",
+    "Repel"
+  ],
+  "usage": "Generated project assets only; no numerical changes or app replacement. Critical icons reserved for future mechanics."
+}

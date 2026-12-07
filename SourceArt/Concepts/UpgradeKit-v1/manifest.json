@@ -1,0 +1,133 @@
+{
+  "version": "UpgradeKit-v1",
+  "balance_basis": "candidate-v3-core-defense-1",
+  "provenance": "OpenAI built-in imagegen; exact prompts saved beside each image. Images are visual references, not imported mesh assets.",
+  "new_meshy_objects": 3,
+  "triangle_budget_note": "Triangle counts are target budgets after simplification, not measured/generated meshes.",
+  "families": [
+    {
+      "file": "01-corn-family.png",
+      "title": "玉米炮 · 聚能与连射",
+      "use": "聚能以叶片聚焦环为主轮廓；连射复用同一炮管两次／三次。四五级用数量、体量和光色区分。",
+      "prompt": "01-corn-family.prompt.txt"
+    },
+    {
+      "file": "04-mortar-family.png",
+      "title": "迫击炮 · 核爆与花雨",
+      "use": "重弹保留现有核弹模型，新增紧凑反应炉；集束复用同一个南瓜副弹仓四次／六次。",
+      "prompt": "04-mortar-family.prompt.txt"
+    },
+    {
+      "file": "05-wall-family.png",
+      "title": "墙体 · 加固与荆棘",
+      "use": "加固使用大块盾板与粗木梁；荆棘使用三钩耙轨。没有额外皇冠或碎小金属饰品。",
+      "prompt": "05-wall-family.prompt.txt"
+    },
+    {
+      "file": "06-hive-family-reuse.png",
+      "title": "蜂巢 · 治疗与蜂后",
+      "use": "治疗保留已有 Lotus Alchemy Crown 三瓶一体模型；蜂后保留已有 Honeywing Crown。图中的简化皇冠仅表示摆放与材质方向，不用于重新生成。",
+      "prompt": "06-hive-family-reuse.prompt.txt"
+    },
+    {
+      "file": "07-scarecrow-family.png",
+      "title": "稻草人 · 庇护与反弹",
+      "use": "现有人物本体保留。III／IV 复用同一盾板，用青金／蓝银材质区分分支；IV 用更宽护盾表现庇护或反弹。",
+      "prompt": "07-scarecrow-family.prompt.txt"
+    }
+  ],
+  "accessories": [
+    {
+      "file": "02-corn-focus-collar.png",
+      "title": "叶片聚焦环",
+      "stages": "玉米炮聚能 IV／V",
+      "triangle_target": "500–900",
+      "use": "1 个配件；放在炮口，五级通过材质和光束升级，不再生成另一个环。",
+      "prompt": "02-corn-focus-collar.prompt.txt",
+      "creation_route": "user_meshy",
+      "runtime_mesh": "LeafFocus",
+      "runtime_triangles": 832
+    },
+    {
+      "file": "03-corn-repeat-barrel.png",
+      "title": "玉米复用炮管",
+      "stages": "连射 IV／V",
+      "triangle_target": "400–800",
+      "use": "同一个网格复制 2／3 次；背面插座连接现有转台。",
+      "prompt": "03-corn-repeat-barrel.prompt.txt",
+      "creation_route": "user_meshy",
+      "runtime_mesh": "RepeatBarrel",
+      "runtime_triangles": 699
+    },
+    {
+      "file": "08-pumpkin-reactor.png",
+      "title": "南瓜种核反应炉",
+      "stages": "重弹 IV／V",
+      "triangle_target": "500–900",
+      "use": "四级绿色、五级白金；现有放射性南瓜弹头继续使用。",
+      "prompt": "08-pumpkin-reactor.prompt.txt",
+      "creation_route": "handcrafted",
+      "runtime_mesh": "PumpkinReactor",
+      "runtime_triangles": 320
+    },
+    {
+      "file": "09-pumpkin-cluster-pod.png",
+      "title": "南瓜副弹仓",
+      "stages": "集束 IV／V",
+      "triangle_target": "300–600",
+      "use": "同一网格复制 4／6 次，副弹与弹仓共用外形。",
+      "prompt": "09-pumpkin-cluster-pod.prompt.txt",
+      "creation_route": "handcrafted",
+      "runtime_mesh": "PumpkinPod",
+      "runtime_triangles": 264
+    },
+    {
+      "file": "10-shared-shield-panel.png",
+      "title": "共用叶脉盾板",
+      "stages": "加固墙／庇护与反弹稻草人",
+      "triangle_target": "300–600",
+      "use": "盾背单一大插座；加固墙固定安装，稻草人虚影盾用同一模型和透明材质。",
+      "prompt": "10-shared-shield-panel.prompt.txt",
+      "creation_route": "handcrafted",
+      "runtime_mesh": "FarmShield",
+      "runtime_triangles": 176
+    },
+    {
+      "file": "11-briar-harrow-rail.png",
+      "title": "三钩荆棘耙轨",
+      "stages": "荆棘墙 IV／V",
+      "triangle_target": "500–900",
+      "use": "一整条粗耙轨；五级复制，避免生成几十根小刺。",
+      "prompt": "11-briar-harrow-rail.prompt.txt",
+      "creation_route": "user_meshy",
+      "runtime_mesh": "BriarRail",
+      "runtime_triangles": 800
+    }
+  ],
+  "reuse": [
+    {
+      "name": "Honeywing Crown",
+      "status": "existing model; do not generate again",
+      "derived": "SourceArt/Derived/15_bee_crown/HoneywingCrown_Low.fbx"
+    },
+    {
+      "name": "Lotus Alchemy Crown",
+      "status": "existing joined three-vessel model; runtime independent material charge channels",
+      "derived": "SourceArt/Derived/16_mud_healing/LotusHealing_Low.fbx",
+      "triangles": 1800
+    },
+    {
+      "name": "HealingBottle",
+      "status": "existing extracted throwing bottle; reuse",
+      "derived": "SourceArt/Derived/16_mud_healing/HealingBottle.fbx"
+    }
+  ],
+  "superseded": [
+    "Drafts/06-hive-family.png",
+    "Drafts/12-lotus-charge-states.png"
+  ],
+  "scope": "No new tower branches or balance changes. Corn patch and mud sprinkler currently stop at III; no fictional IV/V models were commissioned.",
+  "state_verification": "../../../Docs/Validation/lotus-material-v2/hive-charges.png",
+  "provided_meshy_exports": 4,
+  "deployment_note": "Three accessories authored manually; three use user-provided Meshy models. Preferred LeafFocus uses Golden Leaf Medallion lowpoly. Previous Golden Leaf Emblem retained as source only."
+}

@@ -1,0 +1,3930 @@
+{
+  "levels": 10,
+  "waves": 65,
+  "invariants_preserved": true,
+  "rows": [
+    {
+      "level": 1,
+      "wave": 1,
+      "title": "First steps",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 4,
+      "formations": 2,
+      "hp_plus_shield": 600.0,
+      "contact_threat": 1000.0,
+      "last_spawn_seconds": 13.4,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 38.43,
+      "tactic": "G1: two small farming parties",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 2,
+          "start": 12.5,
+          "nominal_contact": 38.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "wave": 2,
+      "title": "Watch both gates",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 6,
+      "formations": 2,
+      "hp_plus_shield": 900.0,
+      "contact_threat": 1500.0,
+      "last_spawn_seconds": 14.3,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 38.43,
+      "tactic": "G2 first, then G1: cover both roads",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 12.5,
+          "nominal_contact": 38.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "wave": 3,
+      "title": "First squeeze",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 8,
+      "formations": 2,
+      "hp_plus_shield": 1200.0,
+      "contact_threat": 2000.0,
+      "last_spawn_seconds": 5.05,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 26.43,
+      "tactic": "G1 + G2 arrive together",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 2.35,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "wave": 4,
+      "title": "Keep firing",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 14,
+      "formations": 4,
+      "hp_plus_shield": 2100.0,
+      "contact_threat": 3500.0,
+      "last_spawn_seconds": 15.05,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 36.43,
+      "tactic": "G2 reinforcements while G1 stays busy",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 2.35,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 12.35,
+          "nominal_contact": 36.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 10.5,
+          "nominal_contact": 36.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "wave": 5,
+      "title": "Last-minute dash",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 16,
+      "formations": 4,
+      "hp_plus_shield": 2160.0,
+      "contact_threat": 5153.8,
+      "last_spawn_seconds": 23.84,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 36.43,
+      "tactic": "Farmers first; runners flank the busy road",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 15.74,
+          "nominal_contact": 29.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 7.5,
+          "nominal_contact": 33.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 22.74,
+          "nominal_contact": 36.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "wave": 1,
+      "title": "Farm patrol",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 6,
+      "formations": 2,
+      "hp_plus_shield": 900.0,
+      "contact_threat": 1500.0,
+      "last_spawn_seconds": 14.3,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 36.57,
+      "tactic": "G2: two small farmer groups",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 12.5,
+          "nominal_contact": 36.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "wave": 2,
+      "title": "Quick warning",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 6,
+      "formations": 2,
+      "hp_plus_shield": 820.0,
+      "contact_threat": 1884.6,
+      "last_spawn_seconds": 16.29,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 29.43,
+      "tactic": "G1 farmers draw fire; G2 runners follow",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 2,
+          "start": 15.74,
+          "nominal_contact": 29.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "wave": 3,
+      "title": "Caught in between",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 16,
+      "formations": 4,
+      "hp_plus_shield": 2160.0,
+      "contact_threat": 5153.8,
+      "last_spawn_seconds": 22.94,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 36.57,
+      "tactic": "G2 main force; runners reach G1 during combat",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 12.84,
+          "nominal_contact": 27.57,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 9.5,
+          "nominal_contact": 33.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 21.84,
+          "nominal_contact": 36.57,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "wave": 4,
+      "title": "Switch sides",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 20,
+      "formations": 4,
+      "hp_plus_shield": 2680.0,
+      "contact_threat": 6538.5,
+      "last_spawn_seconds": 25.39,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 37.43,
+      "tactic": "Main attack switches to G1",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 15.74,
+          "nominal_contact": 29.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 8.5,
+          "nominal_contact": 34.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 23.74,
+          "nominal_contact": 37.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "wave": 5,
+      "title": "The real raid",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 30,
+      "formations": 7,
+      "hp_plus_shield": 4100.0,
+      "contact_threat": 9423.1,
+      "last_spawn_seconds": 27.34,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 40.43,
+      "tactic": "Probe, two-road assault, then a runner tail",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 2.35,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 8.35,
+          "nominal_contact": 32.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 6.5,
+          "nominal_contact": 32.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 24.74,
+          "nominal_contact": 38.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 25.69,
+          "nominal_contact": 40.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 1,
+      "title": "Cover the farm",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 7,
+      "formations": 2,
+      "hp_plus_shield": 1050.0,
+      "contact_threat": 1750.0,
+      "last_spawn_seconds": 4.15,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 26.43,
+      "tactic": "G1 + G2: basic coverage",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 2.35,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 2,
+      "title": "Keep some corn ready",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 8,
+      "formations": 2,
+      "hp_plus_shield": 1080.0,
+      "contact_threat": 2576.9,
+      "last_spawn_seconds": 13.94,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 27.57,
+      "tactic": "G2 farmers, G1 runners",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 12.84,
+          "nominal_contact": 27.57,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 3,
+      "title": "The first shield",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 9,
+      "formations": 2,
+      "hp_plus_shield": 1960.0,
+      "contact_threat": 2958.6,
+      "last_spawn_seconds": 18.01,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 39.39,
+      "tactic": "One G1 guard escort; G2 stays active",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 15.31,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 4,
+      "title": "Another escort",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 14,
+      "formations": 4,
+      "hp_plus_shield": 3320.0,
+      "contact_threat": 4917.2,
+      "last_spawn_seconds": 23.49,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 47.61,
+      "tactic": "G2 guarded groups arrive in two batches",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 10.69,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 4,
+          "start": 11.5,
+          "nominal_contact": 47.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 21.69,
+          "nominal_contact": 47.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 5,
+      "title": "Two shield fronts",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 20,
+      "formations": 4,
+      "hp_plus_shield": 5440.0,
+      "contact_threat": 7834.5,
+      "last_spawn_seconds": 15.68,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 46.39,
+      "tactic": "Guard escorts on both roads",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 7.5,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 10.28,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "wave": 6,
+      "title": "Break the vanguard",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 26,
+      "formations": 5,
+      "hp_plus_shield": 6180.0,
+      "contact_threat": 10103.7,
+      "last_spawn_seconds": 38.3,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 51.39,
+      "tactic": "Two guarded peaks, then runners",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 10.28,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 7.5,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 36.65,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 1,
+      "title": "Short road first",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 12,
+      "formations": 4,
+      "hp_plus_shield": 1720.0,
+      "contact_threat": 3384.6,
+      "last_spawn_seconds": 20.3,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 62.35,
+      "tactic": "G2 attacks first; G1 uses the long road",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 10.5,
+          "nominal_contact": 62.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 2,
+      "title": "Crossing attacks",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 23,
+      "formations": 6,
+      "hp_plus_shield": 3050.0,
+      "contact_threat": 7673.1,
+      "last_spawn_seconds": 52.32,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 64.35,
+      "tactic": "Long-road farmers and short-road runners",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 41.67,
+          "nominal_contact": 55.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 9.5,
+          "nominal_contact": 61.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 50.67,
+          "nominal_contact": 64.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 3,
+      "title": "A short breather",
+      "recovery": true,
+      "main_gate": 2,
+      "units": 4,
+      "formations": 1,
+      "hp_plus_shield": 600.0,
+      "contact_threat": 1000.0,
+      "last_spawn_seconds": 3.2,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 24.57,
+      "tactic": "G2 only: one compact basic group",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 4,
+      "title": "Left shield, right dash",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 25,
+      "formations": 7,
+      "hp_plus_shield": 4490.0,
+      "contact_threat": 9974.9,
+      "last_spawn_seconds": 78.24,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 90.28,
+      "tactic": "G1 guards; G2 runners arrive during combat",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 67.59,
+          "nominal_contact": 81.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 9.5,
+          "nominal_contact": 87.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 76.59,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 5,
+      "title": "Change the main road",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 33,
+      "formations": 8,
+      "hp_plus_shield": 7373.0,
+      "contact_threat": 13065.8,
+      "last_spawn_seconds": 62.45,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 90.28,
+      "tactic": "G2 shield force, G1 reinforcements",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 42.17,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 49.17,
+          "nominal_contact": 85.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 7.5,
+          "nominal_contact": 85.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 60.8,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "wave": 6,
+      "title": "Orchard pincer",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 44,
+      "formations": 10,
+      "hp_plus_shield": 10651.0,
+      "contact_threat": 17700.6,
+      "last_spawn_seconds": 83.24,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 95.28,
+      "tactic": "Repeated two-road peaks; the tail changes sides",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 42.17,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 6.5,
+          "nominal_contact": 84.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 48.17,
+          "nominal_contact": 84.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 6,
+          "start": 12.5,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 54.17,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 81.59,
+          "nominal_contact": 95.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 1,
+      "title": "An organized raid",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 12,
+      "formations": 4,
+      "hp_plus_shield": 2330.0,
+      "contact_threat": 4093.2,
+      "last_spawn_seconds": 20.3,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 52.35,
+      "tactic": "G2 shield escort; G1 basic pressure",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 4,
+          "start": 16.24,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 2,
+      "title": "No empty road",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 23,
+      "formations": 6,
+      "hp_plus_shield": 3050.0,
+      "contact_threat": 7673.1,
+      "last_spawn_seconds": 51.32,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 63.35,
+      "tactic": "Farmers draw fire; runners switch roads",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 41.67,
+          "nominal_contact": 55.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 8.5,
+          "nominal_contact": 60.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 49.67,
+          "nominal_contact": 63.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 3,
+      "title": "Brief regroup",
+      "recovery": true,
+      "main_gate": 2,
+      "units": 5,
+      "formations": 1,
+      "hp_plus_shield": 750.0,
+      "contact_threat": 1250.0,
+      "last_spawn_seconds": 4.1,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 24.57,
+      "tactic": "G2 only: a short farmer group",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 4,
+      "title": "The rally convoy",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 25,
+      "formations": 7,
+      "hp_plus_shield": 4830.0,
+      "contact_threat": 10294.9,
+      "last_spawn_seconds": 72.17,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 84.21,
+      "tactic": "Captains follow G1 guards",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 60.52,
+          "nominal_contact": 74.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 5,
+          "start": 10.5,
+          "nominal_contact": 81.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 70.52,
+          "nominal_contact": 84.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 5,
+      "title": "Rally on the other side",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 26,
+      "formations": 4,
+      "hp_plus_shield": 5418.0,
+      "contact_threat": 11207.3,
+      "last_spawn_seconds": 16.6,
+      "first_nominal_contact": 33.33,
+      "last_nominal_contact": 43.33,
+      "tactic": "G2 rally convoy; G1 stays engaged",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 6,
+          "start": 6.85,
+          "nominal_contact": 36.33,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 7,
+          "start": 7.5,
+          "nominal_contact": 40.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 6,
+          "start": 13.85,
+          "nominal_contact": 43.33,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "wave": 6,
+      "title": "Two rally peaks",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 47,
+      "formations": 10,
+      "hp_plus_shield": 12001.0,
+      "contact_threat": 19271.5,
+      "last_spawn_seconds": 76.17,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 88.21,
+      "tactic": "Repeated captain escorts and runner tails",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 5,
+          "start": 38.38,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 7,
+          "start": 6.5,
+          "nominal_contact": 77.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 5,
+          "start": 44.38,
+          "nominal_contact": 77.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 7,
+          "start": 12.5,
+          "nominal_contact": 83.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 5,
+          "start": 50.38,
+          "nominal_contact": 83.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 74.52,
+          "nominal_contact": 88.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 1,
+      "title": "Prepare the hive",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 14,
+      "formations": 4,
+      "hp_plus_shield": 2020.0,
+      "contact_threat": 3884.6,
+      "last_spawn_seconds": 31.88,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 52.35,
+      "tactic": "Two basic fronts; leave room for support",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 28.28,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 0.5,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 2,
+      "title": "A test of coverage",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 16,
+      "formations": 4,
+      "hp_plus_shield": 2160.0,
+      "contact_threat": 5153.8,
+      "last_spawn_seconds": 17.5,
+      "first_nominal_contact": 26.97,
+      "last_nominal_contact": 40.97,
+      "tactic": "Short-road pressure before healer escorts",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 2.9,
+          "nominal_contact": 26.97,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 29.97,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 13.9,
+          "nominal_contact": 37.97,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 11.5,
+          "nominal_contact": 40.97,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 3,
+      "title": "The first priest",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 17,
+      "formations": 4,
+      "hp_plus_shield": 3215.0,
+      "contact_threat": 5436.1,
+      "last_spawn_seconds": 22.99,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 52.35,
+      "tactic": "G2 guard + priest; G1 basic group",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 16.24,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 52.35,
+          "reference_progress_cm": 5600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 4,
+      "title": "Healing under fire",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 25,
+      "formations": 7,
+      "hp_plus_shield": 4952.0,
+      "contact_threat": 10417.3,
+      "last_spawn_seconds": 79.24,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 91.28,
+      "tactic": "G1 healing escort; G2 runner flank",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 67.59,
+          "nominal_contact": 81.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 10.5,
+          "nominal_contact": 88.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 77.59,
+          "nominal_contact": 91.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 5,
+      "title": "Two healing convoys",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 29,
+      "formations": 7,
+      "hp_plus_shield": 8315.0,
+      "contact_threat": 12371.7,
+      "last_spawn_seconds": 54.13,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 80.21,
+      "tactic": "Guard, captain and priest stay together",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 38.38,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 47.38,
+          "nominal_contact": 80.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 5,
+          "start": 9.5,
+          "nominal_contact": 80.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 6,
+      "title": "Do not stop the venom",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 47,
+      "formations": 10,
+      "hp_plus_shield": 12550.0,
+      "contact_threat": 19627.7,
+      "last_spawn_seconds": 78.17,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 90.21,
+      "tactic": "Successive healing escorts and runners",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 35.1,
+          "nominal_contact": 71.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 7,
+          "start": 7.5,
+          "nominal_contact": 78.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 42.1,
+          "nominal_contact": 78.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 7,
+          "start": 14.5,
+          "nominal_contact": 85.21,
+          "reference_progress_cm": 5600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 49.1,
+          "nominal_contact": 85.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 76.52,
+          "nominal_contact": 90.21,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "wave": 7,
+      "title": "The second peak",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 54,
+      "formations": 10,
+      "hp_plus_shield": 14205.0,
+      "contact_threat": 22468.3,
+      "last_spawn_seconds": 68.0,
+      "first_nominal_contact": 14.18,
+      "last_nominal_contact": 95.28,
+      "tactic": "Next escort arrives before the first clears",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 45.45,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 78.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 51.45,
+          "nominal_contact": 84.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 6.5,
+          "nominal_contact": 84.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 57.45,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 12.5,
+          "nominal_contact": 90.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 65.8,
+          "nominal_contact": 95.28,
+          "reference_progress_cm": 5600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 14.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 3,
+          "start": 18.5,
+          "nominal_contact": 42.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Short-road probe",
+          "units": 2,
+          "start": 34.5,
+          "nominal_contact": 48.18,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 1,
+      "title": "Two roads for now",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 9,
+      "formations": 2,
+      "hp_plus_shield": 1350.0,
+      "contact_threat": 2250.0,
+      "last_spawn_seconds": 5.05,
+      "first_nominal_contact": 26.43,
+      "last_nominal_contact": 26.43,
+      "tactic": "Keep a basic defense on both outside roads",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 2.35,
+          "nominal_contact": 26.43,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 2,
+      "title": "Prepare the middle",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 16,
+      "formations": 4,
+      "hp_plus_shield": 2160.0,
+      "contact_threat": 5153.8,
+      "last_spawn_seconds": 23.94,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 37.57,
+      "tactic": "G2 main attack; G1 runners",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 12.84,
+          "nominal_contact": 27.57,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 10.5,
+          "nominal_contact": 34.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 3,
+          "start": 22.84,
+          "nominal_contact": 37.57,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 3,
+      "title": "A third gate opens",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 22,
+      "formations": 5,
+      "hp_plus_shield": 4724.0,
+      "contact_threat": 7151.0,
+      "last_spawn_seconds": 28.91,
+      "first_nominal_contact": 20.87,
+      "last_nominal_contact": 49.39,
+      "tactic": "G3 scouts; G1 and G2 keep their main forces",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 15.31,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 10.5,
+          "nominal_contact": 49.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 25.31,
+          "nominal_contact": 49.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 3,
+          "role": "New gate probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 20.87,
+          "reference_progress_cm": 2200,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 4,
+      "title": "Stones behind shields",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 20,
+      "formations": 4,
+      "hp_plus_shield": 4302.0,
+      "contact_threat": 8440.9,
+      "last_spawn_seconds": 39.68,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 49.61,
+      "tactic": "Slingers break walls behind G2 guards",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 28.03,
+          "nominal_contact": 39.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 10.5,
+          "nominal_contact": 46.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 38.03,
+          "nominal_contact": 49.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 5,
+      "title": "Two fronts and a feint",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 28,
+      "formations": 6,
+      "hp_plus_shield": 7158.0,
+      "contact_threat": 12722.0,
+      "last_spawn_seconds": 39.9,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 51.39,
+      "tactic": "Healing escort, runners and a third-road probe",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 28.7,
+          "nominal_contact": 42.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 8.83,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 9.5,
+          "nominal_contact": 48.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 37.7,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 19.83,
+          "nominal_contact": 50.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 6,
+      "title": "Rotating pressure",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 36,
+      "formations": 6,
+      "hp_plus_shield": 7683.0,
+      "contact_threat": 15609.9,
+      "last_spawn_seconds": 39.01,
+      "first_nominal_contact": 32.39,
+      "last_nominal_contact": 48.39,
+      "tactic": "Main attacks rotate through all three gates",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 7,
+          "start": 1.83,
+          "nominal_contact": 32.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 19.65,
+          "nominal_contact": 34.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 27.7,
+          "nominal_contact": 41.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 7,
+          "start": 10.28,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 36.81,
+          "nominal_contact": 48.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "wave": 7,
+      "title": "Break, dash, escort",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 52,
+      "formations": 8,
+      "hp_plus_shield": 13177.0,
+      "contact_threat": 22448.4,
+      "last_spawn_seconds": 44.23,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 53.61,
+      "tactic": "Wall breakers, runners, then another escort",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 8,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 6.06,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 8,
+          "start": 28.93,
+          "nominal_contact": 42.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 12.06,
+          "nominal_contact": 42.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 15.78,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 3,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 18.06,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 42.03,
+          "nominal_contact": 53.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 5,
+          "start": 10.72,
+          "nominal_contact": 49.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 1,
+      "title": "The convoy road",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 9,
+      "formations": 2,
+      "hp_plus_shield": 1960.0,
+      "contact_threat": 2958.6,
+      "last_spawn_seconds": 18.01,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 39.39,
+      "tactic": "A guarded main attack from the start",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 4,
+          "start": 15.31,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 2,
+      "title": "Three gates in play",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 13,
+      "formations": 3,
+      "hp_plus_shield": 2910.0,
+      "contact_threat": 4358.6,
+      "last_spawn_seconds": 11.0,
+      "first_nominal_contact": 20.87,
+      "last_nominal_contact": 33.33,
+      "tactic": "G3 probe while both main roads keep attacking",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally escort",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 7.4,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 3,
+          "role": "New gate probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 20.87,
+          "reference_progress_cm": 2200,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 3,
+      "title": "One short pause",
+      "recovery": true,
+      "main_gate": 3,
+      "units": 5,
+      "formations": 1,
+      "hp_plus_shield": 750.0,
+      "contact_threat": 1250.0,
+      "last_spawn_seconds": 4.1,
+      "first_nominal_contact": 20.87,
+      "last_nominal_contact": 20.87,
+      "tactic": "G3 only: a compact basic group",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 20.87,
+          "reference_progress_cm": 2200,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 4,
+      "title": "A complete escort",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 22,
+      "formations": 4,
+      "hp_plus_shield": 8274.0,
+      "contact_threat": 10855.4,
+      "last_spawn_seconds": 19.43,
+      "first_nominal_contact": 35.85,
+      "last_nominal_contact": 46.85,
+      "tactic": "Guard + captain + priest",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 35.85,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 5,
+          "start": 3.03,
+          "nominal_contact": 35.85,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 11.5,
+          "nominal_contact": 46.85,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 5,
+          "start": 14.03,
+          "nominal_contact": 46.85,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 5,
+      "title": "Convoys together",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 26,
+      "formations": 4,
+      "hp_plus_shield": 8502.0,
+      "contact_threat": 11457.6,
+      "last_spawn_seconds": 21.3,
+      "first_nominal_contact": 33.33,
+      "last_nominal_contact": 42.33,
+      "tactic": "Two guarded fronts arrive together",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 5.55,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 7,
+          "start": 9.5,
+          "nominal_contact": 42.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 14.55,
+          "nominal_contact": 42.33,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 6,
+      "title": "Behind the convoy",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 36,
+      "formations": 6,
+      "hp_plus_shield": 12223.0,
+      "contact_threat": 16546.6,
+      "last_spawn_seconds": 20.11,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 46.61,
+      "tactic": "Escorts repeat while slingers pressure G3",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 8,
+          "start": 1.26,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 4,
+          "start": 9.06,
+          "nominal_contact": 39.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 8,
+          "start": 8.26,
+          "nominal_contact": 43.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 7.5,
+          "nominal_contact": 43.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 4,
+          "start": 16.06,
+          "nominal_contact": 46.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "wave": 7,
+      "title": "The shield caravan",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 60,
+      "formations": 9,
+      "hp_plus_shield": 18888.0,
+      "contact_threat": 26001.5,
+      "last_spawn_seconds": 33.06,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 51.39,
+      "tactic": "Three gates relay two overlapping main peaks",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 11.61,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 5,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 17.61,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 6.5,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 5,
+          "start": 11.28,
+          "nominal_contact": 47.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 8,
+          "start": 23.61,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 12.5,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 5,
+          "start": 15.28,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 1,
+      "title": "Immediate coverage",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 10,
+      "formations": 2,
+      "hp_plus_shield": 2110.0,
+      "contact_threat": 3208.6,
+      "last_spawn_seconds": 14.29,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 36.61,
+      "tactic": "Two roads threaten the farm from wave one",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 10.69,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 2,
+      "title": "Organized pressure",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 13,
+      "formations": 3,
+      "hp_plus_shield": 2686.0,
+      "contact_threat": 5365.9,
+      "last_spawn_seconds": 27.37,
+      "first_nominal_contact": 20.87,
+      "last_nominal_contact": 38.85,
+      "tactic": "G3 probe; both original roads keep their main forces",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally escort",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 35.85,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 25.17,
+          "nominal_contact": 38.85,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "New gate probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 20.87,
+          "reference_progress_cm": 2200,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 3,
+      "title": "Different jobs",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 14,
+      "formations": 3,
+      "hp_plus_shield": 3556.0,
+      "contact_threat": 6179.3,
+      "last_spawn_seconds": 26.52,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 39.61,
+      "tactic": "Healers, runners and wall breakers split gates",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 6.06,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 24.87,
+          "nominal_contact": 39.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 4,
+      "title": "Crack the wall",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 24,
+      "formations": 4,
+      "hp_plus_shield": 5254.0,
+      "contact_threat": 10711.7,
+      "last_spawn_seconds": 39.9,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 51.39,
+      "tactic": "Shielded slingers with runner pressure",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 28.7,
+          "nominal_contact": 42.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 7,
+          "start": 9.5,
+          "nominal_contact": 48.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 37.7,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 5,
+      "title": "Move the main attack",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 32,
+      "formations": 6,
+      "hp_plus_shield": 8601.0,
+      "contact_threat": 15051.6,
+      "last_spawn_seconds": 41.01,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 50.39,
+      "tactic": "Support teams switch their main entrance",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 30.81,
+          "nominal_contact": 42.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 11.28,
+          "nominal_contact": 47.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 38.81,
+          "nominal_contact": 50.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 10.5,
+          "nominal_contact": 49.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 6,
+      "title": "Hold two, watch three",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 42,
+      "formations": 6,
+      "hp_plus_shield": 10903.0,
+      "contact_threat": 18223.9,
+      "last_spawn_seconds": 37.9,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 49.39,
+      "tactic": "Two sustained fronts, third-road strikes",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Full escort",
+          "units": 9,
+          "start": 11.61,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 28.7,
+          "nominal_contact": 42.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Full escort",
+          "units": 9,
+          "start": 18.61,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 7,
+          "start": 7.5,
+          "nominal_contact": 46.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 5,
+          "start": 35.7,
+          "nominal_contact": 49.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 7,
+      "title": "No long recovery",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 69,
+      "formations": 9,
+      "hp_plus_shield": 20265.0,
+      "contact_threat": 28409.6,
+      "last_spawn_seconds": 24.81,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 48.61,
+      "tactic": "Three gates attack in repeated overlaps",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 1.26,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 6.06,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 7.26,
+          "nominal_contact": 42.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 6.5,
+          "nominal_contact": 42.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 14.06,
+          "nominal_contact": 44.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 13.26,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 12.5,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 18.06,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "wave": 8,
+      "title": "Relentless harvest",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 84,
+      "formations": 10,
+      "hp_plus_shield": 20533.0,
+      "contact_threat": 37276.6,
+      "last_spawn_seconds": 44.21,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 54.39,
+      "tactic": "Breakers, escort core, then a mixed fast tail",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 8,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 10,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 9,
+          "start": 8.83,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 8,
+          "start": 10.04,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Full escort",
+          "units": 10,
+          "start": 12.56,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 3,
+          "role": "Full escort",
+          "units": 9,
+          "start": 17.61,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 8,
+          "start": 36.65,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 10,
+          "start": 37.7,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 9,
+          "start": 39.81,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Guard + priest",
+          "units": 3,
+          "start": 23.83,
+          "nominal_contact": 54.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "title": "A serious opening",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 11,
+      "formations": 2,
+      "hp_plus_shield": 2485.0,
+      "contact_threat": 3758.6,
+      "last_spawn_seconds": 19.81,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 39.39,
+      "tactic": "Two organized fronts",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Shield escort",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 6,
+          "start": 15.31,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "title": "The escort returns",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 13,
+      "formations": 3,
+      "hp_plus_shield": 3072.0,
+      "contact_threat": 4469.9,
+      "last_spawn_seconds": 11.0,
+      "first_nominal_contact": 20.87,
+      "last_nominal_contact": 33.33,
+      "tactic": "G3 probe; both original roads keep their main forces",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Farm patrol",
+          "units": 5,
+          "start": 7.4,
+          "nominal_contact": 33.33,
+          "reference_progress_cm": 2800,
+          "march_speed": 108.0
+        },
+        {
+          "gate": 3,
+          "role": "New gate probe",
+          "units": 2,
+          "start": 0.5,
+          "nominal_contact": 20.87,
+          "reference_progress_cm": 2200,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "title": "First encirclement",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 14,
+      "formations": 3,
+      "hp_plus_shield": 5531.0,
+      "contact_threat": 7300.2,
+      "last_spawn_seconds": 18.36,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 39.39,
+      "tactic": "All three gates form the first main peak",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 6,
+          "start": 11.61,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 5,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 3,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "title": "The only breather",
+      "recovery": true,
+      "main_gate": 2,
+      "units": 7,
+      "formations": 1,
+      "hp_plus_shield": 1050.0,
+      "contact_threat": 1750.0,
+      "last_spawn_seconds": 5.9,
+      "first_nominal_contact": 24.57,
+      "last_nominal_contact": 24.57,
+      "tactic": "One short basic force; use the time well",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Farm patrol",
+          "units": 7,
+          "start": 0.5,
+          "nominal_contact": 24.57,
+          "reference_progress_cm": 2600,
+          "march_speed": 108.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "title": "Beyond the first peak",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 34,
+      "formations": 6,
+      "hp_plus_shield": 10338.0,
+      "contact_threat": 16417.1,
+      "last_spawn_seconds": 39.68,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 49.61,
+      "tactic": "Three different teams exceed wave three",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 7,
+          "start": 1.26,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 28.03,
+          "nominal_contact": 39.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 7,
+          "start": 11.26,
+          "nominal_contact": 46.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 6,
+          "start": 10.5,
+          "nominal_contact": 46.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 4,
+          "start": 38.03,
+          "nominal_contact": 49.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "title": "Break and run",
+      "recovery": false,
+      "main_gate": 2,
+      "units": 48,
+      "formations": 6,
+      "hp_plus_shield": 10746.0,
+      "contact_threat": 21982.2,
+      "last_spawn_seconds": 40.23,
+      "first_nominal_contact": 36.61,
+      "last_nominal_contact": 50.61,
+      "tactic": "Wall breakers and runners relay all gates",
+      "groups": [
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 9,
+          "start": 0.5,
+          "nominal_contact": 36.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 7,
+          "start": 27.03,
+          "nominal_contact": 38.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 9,
+          "start": 12.06,
+          "nominal_contact": 42.61,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 7,
+          "start": 29.87,
+          "nominal_contact": 44.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 9,
+          "start": 9.72,
+          "nominal_contact": 48.61,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 7,
+          "start": 36.93,
+          "nominal_contact": 50.61,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "title": "Two encirclements",
+      "recovery": false,
+      "main_gate": 3,
+      "units": 69,
+      "formations": 9,
+      "hp_plus_shield": 21849.0,
+      "contact_threat": 30243.7,
+      "last_spawn_seconds": 34.41,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 51.39,
+      "tactic": "Repeated three-gate overlaps",
+      "groups": [
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 11.61,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 17.61,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 6.5,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 11.28,
+          "nominal_contact": 47.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Rally + healing",
+          "units": 9,
+          "start": 23.61,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Guard + priest",
+          "units": 8,
+          "start": 12.5,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 6,
+          "start": 15.28,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "title": "The last harvest",
+      "recovery": false,
+      "main_gate": 1,
+      "units": 84,
+      "formations": 10,
+      "hp_plus_shield": 21637.0,
+      "contact_threat": 38689.9,
+      "last_spawn_seconds": 43.66,
+      "first_nominal_contact": 39.39,
+      "last_nominal_contact": 54.39,
+      "tactic": "Breakers, full escort, then runners + support",
+      "groups": [
+        {
+          "gate": 1,
+          "role": "Wall breakers",
+          "units": 10,
+          "start": 0.5,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 2,
+          "role": "Wall breakers",
+          "units": 9,
+          "start": 3.28,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 3,
+          "role": "Wall breakers",
+          "units": 8,
+          "start": 8.83,
+          "nominal_contact": 39.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 72.0
+        },
+        {
+          "gate": 1,
+          "role": "Full escort",
+          "units": 10,
+          "start": 10.04,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 2,
+          "role": "Full escort",
+          "units": 9,
+          "start": 12.56,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 3,
+          "role": "Full escort",
+          "units": 8,
+          "start": 17.61,
+          "nominal_contact": 45.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 79.2
+        },
+        {
+          "gate": 1,
+          "role": "Runner flank",
+          "units": 10,
+          "start": 36.65,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2800,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Runner flank",
+          "units": 9,
+          "start": 37.7,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 3,
+          "role": "Runner flank",
+          "units": 8,
+          "start": 39.81,
+          "nominal_contact": 51.39,
+          "reference_progress_cm": 2200,
+          "march_speed": 190.0
+        },
+        {
+          "gate": 2,
+          "role": "Guard + priest",
+          "units": 3,
+          "start": 18.28,
+          "nominal_contact": 54.39,
+          "reference_progress_cm": 2600,
+          "march_speed": 72.0
+        }
+      ]
+    }
+  ],
+  "notes": "Nominal contact uses an unobstructed shared reference 20 m before the pigsty; actual queues, towers and slows can delay it."
+}

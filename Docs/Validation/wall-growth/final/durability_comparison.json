@@ -1,0 +1,43 @@
+{
+  "notes": "Native-engine staged fixtures, not complete campaign playtests. Siege has six rank-four runners, captain aura and guard boss; continuous keeps eighteen live rank-four runners via replacement. No supporting attack towers or healing. Raw receives fixed 100 DPS. Tier-five self-repair remains active. Limits: siege20s, continuous45s, raw60s.",
+  "runner_tier": 4,
+  "runner_health": 660,
+  "cases": [
+    {
+      "scenario": "siege",
+      "branch": "fortified",
+      "seconds": 20.0,
+      "extra": "remaining_hp=237.8 max_hp=5040.0"
+    },
+    {
+      "scenario": "siege",
+      "branch": "briar",
+      "seconds": 12.53,
+      "extra": "remaining_hp=0.0 max_hp=3360.0"
+    },
+    {
+      "scenario": "raw",
+      "branch": "fortified",
+      "seconds": 53.63,
+      "extra": "incoming_dps=100"
+    },
+    {
+      "scenario": "raw",
+      "branch": "briar",
+      "seconds": 35.77,
+      "extra": "incoming_dps=100"
+    },
+    {
+      "scenario": "continuous",
+      "branch": "fortified",
+      "seconds": 18.5,
+      "extra": "replacement_runners=0 remaining_hp=0.0"
+    },
+    {
+      "scenario": "continuous",
+      "branch": "briar",
+      "seconds": 11.63,
+      "extra": "replacement_runners=3 remaining_hp=0.0"
+    }
+  ]
+}

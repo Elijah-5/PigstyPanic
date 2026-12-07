@@ -1,0 +1,16 @@
+{
+	"scenario": "crowd-wall-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 13.300443649291992,
+	"level": 6,
+	"wave": 1,
+	"corn": 270,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"rendered crowd continues through the destroyed wall"
+	],
+	"failures": []
+}

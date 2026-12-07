@@ -1,0 +1,166 @@
+{
+  "models": {
+    "02_farmhand": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 160,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx"
+    },
+    "05_captain": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 165,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Sunstone_Squire_20261205_texture.fbx"
+    },
+    "04_heavy": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 175,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx"
+    },
+    "08_pumpkin_mortar": {
+      "file": "Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 150,
+      "yaw": -90,
+      "animations": {}
+    },
+    "06_pigsty": {
+      "file": "Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 300,
+      "yaw": 0,
+      "animations": {}
+    },
+    "01_pig": {
+      "file": "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 65,
+      "yaw": -90,
+      "animations": {}
+    },
+    "07_corn_launcher": {
+      "file": "Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 150,
+      "yaw": 180,
+      "animations": {}
+    },
+    "03_runner": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 155,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx"
+    },
+    "09_corn_patch": {
+      "file": "Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 140,
+      "yaw": 0,
+      "animations": {}
+    },
+    "11_slinger": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 160,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx"
+    },
+    "10_priest": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 165,
+      "yaw": -90,
+      "animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "texture_file": "Meshy_AI_Solar_Champion_20261205_texture.fbx"
+    },
+    "14_bee": {
+      "file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 32,
+      "yaw": -90,
+      "animations": {}
+    },
+    "12_mud_sprinkler": {
+      "file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 150,
+      "yaw": 0,
+      "animations": {}
+    },
+    "13_beehive": {
+      "file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+      "rigged": false,
+      "height_cm": 150,
+      "yaw": -90,
+      "animations": {},
+      "pitch": 0
+    },
+    "18_saboteur": {
+      "file": "MeshyRig/MeshyHumanoid.fbx",
+      "rigged": true,
+      "height_cm": 160,
+      "yaw": -90,
+      "animations": {
+        "idle": "MeshyRig/Idle.fbx",
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx"
+      },
+      "texture_file": "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.fbx"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+level,wave,title,recovery,main_gate,units,formations,hp_plus_shield,contact_threat,last_spawn_seconds,first_nominal_contact,last_nominal_contact,tactic
+1,1,First steps,False,1,4,2,600.0,1000.0,13.4,26.43,38.43,G1: two small farming parties
+1,2,Watch both gates,False,2,6,2,900.0,1500.0,14.3,24.57,38.43,"G2 first, then G1: cover both roads"
+1,3,First squeeze,False,1,8,2,1200.0,2000.0,5.05,26.43,26.43,G1 + G2 arrive together
+1,4,Keep firing,False,2,14,4,2100.0,3500.0,15.05,26.43,36.43,G2 reinforcements while G1 stays busy
+1,5,Last-minute dash,False,1,16,4,2160.0,5153.8,23.84,26.43,36.43,Farmers first; runners flank the busy road
+2,1,Farm patrol,False,2,6,2,900.0,1500.0,14.3,24.57,36.57,G2: two small farmer groups
+2,2,Quick warning,False,1,6,2,820.0,1884.6,16.29,26.43,29.43,G1 farmers draw fire; G2 runners follow
+2,3,Caught in between,False,2,16,4,2160.0,5153.8,22.94,24.57,36.57,G2 main force; runners reach G1 during combat
+2,4,Switch sides,False,1,20,4,2680.0,6538.5,25.39,26.43,37.43,Main attack switches to G1
+2,5,The real raid,False,2,30,7,4100.0,9423.1,27.34,14.18,40.43,"Probe, two-road assault, then a runner tail"
+3,1,Cover the farm,False,1,7,2,1050.0,1750.0,4.15,26.43,26.43,G1 + G2: basic coverage
+3,2,Keep some corn ready,False,2,8,2,1080.0,2576.9,13.94,24.57,27.57,"G2 farmers, G1 runners"
+3,3,The first shield,False,1,9,2,1960.0,2958.6,18.01,39.39,39.39,One G1 guard escort; G2 stays active
+3,4,Another escort,False,2,14,4,3320.0,4917.2,23.49,36.61,47.61,G2 guarded groups arrive in two batches
+3,5,Two shield fronts,False,1,20,4,5440.0,7834.5,15.68,39.39,46.39,Guard escorts on both roads
+3,6,Break the vanguard,False,2,26,5,6180.0,10103.7,38.3,39.39,51.39,"Two guarded peaks, then runners"
+4,1,Short road first,False,2,12,4,1720.0,3384.6,20.3,14.18,62.35,G2 attacks first; G1 uses the long road
+4,2,Crossing attacks,False,1,23,6,3050.0,7673.1,52.32,14.18,64.35,Long-road farmers and short-road runners
+4,3,A short breather,True,2,4,1,600.0,1000.0,3.2,24.57,24.57,G2 only: one compact basic group
+4,4,"Left shield, right dash",False,1,25,7,4490.0,9974.9,78.24,14.18,90.28,G1 guards; G2 runners arrive during combat
+4,5,Change the main road,False,2,33,8,7373.0,13065.8,62.45,14.18,90.28,"G2 shield force, G1 reinforcements"
+4,6,Orchard pincer,False,1,44,10,10651.0,17700.6,83.24,14.18,95.28,Repeated two-road peaks; the tail changes sides
+5,1,An organized raid,False,2,12,4,2330.0,4093.2,20.3,14.18,52.35,G2 shield escort; G1 basic pressure
+5,2,No empty road,False,1,23,6,3050.0,7673.1,51.32,14.18,63.35,Farmers draw fire; runners switch roads
+5,3,Brief regroup,True,2,5,1,750.0,1250.0,4.1,24.57,24.57,G2 only: a short farmer group
+5,4,The rally convoy,False,1,25,7,4830.0,10294.9,72.17,14.18,84.21,Captains follow G1 guards
+5,5,Rally on the other side,False,2,26,4,5418.0,11207.3,16.6,33.33,43.33,G2 rally convoy; G1 stays engaged
+5,6,Two rally peaks,False,1,47,10,12001.0,19271.5,76.17,14.18,88.21,Repeated captain escorts and runner tails
+6,1,Prepare the hive,False,2,14,4,2020.0,3884.6,31.88,14.18,52.35,Two basic fronts; leave room for support
+6,2,A test of coverage,False,2,16,4,2160.0,5153.8,17.5,26.97,40.97,Short-road pressure before healer escorts
+6,3,The first priest,False,2,17,4,3215.0,5436.1,22.99,14.18,52.35,G2 guard + priest; G1 basic group
+6,4,Healing under fire,False,1,25,7,4952.0,10417.3,79.24,14.18,91.28,G1 healing escort; G2 runner flank
+6,5,Two healing convoys,False,2,29,7,8315.0,12371.7,54.13,14.18,80.21,"Guard, captain and priest stay together"
+6,6,Do not stop the venom,False,1,47,10,12550.0,19627.7,78.17,14.18,90.21,Successive healing escorts and runners
+6,7,The second peak,False,2,54,10,14205.0,22468.3,68.0,14.18,95.28,Next escort arrives before the first clears
+7,1,Two roads for now,False,1,9,2,1350.0,2250.0,5.05,26.43,26.43,Keep a basic defense on both outside roads
+7,2,Prepare the middle,False,2,16,4,2160.0,5153.8,23.94,24.57,37.57,G2 main attack; G1 runners
+7,3,A third gate opens,False,1,22,5,4724.0,7151.0,28.91,20.87,49.39,G3 scouts; G1 and G2 keep their main forces
+7,4,Stones behind shields,False,2,20,4,4302.0,8440.9,39.68,36.61,49.61,Slingers break walls behind G2 guards
+7,5,Two fronts and a feint,False,1,28,6,7158.0,12722.0,39.9,39.39,51.39,"Healing escort, runners and a third-road probe"
+7,6,Rotating pressure,False,3,36,6,7683.0,15609.9,39.01,32.39,48.39,Main attacks rotate through all three gates
+7,7,"Break, dash, escort",False,2,52,8,13177.0,22448.4,44.23,36.61,53.61,"Wall breakers, runners, then another escort"
+8,1,The convoy road,False,1,9,2,1960.0,2958.6,18.01,39.39,39.39,A guarded main attack from the start
+8,2,Three gates in play,False,2,13,3,2910.0,4358.6,11.0,20.87,33.33,G3 probe while both main roads keep attacking
+8,3,One short pause,True,3,5,1,750.0,1250.0,4.1,20.87,20.87,G3 only: a compact basic group
+8,4,A complete escort,False,1,22,4,8274.0,10855.4,19.43,35.85,46.85,Guard + captain + priest
+8,5,Convoys together,False,2,26,4,8502.0,11457.6,21.3,33.33,42.33,Two guarded fronts arrive together
+8,6,Behind the convoy,False,1,36,6,12223.0,16546.6,20.11,36.61,46.61,Escorts repeat while slingers pressure G3
+8,7,The shield caravan,False,3,60,9,18888.0,26001.5,33.06,39.39,51.39,Three gates relay two overlapping main peaks
+9,1,Immediate coverage,False,2,10,2,2110.0,3208.6,14.29,36.61,36.61,Two roads threaten the farm from wave one
+9,2,Organized pressure,False,1,13,3,2686.0,5365.9,27.37,20.87,38.85,G3 probe; both original roads keep their main forces
+9,3,Different jobs,False,3,14,3,3556.0,6179.3,26.52,36.61,39.61,"Healers, runners and wall breakers split gates"
+9,4,Crack the wall,False,1,24,4,5254.0,10711.7,39.9,39.39,51.39,Shielded slingers with runner pressure
+9,5,Move the main attack,False,2,32,6,8601.0,15051.6,41.01,39.39,50.39,Support teams switch their main entrance
+9,6,"Hold two, watch three",False,3,42,6,10903.0,18223.9,37.9,39.39,49.39,"Two sustained fronts, third-road strikes"
+9,7,No long recovery,False,1,69,9,20265.0,28409.6,24.81,36.61,48.61,Three gates attack in repeated overlaps
+9,8,Relentless harvest,False,2,84,10,20533.0,37276.6,44.21,39.39,54.39,"Breakers, escort core, then a mixed fast tail"
+10,1,A serious opening,False,1,11,2,2485.0,3758.6,19.81,39.39,39.39,Two organized fronts
+10,2,The escort returns,False,2,13,3,3072.0,4469.9,11.0,20.87,33.33,G3 probe; both original roads keep their main forces
+10,3,First encirclement,False,3,14,3,5531.0,7300.2,18.36,39.39,39.39,All three gates form the first main peak
+10,4,The only breather,True,2,7,1,1050.0,1750.0,5.9,24.57,24.57,One short basic force; use the time well
+10,5,Beyond the first peak,False,1,34,6,10338.0,16417.1,39.68,36.61,49.61,Three different teams exceed wave three
+10,6,Break and run,False,2,48,6,10746.0,21982.2,40.23,36.61,50.61,Wall breakers and runners relay all gates
+10,7,Two encirclements,False,3,69,9,21849.0,30243.7,34.41,39.39,51.39,Repeated three-gate overlaps
+10,8,The last harvest,False,1,84,10,21637.0,38689.9,43.66,39.39,54.39,"Breakers, full escort, then runners + support"

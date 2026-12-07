@@ -1,0 +1,32 @@
+[
+  {
+    "name": "nuclear_blast",
+    "seconds": 3.2,
+    "rate": 48000,
+    "peak": 0.84,
+    "rms": 0.21701632010004368,
+    "lowpass_250hz_energy_fraction": 0.9256338860466631,
+    "sharp_band_energy_fraction": 0.0020145147393705706,
+    "origin": "Original procedural synthesis; no external samples"
+  },
+  {
+    "name": "queen_dash",
+    "seconds": 0.095,
+    "rate": 48000,
+    "peak": 0.84,
+    "rms": 0.2153032779885857,
+    "lowpass_250hz_energy_fraction": 0.004211784142032655,
+    "sharp_band_energy_fraction": 0.38254637922177315,
+    "origin": "Original procedural synthesis; no external samples"
+  },
+  {
+    "name": "queen_sting",
+    "seconds": 0.155,
+    "rate": 48000,
+    "peak": 0.84,
+    "rms": 0.07595392964259741,
+    "lowpass_250hz_energy_fraction": 0.01015147077811519,
+    "sharp_band_energy_fraction": 0.40182568794728607,
+    "origin": "Original procedural synthesis; no external samples"
+  }
+]

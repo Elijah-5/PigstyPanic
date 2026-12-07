@@ -1,0 +1,2810 @@
+{
+  "original_model_budget": 8,
+  "user_authorized_existing_expansion": 6,
+  "model_budget": 14,
+  "delivered_model_slots": 14,
+  "models": [
+    {
+      "slot": "01_pig",
+      "name": "小猪 Daisy",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.zip",
+      "archive_sha256": "e61513e5b4020877d684567497abb7705b6df87897c796a4a3d78905a2acf7ef",
+      "triangles": 2894,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 65,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+          "bytes": 5933228,
+          "sha256": "07467b3a76385aa624185ccdebf8357d48029d58f04bd5c712a88bbe7ce32596"
+        },
+        {
+          "file": "SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.png",
+          "bytes": 2414180,
+          "sha256": "b6cf0ff87e6f3a455485da8c3e857746034fd54dce19092450934f9431925f11"
+        },
+        {
+          "file": "SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_metallic.png",
+          "bytes": 260209,
+          "sha256": "11aabb0d240c0cad914fa86cbb96378e9a091c57e961a941618e4ed69b1af4ab"
+        },
+        {
+          "file": "SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_normal.png",
+          "bytes": 3083572,
+          "sha256": "120339d9ef19e7ccba181ce9b273b628193e407f5f2feecf1c4000869838ac1a"
+        },
+        {
+          "file": "SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_roughness.png",
+          "bytes": 1800000,
+          "sha256": "2bf083857e68284a14b2f8dbb80cabf7027aba27065370231ceb2ad08e5dd853"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "02_farmhand",
+      "name": "普通农夫",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.zip",
+      "archive_sha256": "0102cf5c646ac43db9bb02a0729b72966645d9ac1c1e9282fccf89d2f5d0cb00",
+      "triangles": 5606,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 160,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+          "bytes": 7616588,
+          "sha256": "3a59246cb88f7a3ecdf85c78500a93db8feea6de5077d3b7137e0c1146ad69a8"
+        },
+        {
+          "file": "SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.png",
+          "bytes": 3942396,
+          "sha256": "cf982e7fac7867a60078c8d9dd2fcbfe2719f451f520d775699dcf8100bf84d1"
+        },
+        {
+          "file": "SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_metallic.png",
+          "bytes": 21525,
+          "sha256": "605d3b7d368047da77163912d4b736e71e2ea84b1a6b32fe4017e0b0047befbe"
+        },
+        {
+          "file": "SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_normal.png",
+          "bytes": 4393855,
+          "sha256": "e5061f409214fca0c169f4440217db8ef454832b3bb14e77ae22bf35c20c5979"
+        },
+        {
+          "file": "SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_roughness.png",
+          "bytes": 951227,
+          "sha256": "a51fef1329332fdc05c9bac4c34dcced56d3cb183f6b0a0b5d518d5f4230c734"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "02_farmhand",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "02_farmhand",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "02_farmhand",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "02_farmhand",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "02_farmhand",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "02_farmhand",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "03_runner",
+      "name": "快速跑者",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Orange_Headband_Hero_20261205_texture.zip",
+      "archive_sha256": "01dccd1603170a30bad4f65cb1e48c801c13764859857f39b43942c033e77c6a",
+      "triangles": 4730,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 155,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+          "bytes": 7697596,
+          "sha256": "51c323f07663625a0ce2652da66b645c8f47eb6ab789aff5ffac0ba054662b7e"
+        },
+        {
+          "file": "SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.png",
+          "bytes": 4416859,
+          "sha256": "12f68463a04f8a2ae803285a9ea85c94683aa30482f07152b4100101620b4ec6"
+        },
+        {
+          "file": "SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_metallic.png",
+          "bytes": 33550,
+          "sha256": "5270a91a4e3b23234b71cc82f035922a7bb21b98d618b92e536f780f8d741b07"
+        },
+        {
+          "file": "SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_normal.png",
+          "bytes": 4291980,
+          "sha256": "24caa2d1df9fcd6fd9a16f8d1b1d7e987d464d2956160858cd3f5a8517f1852e"
+        },
+        {
+          "file": "SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_roughness.png",
+          "bytes": 918534,
+          "sha256": "5a46abe23bee4dbcce718620590c0dbfd74e9a4bde3f1a670f8896ac7910ecbe"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "03_runner",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "03_runner",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "03_runner",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "03_runner",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "03_runner",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "03_runner",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "04_heavy",
+      "name": "重装铁匠",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.zip",
+      "archive_sha256": "3698a3425289f91494ebc6ec3cbb3368e05fa82a0243b62619812059d6b2f26c",
+      "triangles": 5690,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 175,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+          "bytes": 8137612,
+          "sha256": "7628e688d405abd2bd6d4089ac705d63be9f0c311da3492e79441fe7f1efd6aa"
+        },
+        {
+          "file": "SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.png",
+          "bytes": 4116016,
+          "sha256": "e855f11539ef027028e043a2a636421488160c7a0f577f91cce378a92fd79840"
+        },
+        {
+          "file": "SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_metallic.png",
+          "bytes": 28217,
+          "sha256": "b3c46c2c748cdf9b78023d016899de2bc84bf7fe4c8c74ed5d7340994b0e4675"
+        },
+        {
+          "file": "SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_normal.png",
+          "bytes": 4746429,
+          "sha256": "07ed7cf5e24da35921df9ffcd0e3b1d1cad9ac4f17457d665865a8ba59694173"
+        },
+        {
+          "file": "SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_roughness.png",
+          "bytes": 1011623,
+          "sha256": "7ea50f072e6d7cc739597771ba7f8dfa50156030258902edf165a5ce4270a771"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "04_heavy",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "04_heavy",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "04_heavy",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "04_heavy",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "04_heavy",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "04_heavy",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "05_captain",
+      "name": "鼓舞队长",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunstone_Squire_20261205_texture.zip",
+      "archive_sha256": "bbc1f40dc2bccb736804e879c5ff8d6bcc8cfc84abcfb494a461e32cbf68a88a",
+      "triangles": 5682,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 165,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+          "bytes": 7938140,
+          "sha256": "73c91de1d6f1ec928289045054abd768c80f925e5740300786f42a48bbaac276"
+        },
+        {
+          "file": "SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.png",
+          "bytes": 3771124,
+          "sha256": "dd4b862f55354dab00ae12e2007e939efb6b6548b59ea59624664c837b94ca50"
+        },
+        {
+          "file": "SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_metallic.png",
+          "bytes": 151480,
+          "sha256": "3567fa81a7e4d33bc9559d52ba4a1c7e648116df3a034791b6b13b36ddb63996"
+        },
+        {
+          "file": "SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_normal.png",
+          "bytes": 4607234,
+          "sha256": "d32df9d4eb89907993577c1943123b2034fa7ba5ed35876778ac0e3d9064f963"
+        },
+        {
+          "file": "SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_roughness.png",
+          "bytes": 1008320,
+          "sha256": "3a6b84bb9fbf2603f8a74e89b92d106e2889e6b91900f8467808831f2a25a927"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "05_captain",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "05_captain",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "05_captain",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "05_captain",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "05_captain",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "05_captain",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "06_pigsty",
+      "name": "猪圈",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Little_Pig_Barn_20261205_texture.zip",
+      "archive_sha256": "8581c8458adb809169005191d5b5ff9100a887d662294f3f88fb1a498dac7382",
+      "triangles": 3588,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 300,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+          "bytes": 5489708,
+          "sha256": "0fa3c5f365fb5d6cf1c2025a9f5ad2989ee0ff63875ddcf8713ef19808d0c561"
+        },
+        {
+          "file": "SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.png",
+          "bytes": 2678745,
+          "sha256": "39559b411dda88f9ba578d860aa304d03d6457ea5cd7da9fe0a6d86d2eee2bf0"
+        },
+        {
+          "file": "SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_metallic.png",
+          "bytes": 294024,
+          "sha256": "0f8a138dad993db0494cbca57bdd76fd3832ffbe44b0e9e21a00a783afdc2249"
+        },
+        {
+          "file": "SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_normal.png",
+          "bytes": 2595520,
+          "sha256": "c9d29897d5b9a605bf061d5f58012398a235291bb2145b57352a8f064393381a"
+        },
+        {
+          "file": "SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_roughness.png",
+          "bytes": 1559594,
+          "sha256": "06b6c88963830305a9c2c91ac30ba96d7c680f3568c48375b45796051246452c"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "07_corn_launcher",
+      "name": "玉米炮",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Cob_Cannon_20261205_texture.zip",
+      "archive_sha256": "c8e46c64e9719b9c12678e2b7d15a8416011c95f2c179c1ee8b0c5a4ac268c54",
+      "triangles": 4112,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 150,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+          "bytes": 6292508,
+          "sha256": "9bcbb4cae77276c2da2459f45113606c3606816ce4a1790a491b9b9586c3d33b"
+        },
+        {
+          "file": "SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.png",
+          "bytes": 3653037,
+          "sha256": "4e8e0e9a06e48961359857dfc049ebc6aaaccb2ee05f4a773d49cc410297c152"
+        },
+        {
+          "file": "SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_metallic.png",
+          "bytes": 158185,
+          "sha256": "da32762725de24d997405d3a85c2b3a0f65d78a3117809ef4896de5d5c5bc3ad"
+        },
+        {
+          "file": "SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_normal.png",
+          "bytes": 3178497,
+          "sha256": "c78e7e0000f437480fa475c2af9203fd6d44ce055ab90ccc929b4accb082f818"
+        },
+        {
+          "file": "SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_roughness.png",
+          "bytes": 1461250,
+          "sha256": "6e1db3107490b00651d621271c032b27c3f3d63e8e93c7f1b5129fdb52d4cb9d"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "08_pumpkin_mortar",
+      "name": "南瓜炮",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Pumpkin_Cannon_20261205_texture.zip",
+      "archive_sha256": "09d1b032a535dc1982be462c6a38a6ed40735db64c1f749ed942fcc44f9ae608",
+      "triangles": 2846,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 150,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+          "bytes": 5786620,
+          "sha256": "94eb18e717d0f7560e1b5e525765848df63e37f209d8c576b8c6e9742dd25f80"
+        },
+        {
+          "file": "SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.png",
+          "bytes": 3877301,
+          "sha256": "d1da8fe5c3e56acfffc75913d655fedcaa076c81d0d2d0f1a600a6841928efc3"
+        },
+        {
+          "file": "SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_metallic.png",
+          "bytes": 136398,
+          "sha256": "8d2c694abed5e855ce730035792b1726d9b95c556cc0c12c76f8c012608e701e"
+        },
+        {
+          "file": "SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_normal.png",
+          "bytes": 2617004,
+          "sha256": "09b7b162e92ed8e742c4d5150601944e5a76ef7018ce2ebc4892de89afbdfb7f"
+        },
+        {
+          "file": "SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_roughness.png",
+          "bytes": 1528229,
+          "sha256": "5f4b90034bd5a3a919b9d241b91a76ccd9f6904ba97ae154afe6477b704a5a57"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "09_corn_patch",
+      "name": "玉米田",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Corn_Patch_Diorama_20261205_texture.zip",
+      "archive_sha256": "1fc770414a83833c22d6f889a34fe39e5a8a6c5fb8425e0bd98ba9f0fe09d920",
+      "triangles": 7676,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 140,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+          "bytes": 8882748,
+          "sha256": "d8a5efa5abc9416c8e43e3be3ea59125b655061e7f74d9fe3bd906d1dade3704"
+        },
+        {
+          "file": "SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.png",
+          "bytes": 4594862,
+          "sha256": "08d554e59a5640c9496765ebc7e9a49e10875d9b82f71ed76f94d5555f032dc2"
+        },
+        {
+          "file": "SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_metallic.png",
+          "bytes": 21625,
+          "sha256": "86601c8f19189e276ac10541f8523ee23a73444f56a49b2249f7f6aea8e9ee29"
+        },
+        {
+          "file": "SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_normal.png",
+          "bytes": 5149675,
+          "sha256": "617da3dc86520dcbbdffe7279176d60ab060c8775eb1191bd4e4f03a4327a55d"
+        },
+        {
+          "file": "SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_roughness.png",
+          "bytes": 1115285,
+          "sha256": "32cd7e0d0e4cf41bd9d0e60596bc02116c69d82293c09f8c7ffe4a2aa5388094"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "10_priest",
+      "name": "牧师",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Solar_Champion_20261205_texture.zip",
+      "archive_sha256": "e1d891e7d91238185669be618945ba5b4950c4a322658248fdbc71587af48f94",
+      "triangles": 5954,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 165,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture.fbx",
+          "bytes": 8502364,
+          "sha256": "83ac7c106f6afb2fb3eb86d8c679252a6e6a3e464f2de05bb7b90b9cf8ca2465"
+        },
+        {
+          "file": "SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture.png",
+          "bytes": 4205917,
+          "sha256": "50640a687eebe0df1c3c49786039304d740b0445553688ed6a1c9a4d1af6bd9a"
+        },
+        {
+          "file": "SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_metallic.png",
+          "bytes": 309665,
+          "sha256": "1c5ca01076d98abaa95412d364b53da099db40d0158eaf1cc79f5317034487c2"
+        },
+        {
+          "file": "SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_normal.png",
+          "bytes": 4887559,
+          "sha256": "e61a315da53f959dec022e3b4a931a07993b000a3e2b1d01ac28a5067cd2b23a"
+        },
+        {
+          "file": "SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_roughness.png",
+          "bytes": 1091836,
+          "sha256": "9aec3af770e1bff04e4b56af62ba6f838451a804ef979e1fa358718421201420"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "10_priest",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "10_priest",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "10_priest",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "10_priest",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "10_priest",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "10_priest",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "11_slinger",
+      "name": "投石手",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Brave_Village_Adventurer_20261205_texture.zip",
+      "archive_sha256": "d4fed92588963fe63639449014c74754485ccd06c2dde46164e9726b35b1fda5",
+      "triangles": 5780,
+      "source_has_skin": false,
+      "runtime_rigged": true,
+      "runtime_animations": {
+        "walk": "MeshyRig/Walk.fbx",
+        "run": "MeshyRig/Run.fbx",
+        "attack": "MeshyRig/Attack.fbx",
+        "block": "MeshyRig/Block.fbx",
+        "block_alt": "MeshyRig/BlockAlt.fbx",
+        "idle": "MeshyRig/Idle.fbx"
+      },
+      "animation_stacks": 0,
+      "height_cm": 160,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx",
+          "bytes": 8226812,
+          "sha256": "9f227e0b854a1d94c0529ea5c06c85d639784411b114c53ccc4cb79c95b0a2b5"
+        },
+        {
+          "file": "SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture.png",
+          "bytes": 4394396,
+          "sha256": "f893873371df4721620414db4be3dc9821422a6303a3157ab62992feb291dd20"
+        },
+        {
+          "file": "SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_metallic.png",
+          "bytes": 32115,
+          "sha256": "d74df66ad95e512b64c82c5acb581db9a2ef086db4c59c313662463166d1afbe"
+        },
+        {
+          "file": "SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_normal.png",
+          "bytes": 4718925,
+          "sha256": "3000a7f20727a7da9c709812bb6e6f9349aeb6eaeae84944d2ac14bd1267d93d"
+        },
+        {
+          "file": "SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_roughness.png",
+          "bytes": 1065879,
+          "sha256": "1ab823a3e4d8e8001a380339a9c78971aeff8d30974c58971e6bf0a8324f5014"
+        }
+      ],
+      "retargeted_runtime_actions": [
+        {
+          "slot": "11_slinger",
+          "source_action": "Walking",
+          "property": "walk",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Walk.Walk",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.0333333015441895,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "11_slinger",
+          "source_action": "Running",
+          "property": "run",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Run.Run",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "11_slinger",
+          "source_action": "Attack",
+          "property": "attack",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Attack.Attack",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 2.799999952316284,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "11_slinger",
+          "source_action": "Block8",
+          "property": "block",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Block.Block",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 1.6333333253860474,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "11_slinger",
+          "source_action": "Block10",
+          "property": "block_alt",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/BlockAlt.BlockAlt",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 0.5333333611488342,
+          "limb_motion_gain": 1.0
+        },
+        {
+          "slot": "11_slinger",
+          "source_action": "Stand_and_Chat",
+          "property": "idle",
+          "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Idle.Idle",
+          "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+          "seconds": 5.166666507720947,
+          "limb_motion_gain": 1.0
+        }
+      ],
+      "runtime_bones": 73,
+      "source_bones": 72,
+      "active_binding": "Supplied full Meshy hierarchy; farmhand retains supplied weights, other humanoids receive transferred source skin; original action amplitude."
+    },
+    {
+      "slot": "12_mud_sprinkler",
+      "name": "泥浆喷洒器",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.zip",
+      "archive_sha256": "d1b1c8682a8024263930b9e0d3863a394a46755173c47986b8dbe0a63a564595",
+      "triangles": 4160,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 150,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+          "bytes": 6905356,
+          "sha256": "5040753492f08aaea0c147b8b553fae870a4d1ffb0fc5fa956abdb57cd435ba1"
+        },
+        {
+          "file": "SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.png",
+          "bytes": 3022052,
+          "sha256": "31e9ad6c6bd9aa8083f4c7dcb94c9597f7eea6f46b524c67345ed616458094bd"
+        },
+        {
+          "file": "SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_metallic.png",
+          "bytes": 307763,
+          "sha256": "831ef9a3dd579979b8a3ee3175b7249975f7865f8e9ef89a258289d5346e50e4"
+        },
+        {
+          "file": "SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_normal.png",
+          "bytes": 3432356,
+          "sha256": "eb5f816f594fe7dec9baafa7ac8c15de9a69e8fa7aad9dc7ea11e60d43dcb3a2"
+        },
+        {
+          "file": "SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_roughness.png",
+          "bytes": 1817693,
+          "sha256": "308ac0732de2c1bd53820c901cc80a5e06b204317cf080e1964ed50d35128572"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "13_beehive",
+      "name": "蜂箱",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Golden_Honey_Hive_20261205_texture.zip",
+      "archive_sha256": "8827c32d83d80e7d3500f35500a4c12b0bda6badf6de5ebbf6aff06e1c0f6e24",
+      "triangles": 3774,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 150,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+          "bytes": 6076828,
+          "sha256": "1bd7af35580eb17eba65ff42b0b22c7d1dc9dc5f3fe2ddf4419fea6cf918ac59"
+        },
+        {
+          "file": "SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.png",
+          "bytes": 3759576,
+          "sha256": "ca71ac3a4b6b8f42ecb86dd25987c05bfdeb37da88362bf0b66c1be007e8fc2a"
+        },
+        {
+          "file": "SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_metallic.png",
+          "bytes": 63497,
+          "sha256": "98cb3930d43b642ebb71e60cc8889c2a05c3d1e24f8747432f035cdacd9fb853"
+        },
+        {
+          "file": "SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_normal.png",
+          "bytes": 2931446,
+          "sha256": "2bb65ca0644dd05b3db4bcca2b4e47f060dadf89804567a4aee920b5b81bd805"
+        },
+        {
+          "file": "SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_roughness.png",
+          "bytes": 1482482,
+          "sha256": "336997b3f92d499c975d1997afaecd7b2caa5fbb86fb786aefff6bc3ab067bae"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    },
+    {
+      "slot": "14_bee",
+      "name": "独立蜜蜂",
+      "origin": "User-generated Meshy export",
+      "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunny_Bumblejoy_20261205_texture.zip",
+      "archive_sha256": "5c50c43d7ad98b89372a84ab38c63cbdbb8abb61fca5cba70c24f4cf63b4c6cf",
+      "triangles": 2832,
+      "source_has_skin": false,
+      "runtime_rigged": false,
+      "runtime_animations": {},
+      "animation_stacks": 0,
+      "height_cm": 32,
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+          "bytes": 5476764,
+          "sha256": "85a4aa04370ac975d871c6d1ce232b0c45c62142b1ee80f5b0d1b0166bc369e9"
+        },
+        {
+          "file": "SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.png",
+          "bytes": 2249319,
+          "sha256": "c4ad4d927c42e003c3dd9539f20a7802e4effc5e0f5e68223f9c7e00120c3fa6"
+        },
+        {
+          "file": "SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_metallic.png",
+          "bytes": 218689,
+          "sha256": "820846420df0ac5a6669e860fc922c5128ef28ca6675b8d0d758d6e55925e15e"
+        },
+        {
+          "file": "SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_normal.png",
+          "bytes": 3016819,
+          "sha256": "f881aa4b937a7f0115a40297048ce67c423291a046989ba5d0d24f1bbb3f0f09"
+        },
+        {
+          "file": "SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_roughness.png",
+          "bytes": 1515267,
+          "sha256": "e32ea122757e43d249fb88f2632fb0576fbf7746c9178f97e3cb296db7be2395"
+        }
+      ],
+      "retargeted_runtime_actions": []
+    }
+  ],
+  "ai_reference_images": [
+    {
+      "file": "SourceArt/Meshy/01_pig/back.png",
+      "bytes": 1228613,
+      "sha256": "12cd9d6dd6c8bc7ee2c42957b0db67dacd81a7df7350a8b87c542b9b05dc4fc9",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "01_pig",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/front.png",
+      "bytes": 1236642,
+      "sha256": "209fb9e1de4993544901923da353dd27629d3c7498edd9a47109c374cb7cd9ed",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "01_pig",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/main.png",
+      "bytes": 1555456,
+      "sha256": "bf25eda5c1e1f3dae213405a60f2773bca70c05b5cac2d17a187cbffdae883c3",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "01_pig",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/side.png",
+      "bytes": 1248270,
+      "sha256": "8b1663f3af01f5e45dc8425e3dd48d18a9aa20031e3a7ec523de4cc53e50510a",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "01_pig",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/bulky_v1.png",
+      "bytes": 1344246,
+      "sha256": "940b79a216ddb046a5d4b62b6239e82d199e3263f94e14deb8f465bf6f901e3a",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/main.png",
+      "bytes": 1576014,
+      "sha256": "25ab3cf705ceb61358e5578ce92dcaeb7b2aad02fe5a2d3c55aaf463a9f6225f",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/previous_main.png",
+      "bytes": 1305307,
+      "sha256": "6cc926feb91cdef32aecc8bb43c9ffda4974e0d9a565d38eaadf77804e56c9e9",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/role_v5.png",
+      "bytes": 1588669,
+      "sha256": "72f3e363390b6884de6fcb8ae21c99535b1ead04ddc6a8a52f1806b244bc100b",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/soft_adult_chibi_v3.png",
+      "bytes": 1281551,
+      "sha256": "09dde3e78ac3027d45298cde19321eb577f0cbd5dbf75e51acc5631f41961f66",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/soft_adult_v2.png",
+      "bytes": 1291766,
+      "sha256": "250c0467c9f27b2f2c284531124f8219864e5559c766db4f66aaac7eeab44ea8",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "02_farmhand",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/main.png",
+      "bytes": 1552602,
+      "sha256": "08e6978e4c02fa31530fac4cbb084fac72a40f1c4ebac63358902ab98eaf8793",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "03_runner",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/previous_main.png",
+      "bytes": 1475074,
+      "sha256": "197186cd6aa5c603017c19b367dba5028d48597dbb41ebff729d1588784a69c2",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "03_runner",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/role_v5.png",
+      "bytes": 1548029,
+      "sha256": "0410ae4d34dd47ac51996ef51ed2a2ceabb40eddf2555c81e524931a0dec788c",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "03_runner",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/main.png",
+      "bytes": 1554714,
+      "sha256": "61ca0d8c4e1fc161d5acb6f74adcb5f3c234cd92ca82de66ec3b6562f011cdf9",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "04_heavy",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/previous_main.png",
+      "bytes": 1587044,
+      "sha256": "e2a57b2065e54a42c6d570a2bc15d250838959d8cc2bd14dfd8010fb4d52a708",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "04_heavy",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/role_v5.png",
+      "bytes": 1537178,
+      "sha256": "fe750eadd462f94b7ccb118998ac808c58a44cb5cd5afb90c25da8ef374d07f8",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "04_heavy",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/main.png",
+      "bytes": 1590447,
+      "sha256": "bd25f3f79aa3ee9f20d735ad2146deb53e267277f365677238c7f0cb109cfc5a",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "05_captain",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/previous_main.png",
+      "bytes": 1522009,
+      "sha256": "1342e102881bde721a46b4ab67add3ab43cbf7a1b1ecd37e22a6ac1f9e33281a",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "05_captain",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/role_v5.png",
+      "bytes": 1556701,
+      "sha256": "f007424801cddd17d4e4ec71d9141f9f8537339abc43d1488c646cfec6881f88",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "05_captain",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/back.png",
+      "bytes": 1428298,
+      "sha256": "2b81eb62b3a22166d96249cc2e60f7ae70a3ca21b0b71b8141618ee92989b04c",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "06_pigsty",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/front.png",
+      "bytes": 1394558,
+      "sha256": "96c73f57e17001baf88012f9494a1481880346039c0c3d017e8663f380b4c11e",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "06_pigsty",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/main.png",
+      "bytes": 1599672,
+      "sha256": "3b22ab9723830d935255ea46960d1812e0675dd86bf3a235fa7491fe92c3adee",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "06_pigsty",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/side.png",
+      "bytes": 1234814,
+      "sha256": "a035584dbb99cb75a24bb8fef0aac4076c0ca157173bbb468532e2b7884b1098",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "06_pigsty",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/07_corn_launcher/front.png",
+      "bytes": 1340245,
+      "sha256": "4f1bbef87a9453eef3f82b6a7e1d6ae8bff0d10272a9ee6a7400672ef2c03144",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "07_corn_launcher",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/07_corn_launcher/main.png",
+      "bytes": 1522064,
+      "sha256": "3e16746bd43c810096767b25f64d1c56d15d896a1e02a71cb9971f25ad6b2c00",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "07_corn_launcher",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/08_pumpkin_mortar/main.png",
+      "bytes": 1402228,
+      "sha256": "de8cae82a0bfa904bd3e38ffeda71833b82ab2ae21b25135dca11091ee9c33a2",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "08_pumpkin_mortar",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/10_priest/ceremonial_chain_v2.png",
+      "bytes": 1626576,
+      "sha256": "f5a1e02e293beb57cfebd0aba1fa3cc16bbfc7e6140e3af6321ff99bca4d88c9",
+      "origin": "Built-in imagegen",
+      "current_model_reference": false,
+      "slot": "10_priest",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/10_priest/main.png",
+      "bytes": 1627969,
+      "sha256": "2f5c393bace1ea545aaca6c5484f742b60c538080893fd5360ce301eb30b41c8",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "10_priest",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/11_slinger/main.png",
+      "bytes": 1583091,
+      "sha256": "cf59c0aa8385f3d609f10e07351868ecc066ddcf74f2637d55db4cede437b511",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "11_slinger",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/12_mud_sprinkler/main.png",
+      "bytes": 1643292,
+      "sha256": "b802a821eb51bb85ab96ec8b80bc58472f40ffe5a5bda34dcae71d2167163626",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "12_mud_sprinkler",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/13_beehive/main.png",
+      "bytes": 1438624,
+      "sha256": "a728a84927d6e9d606fa9e64947d396f703c6b0a884ab581e3102cf4fd8acd14",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "13_beehive",
+      "shipped_in_game": false
+    },
+    {
+      "file": "SourceArt/Meshy/14_bee/main.png",
+      "bytes": 1280129,
+      "sha256": "d88dd62945440e52b87882b5cbfef69d97f9d83c4d7368f86b418078c2542664",
+      "origin": "Built-in imagegen",
+      "current_model_reference": true,
+      "slot": "14_bee",
+      "shipped_in_game": false
+    }
+  ],
+  "accessory_reference_images": [
+    {
+      "file": "SourceArt/Accessories/17_nuclear_pumpkin/NuclearPumpkinReference.png",
+      "bytes": 1694183,
+      "sha256": "bd26abce039d84607a7956b880f19b70dc812603531f47d806a28db05d452315",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/17_nuclear_pumpkin/NuclearPumpkinReference.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/01_crop_healing/main.png",
+      "bytes": 1246183,
+      "sha256": "0d59ab5c8d5ee31b9bc7bd4eebcc7cd49edfe62eb37866e7bafee320a4064ee0",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/01_crop_healing/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/02_crop_collector/main.png",
+      "bytes": 1247709,
+      "sha256": "e968c42df232ddde322bc30039443dfd6ad35943d4868710e66901c8a769b999",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/02_crop_collector/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/03_cannon_piercer/main.png",
+      "bytes": 1197789,
+      "sha256": "9a3cbe4b3fbeb6b712089429e6ada268997075b7a8b4484ecfebc4a1a0ef829f",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/03_cannon_piercer/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/04_cannon_rapid/main.png",
+      "bytes": 1188171,
+      "sha256": "5824bc11b3940434f074d33d1eab50b3f28f8ca62f23a7b4f115445c117aa4f4",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/04_cannon_rapid/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/05_hay_fortified/main.png",
+      "bytes": 1325786,
+      "sha256": "25d26a8f351ca1edbb1fe569982de729679172746d4bb9d150110753548c097d",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/05_hay_fortified/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/06_hay_thorns/main.png",
+      "bytes": 1194260,
+      "sha256": "3ae372987b1c72d2caf1fe9e4a30669f5ca89f33951fca7c0142200cd94233b5",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/06_hay_thorns/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/07_mortar_heavy/main.png",
+      "bytes": 1176594,
+      "sha256": "78be3fcb60a333a5a9c1e335272bdf01c69b912f7e8f23087f0a6fedb1eeaa05",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/07_mortar_heavy/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/08_mortar_scatter/main.png",
+      "bytes": 1316445,
+      "sha256": "9918aa5b6874e0b6c427858f460704c214a9369c868d59e6122c5edc76b29d13",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/08_mortar_scatter/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/09_mud_deep/main.png",
+      "bytes": 1222882,
+      "sha256": "facbd55dedb48c1fa68ceb34c0ed91bac834a08a1f72aca28b4a901b6ce69051",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/09_mud_deep/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/FutureTier3/10_mud_wide/main.png",
+      "bytes": 1244632,
+      "sha256": "cc01026629a8d4d0526acc25dbacaa87b3decef6695e6d43d7afd0df7e79dd7c",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/FutureTier3/10_mud_wide/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/HealingTankAccessory/MudHealing-v2.png",
+      "bytes": 1464675,
+      "sha256": "a66ea18b28330c941e069495cde9931b8ec269036f04c9c8ac49732b03fb5679",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": true,
+      "prompt": "SourceArt/Accessories/HealingTankAccessory/MudHealing-v2.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/HealingTankAccessory/main.png",
+      "bytes": 1295701,
+      "sha256": "dc30208f1d9d1d7e06ac516230997423e1a4e940880d2f34909d9bf16f0eedb8",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/HealingTankAccessory/main.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/RoyalCrownAccessory/BeeRoyal-v2.png",
+      "bytes": 1338732,
+      "sha256": "97162401329f1b97d27d39c968a10ba0ad86021abf558d7c124c730d532625f5",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": true,
+      "prompt": "SourceArt/Accessories/RoyalCrownAccessory/BeeRoyal-v2.prompt.txt"
+    },
+    {
+      "file": "SourceArt/Accessories/RoyalCrownAccessory/main.png",
+      "bytes": 1213846,
+      "sha256": "292ef050d5e9bd1e678cf77b9ad100d257c09e2b31a9d81ea93333d9d0d62ce3",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": false,
+      "optional_model_reference": true,
+      "current": false,
+      "prompt": "SourceArt/Accessories/RoyalCrownAccessory/main.prompt.txt"
+    }
+  ],
+  "current_optional_accessory_model_budget": 2,
+  "accessory_models": [
+    {
+      "slot": "15_bee_crown",
+      "name": "Honeywing Crown",
+      "origin": "User-supplied Meshy export",
+      "source": {
+        "archive": "/Users/linjingyang/Downloads/Meshy_AI_Honeywing_Crown_20261205_texture.zip",
+        "sha256": "601c59af4dd7e787c3b9a6845e99ef5d7c08a36bbb0faa81d9121a86a5b63dd4",
+        "files": [
+          "Meshy_AI_Honeywing_Crown_20261205_texture.fbx",
+          "Meshy_AI_Honeywing_Crown_20261205_texture.png",
+          "Meshy_AI_Honeywing_Crown_20261205_texture_metallic.png",
+          "Meshy_AI_Honeywing_Crown_20261205_texture_normal.png",
+          "Meshy_AI_Honeywing_Crown_20261205_texture_roughness.png"
+        ],
+        "origin": "User-supplied Meshy export",
+        "optional_accessory_budget_used": 1
+      },
+      "runtime": {
+        "source": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture.fbx",
+        "derived": "SourceArt/Derived/15_bee_crown/HoneywingCrown_Low.fbx",
+        "original_triangles": 2684,
+        "runtime_triangles": 1600,
+        "reduction_percent": 40.39,
+        "bounds_before": [
+          [
+            -0.9519188404083252,
+            -0.4647778868675232,
+            -0.6402339339256287
+          ],
+          [
+            0.950455904006958,
+            0.46402010321617126,
+            0.6413980722427368
+          ]
+        ],
+        "bounds_after": [
+          [
+            -0.9518294930458069,
+            -0.4647778868675232,
+            -0.6413348317146301
+          ],
+          [
+            0.950455904006958,
+            0.46564438939094543,
+            0.6413980722427368
+          ]
+        ],
+        "maximum_size_change": 0.0017488045755007509,
+        "original_uv_layer_retained": true,
+        "original_source_retained": true,
+        "asset": "/Game/Pigsty/Accessories/BeeCrown/HoneywingCrown_Low.HoneywingCrown_Low",
+        "texture_max_size": 512,
+        "material_slots": 1,
+        "bee_height_cm": 24,
+        "hive_height_cm": 95,
+        "bound_to_flying_queen": true,
+        "bound_to_tier_four_hive": true
+      },
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture.fbx",
+          "bytes": 7260012,
+          "sha256": "de82abc6f1e9fe09d3e52cf01252a950908b4e351ad99126cd48a06abb882ff7"
+        },
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture.png",
+          "bytes": 4450739,
+          "sha256": "473075eba2115b282a928773c1f5fd42c6179e73994e0156429d228509089aed"
+        },
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_metallic.png",
+          "bytes": 20916,
+          "sha256": "d43c4eb59168d5dec892437ff458540a8b091a6cbf2e332a37b7a89fb6edc9c8"
+        },
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_normal.png",
+          "bytes": 3810628,
+          "sha256": "7ba7e9e9b4ce8a410301cb225ec945511c0fe523a5fb82d13654d876ad2ceb0a"
+        },
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_roughness.png",
+          "bytes": 1127927,
+          "sha256": "d5218fed045d94357db2c3baad42967c2b7838558b7fdc93db3deea5f09f2a47"
+        },
+        {
+          "file": "SourceArt/Incoming/15_bee_crown/source.json",
+          "bytes": 563,
+          "sha256": "a00af1aa6a84169b4ef393afa099a7984dfe2805dd4b303597170ef19db17a5e"
+        }
+      ]
+    },
+    {
+      "slot": "16_mud_healing",
+      "name": "Lotus healing attachment",
+      "origin": "User-supplied Meshy export",
+      "source": {
+        "archive": "/Users/linjingyang/Downloads/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.zip",
+        "sha256": "c8c7a27324fd131a1ac14fe56fea190c02276ee488fd3b4eeae9693f8cec0df1",
+        "files": [
+          "Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.fbx",
+          "Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.png",
+          "Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_metallic.png",
+          "Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_normal.png",
+          "Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_roughness.png"
+        ],
+        "origin": "User-supplied Meshy export",
+        "optional_accessory_budget_used": 1
+      },
+      "runtime": {
+        "source": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.fbx",
+        "derived": "SourceArt/Derived/16_mud_healing/LotusHealing_Low.fbx",
+        "original_triangles": 6712,
+        "runtime_triangles": 1800,
+        "reduction_percent": 73.18,
+        "bounds_before": [
+          [
+            -0.9252546429634094,
+            -0.8864645957946777,
+            -0.7165119647979736
+          ],
+          [
+            0.9286289215087891,
+            0.8858721852302551,
+            0.7168427109718323
+          ]
+        ],
+        "bounds_after": [
+          [
+            -0.9237248301506042,
+            -0.8857518434524536,
+            -0.709668755531311
+          ],
+          [
+            0.9305427074432373,
+            0.8721777200698853,
+            0.7238735556602478
+          ]
+        ],
+        "maximum_size_change": 0.008128938956095233,
+        "original_uv_layer_retained": true,
+        "original_source_retained": true,
+        "asset": "/Game/Pigsty/Accessories/LotusHealing/LotusHealing_Low.LotusHealing_Low",
+        "texture_max_size": 512,
+        "material_slots": 1,
+        "accessory_height_cm": 70,
+        "bound_to_healing_beehive_base": true
+      },
+      "sources": [
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.fbx",
+          "bytes": 8569532,
+          "sha256": "182190ca41a962790c5a2b6c568480eb79d157775b54177f884369e8c7dd2487"
+        },
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.png",
+          "bytes": 4210221,
+          "sha256": "6ecec9aeadb4fbd57c126ae6dfbe959000a686c26582ccfe1e000dddaee4b0e7"
+        },
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_metallic.png",
+          "bytes": 140836,
+          "sha256": "0566f81a4f678389936480974db9b24014b6cdfaa2eb52d82b5f863b7e20462e"
+        },
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_normal.png",
+          "bytes": 4710737,
+          "sha256": "5fa6afc32fe546deaa116d2ba46cac6499a654cecac78c0b49956f52dfc3ccf2"
+        },
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_roughness.png",
+          "bytes": 1230586,
+          "sha256": "39a14ca2bc8bf66f5aebbb72493acbcc3aac6cc77610245f93e3bff863c68e0d"
+        },
+        {
+          "file": "SourceArt/Incoming/16_mud_healing/source.json",
+          "bytes": 587,
+          "sha256": "528e68d8ebaf7c54f18768ea7c5b927648e9bac63c62e3d3df0fa7d4c03c6b05"
+        }
+      ]
+    }
+  ],
+  "total_authorized_model_budget": 16,
+  "delivered_total_models": 16,
+  "healing_bottle_derived_model_budget": 0,
+  "queen_blink": {
+    "triangles": 32,
+    "vertices": 18,
+    "length_cm": 38,
+    "maximum_radius_cm": 9.5,
+    "materials": 1,
+    "origin": "Original procedural geometry",
+    "additional_meshy_budget": 0,
+    "uv": "Height gradient, preserves flat facets",
+    "asset": "/Game/Pigsty/Accessories/QueenStinger/QueenStinger.QueenStinger",
+    "empowered_materials": [
+      "M_QueenEmpoweredBee",
+      "M_QueenEmpoweredCrown",
+      "M_QueenEmpoweredPlain"
+    ],
+    "original_bee_and_crown_uvs_retained": true,
+    "face_cover": "Original crown only; no additional mask",
+    "echo": {
+      "source": "SourceArt/Derived/14_bee/Body.fbx",
+      "source_triangles": 2300,
+      "body_proxy_triangles": 240,
+      "stinger_triangles": 32,
+      "shared_slots": 18,
+      "maximum_echo_triangles": 4896,
+      "instanced_components": 2,
+      "per_echo_actors": 0,
+      "per_echo_materials": 0,
+      "lights": 0,
+      "fade_seconds": 0.34,
+      "additional_meshy_budget": 0,
+      "original_coordinate_frame_retained": true
+    }
+  },
+  "image_prompts": [
+    {
+      "file": "SourceArt/Meshy/01_pig/prompt.txt",
+      "bytes": 1253,
+      "sha256": "6f82a49a0c5474acdb5bbcf9bc8eb6652a399fe6de98c3ca4477b0580e834535"
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/prompt_back.txt",
+      "bytes": 1061,
+      "sha256": "25327fcb05b5dbfaa961d97b19b21b51ca92b903898b8b591a7dcd4e55aa4b50"
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/prompt_front.txt",
+      "bytes": 1042,
+      "sha256": "00708efdd6ae0cfa0f340d088f1e9091302b4353483abf8c9c6bfc40fda472c6"
+    },
+    {
+      "file": "SourceArt/Meshy/01_pig/prompt_side.txt",
+      "bytes": 1042,
+      "sha256": "43f7842d39c69483fb43d191efdc7ee29739e8aa5bb25bc6cce61a3f02e0441d"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt.txt",
+      "bytes": 2179,
+      "sha256": "cc8a191631412143f7f07f32ab731078c49ffce3bd264e2b274b811870eb4f4f"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt_costume_v6.txt",
+      "bytes": 2107,
+      "sha256": "089db0fb8bede4ec4bae18fea52ed0729918929a7a7d7ae16fce444082ef20ac"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt_final.txt",
+      "bytes": 2245,
+      "sha256": "07f03c5a14f0d5c7590ad107dacdb2b87d3ef9b7b1a0095ee46a7141f8c22ca3"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt_role_final.txt",
+      "bytes": 2375,
+      "sha256": "68b1ffc447052865856817307c5ccaaaf33a697627881f68b9e3a161437956b8"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt_soft_adult_chibi_v3.txt",
+      "bytes": 1512,
+      "sha256": "45c5cc96465048188909d8b153fcf8d90214f535713b29876cb15b2581fe4022"
+    },
+    {
+      "file": "SourceArt/Meshy/02_farmhand/prompt_soft_adult_v2.txt",
+      "bytes": 1875,
+      "sha256": "a9b3948c38ef7c05e049dee0d7d606137e5a90e9a21fcf0d7fad349075897b30"
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/prompt.txt",
+      "bytes": 1912,
+      "sha256": "ac96e6c5e42c9d8aab023d4bbbf50fdf74ea48f03225f68a6498d19a5067b6f1"
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/prompt_costume_v6.txt",
+      "bytes": 1984,
+      "sha256": "e0505a08fff04a9db7f8489978a538756f870dd15f81af75dcede25b21faf5c7"
+    },
+    {
+      "file": "SourceArt/Meshy/03_runner/prompt_role_final.txt",
+      "bytes": 2448,
+      "sha256": "ccde9b0e0404f9164893fb8646be916623b0d60062827ad32519628be71a8153"
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/prompt.txt",
+      "bytes": 2027,
+      "sha256": "ed22af899b5c49167ee11458da2bf813441d11b7efad5864e5e291060977972a"
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/prompt_costume_v6.txt",
+      "bytes": 2143,
+      "sha256": "b7dbb17def0ef7be09fc3fca031ccb33d09c5336673a01d6ee1d2fd623c5b615"
+    },
+    {
+      "file": "SourceArt/Meshy/04_heavy/prompt_role_final.txt",
+      "bytes": 2489,
+      "sha256": "38acab4adb0a322ec36441c216ec86d37b3f8b04b2f17191aac8c00fe0785b1f"
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/prompt.txt",
+      "bytes": 2057,
+      "sha256": "6a3a1888c9c5d1ac1d7ef49bd90fce1759c737172b729c244eef0b9cb1aa4f8e"
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/prompt_costume_v6.txt",
+      "bytes": 2184,
+      "sha256": "ad4c90b6865a138610deb7e590bd7b8fd6848b909f1551d78cd10ef46484cb5f"
+    },
+    {
+      "file": "SourceArt/Meshy/05_captain/prompt_role_final.txt",
+      "bytes": 2535,
+      "sha256": "0c814fc3ccb6323d01e3acf252388b6ba8cd5441359a1c0ae7ebd00cf2fa115e"
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/prompt.txt",
+      "bytes": 1571,
+      "sha256": "9fe0609d2012d0e019073308a7e2bd265c6226913225b1b0d7d696c9d52e10c7"
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/prompt_back.txt",
+      "bytes": 869,
+      "sha256": "0e1ba1ce640d989ef8f1db47b410e7106efa83798f33344c888d4cb3ee4a9045"
+    },
+    {
+      "file": "SourceArt/Meshy/06_pigsty/prompt_front.txt",
+      "bytes": 850,
+      "sha256": "d4e9fefd509543f01861f79a0b52e75d8ec299a3f06502903e629c0d2641d57a"
+    },
+    {
+      "file": "SourceArt/Meshy/07_corn_launcher/prompt.txt",
+      "bytes": 1568,
+      "sha256": "2905577fa90504830e1ba829c8060a5ce0d59fa945873718fa1cb01f347f7915"
+    },
+    {
+      "file": "SourceArt/Meshy/07_corn_launcher/prompt_front.txt",
+      "bytes": 850,
+      "sha256": "d4e9fefd509543f01861f79a0b52e75d8ec299a3f06502903e629c0d2641d57a"
+    },
+    {
+      "file": "SourceArt/Meshy/08_pumpkin_mortar/prompt.txt",
+      "bytes": 1540,
+      "sha256": "0a95f168c5911653c0924c2c599e16fbc685b68e7dec6034f7cb76eff1de33f2"
+    },
+    {
+      "file": "SourceArt/Meshy/10_priest/prompt.txt",
+      "bytes": 2001,
+      "sha256": "9a06ab9b813686b680f5a9bc0af4cb91b05c7473e557c533ff16129c277a2044"
+    },
+    {
+      "file": "SourceArt/Meshy/10_priest/prompt_v2.txt",
+      "bytes": 1108,
+      "sha256": "f3b6127fcd1fdb148e331ef2a4beeef020cfb23e9a259e2d2396b85efa2274b1"
+    },
+    {
+      "file": "SourceArt/Meshy/11_slinger/prompt.txt",
+      "bytes": 2014,
+      "sha256": "d110928c8cce8d525d4e9bddbe43a231ac761af8230b2533201315c563b53a26"
+    },
+    {
+      "file": "SourceArt/Meshy/12_mud_sprinkler/prompt.txt",
+      "bytes": 1415,
+      "sha256": "42116f792eb69d72a1a8e57346dbaceb88a2c3d292c83295284b83da141b06cc"
+    },
+    {
+      "file": "SourceArt/Meshy/13_beehive/prompt.txt",
+      "bytes": 1353,
+      "sha256": "b87c8344c27b77375770e575f6c8ec81415fc728f2d8c39be84d573f20edf32a"
+    },
+    {
+      "file": "SourceArt/Meshy/14_bee/prompt.txt",
+      "bytes": 1301,
+      "sha256": "f3fa2c70364e3b1c6af2d501848d32085aed4a353392a5ad2751b6aa22a78947"
+    }
+  ],
+  "ai_ui_images": [
+    {
+      "file": "SourceArt/UI/Captain.png",
+      "bytes": 1254338,
+      "sha256": "d5e07d54f01debcfad2e974aa12cd80d73185409af14880e70354db1eb6eb1f5",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Captain.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/CharacterBook.png",
+      "bytes": 1435300,
+      "sha256": "c645f9d144387b6161fe843c71d22563facde8a5f0c2154368277574582799cc",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/CharacterBook.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Corn.png",
+      "bytes": 1186043,
+      "sha256": "7753e47428f541a6904e752768fb1c4e9c34f2121d392f9675606b67f8427c94",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Corn.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/DefenseBook.png",
+      "bytes": 1209632,
+      "sha256": "1e57036f367a15d4b1c6050ea51c1b8c511c43ecaf5dfe38b594e9652b324578",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1312,
+      "height": 1199,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/DefenseBook.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/FarmMenu.png",
+      "bytes": 1742929,
+      "sha256": "fe1586749e1c531fa18157c31e7eeddc8728eb301c795421083959bd098a75d8",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "max_runtime_size": 2048,
+      "prompt": "SourceArt/UI/FarmMenu.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Farmhand.png",
+      "bytes": 1556848,
+      "sha256": "648d43a737a671a157f9b5e5f9d923b8898d5222c5aafaf8d1b817ca5674af70",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Farmhand.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Harvest.png",
+      "bytes": 1626576,
+      "sha256": "83d54738dd0bed6d17ff8c44aa47137a6db0985f0281cabfebe5d5980ad6ec35",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Harvest.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Hay.png",
+      "bytes": 1368858,
+      "sha256": "4b674dc9905775aa96b738c46ce175a075235d4372680315f3cec5f0c7e55f6e",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Hay.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Heavy.png",
+      "bytes": 1338830,
+      "sha256": "d4e6ebf2741db281dfefae2fbc0f8e585db775c0f711eea4977c503565dedb77",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Heavy.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Hive.png",
+      "bytes": 1384872,
+      "sha256": "31832fc0ca0eb2ca4b04e83c299001b2be614455f9dd96e970f47618a5361df0",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Hive.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Launcher.png",
+      "bytes": 1135735,
+      "sha256": "100abc3d623ffb3e7eeca7cd6ee3592aeb57bed937ef5bf974b9017e97b757b0",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Launcher.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/LevelMap.png",
+      "bytes": 1805283,
+      "sha256": "2393a84413fe33ba5715face99f0d9197bc802bcaab3d75abd1a2f01f18ac289",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/LevelMap.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Mortar.png",
+      "bytes": 1455752,
+      "sha256": "3106db4f7378120ed74567a921200a78f522bca230069547efb170183715cce9",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Mortar.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Mud.png",
+      "bytes": 1039127,
+      "sha256": "567e775886401d20fe7b61dad704b75a69efe3ce03560fabfb83b9c725e8801e",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Mud.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Patch.png",
+      "bytes": 1272619,
+      "sha256": "9654ea074b39d916210fb36afd4370594bd3584b1decad6747a69a65c62b12f4",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Patch.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Priest.png",
+      "bytes": 1409966,
+      "sha256": "bd8427ffef69eb53e5a62de6d53b12fadd0be1f88fdda36e2db9e233bba93355",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Priest.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Runner.png",
+      "bytes": 1241451,
+      "sha256": "589320ec1a233eea9d62565f7210a3f356ce1f86cb898cfb3262f1b996534474",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Runner.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/ShieldMini.png",
+      "bytes": 849877,
+      "sha256": "05897fd62c5b7fdb71a85c09a635205c2ec68906637a6fe1068334e85df4e2cf",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 128,
+      "prompt": "SourceArt/UI/ShieldMini.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Slinger.png",
+      "bytes": 1323175,
+      "sha256": "5cf8a12a50ab8a12fb2e9e0df645d6029e5d0a1aca3ee00b0b28a7ff35d62a38",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Slinger.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/SpecialtyStatusAtlas.png",
+      "bytes": 1677120,
+      "sha256": "559d3afadf4a0914c92ff5f4518c4324a55bfe6d42837096b6353ef6be2c1d6f",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1536,
+      "height": 1024,
+      "alpha": true,
+      "max_runtime_size": 1536,
+      "prompt": "SourceArt/UI/SpecialtyStatusAtlas.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/StarMini.png",
+      "bytes": 577170,
+      "sha256": "360aae0181d376417cfae12d75ecf7664f3d0b6b6db879f91a9e221df7e1e47d",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 128,
+      "prompt": "SourceArt/UI/StarMini.prompt.txt"
+    },
+    {
+      "file": "SourceArt/UI/Sty.png",
+      "bytes": 1330169,
+      "sha256": "fa472c5846ef943ae7bdf3334b49da1e4d23463770874b313bd7556b2aefd11a",
+      "origin": "Built-in imagegen",
+      "shipped_in_game": true,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "max_runtime_size": 512,
+      "prompt": "SourceArt/UI/Sty.prompt.txt"
+    }
+  ],
+  "ai_fx_images": [
+    {
+      "file": "SourceArt/FX/HealingSigil.png",
+      "bytes": 891002,
+      "sha256": "64e8bfd261698f2aef07a7a27c7b4b6780f2ff9b4162d8922b3837f215e6f6a6",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/HealingSigil.prompt.txt",
+      "shipped_in_game": true
+    },
+    {
+      "file": "SourceArt/FX/HoneyHex.png",
+      "bytes": 1344112,
+      "sha256": "f0a52dfda93475cba9576b6c79ab9c868c2d6598fc948193d1193db9cdd7390b",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/HoneyHex.prompt.txt",
+      "shipped_in_game": true
+    },
+    {
+      "file": "SourceArt/FX/ImpactBurst.png",
+      "bytes": 1042433,
+      "sha256": "90395a0fdfc32f93b7ff837fde281b85895f246e9949c31691779133f0602c6b",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/ImpactBurst.prompt.txt",
+      "shipped_in_game": true
+    },
+    {
+      "file": "SourceArt/FX/LeafPetal.png",
+      "bytes": 996320,
+      "sha256": "6a1d770c2730f7a0e26df309ac47592e8c334bfdd470f1aa5f06a4bf552f4fa2",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/LeafPetal.prompt.txt",
+      "shipped_in_game": true
+    },
+    {
+      "file": "SourceArt/FX/SoftPuff.png",
+      "bytes": 1338270,
+      "sha256": "c926ab7bbfddee21013e1e306fc844a29ed54377c3cffcbb8e633b292c2f521e",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/SoftPuff.prompt.txt",
+      "shipped_in_game": true
+    },
+    {
+      "file": "SourceArt/FX/VortexSwirl.png",
+      "bytes": 920064,
+      "sha256": "8705a15a26008f37c5f7a5a96e65483f421c4bc6a76040925c62779d21d14db4",
+      "origin": "Built-in imagegen",
+      "prompt": "SourceArt/FX/VortexSwirl.prompt.txt",
+      "shipped_in_game": true
+    }
+  ],
+  "fx_materials": [
+    "M_FX",
+    "M_Ring",
+    "M_Beam",
+    "M_HealCross"
+  ],
+  "user_animation_sources": "SourceArt/AnimationSource",
+  "audio": [
+    {
+      "file": "SourceArt/Audio/ambience.wav",
+      "bytes": 529244,
+      "sha256": "a64c53d0bf3de4c05f7bc62d8d0f9919ce909aa75e6e04983f8b12112b0b60f9",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 12.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/break.wav",
+      "bytes": 14156,
+      "sha256": "ba2938015ecdf7f76c4dd192240f271545da5f5ff11774aeb788948920f225b5",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.32,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/build.wav",
+      "bytes": 10628,
+      "sha256": "ae220772e3e0876e897db83f1d34b0c99f6dc636d170379da0346c4e9726cd7e",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.24,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/click.wav",
+      "bytes": 3572,
+      "sha256": "35d5e5ae40fbb62b9cd507ee96ccf4110bf4ec3b1cb3f963c038c951a14d897b",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.08,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/collect.wav",
+      "bytes": 7100,
+      "sha256": "a0e214d9a795a9f7a5c68af26545f73deeb20316c566c25cecd836da1b317cd1",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.16,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/defeat.wav",
+      "bytes": 66194,
+      "sha256": "d009e00b2b8d414b5b765229b85dd65006c7c6df462727e613c79c4731119742",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 1.5,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/enemy_out.wav",
+      "bytes": 8422,
+      "sha256": "d252456a6aa6328743e66244333d6ad97b7f01e842c28b074feaf2561a7a993f",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.19,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/explosion.wav",
+      "bytes": 17684,
+      "sha256": "ea89f503914f60e15312382c4a1f17115b6a803c8978839d64a7c92aa2590cc2",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.4,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/harvest.wav",
+      "bytes": 18566,
+      "sha256": "53fd884098f77618feb74c55678d83acb6f8d6025e66fa0c3fdc701a235c72b4",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.42,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/hit.wav",
+      "bytes": 3572,
+      "sha256": "99bc373a2e83962e3ebf6f1e7e451c4c6eab037affd50afee4ab0fd44d787cc1",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.08,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "spare"
+    },
+    {
+      "file": "SourceArt/Audio/human_step.wav",
+      "bytes": 4012,
+      "sha256": "64ac46a4ee5f3e7a3aa7534fda9e0e404f4fbd92413254a6d53708cc2e0daf2a",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.09,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/impact.wav",
+      "bytes": 4454,
+      "sha256": "254b6d34067d23cb6aa254c2f6972314aaae3bdc4aa91c6bbee394745de5b8a0",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.1,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/invalid.wav",
+      "bytes": 7982,
+      "sha256": "c99190e5653304deb78a1829a11aa234711c034b14ec2c13275980ecd6e973bb",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.18,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/launch.wav",
+      "bytes": 5336,
+      "sha256": "1554f6da67a6e5b40493a735f6efc824cdd65d1758efe9ad6cce384ec236663d",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.12,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/mortar.wav",
+      "bytes": 9746,
+      "sha256": "bd75fbc26b921d6a8508277f6323b495c55c757acc8e56b8a7a682b513b7fd23",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.22,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/music_combat.wav",
+      "bytes": 705644,
+      "sha256": "be913f8d9b4e9b80f59f99c840ec933c319b106e543b3b3acbb4818378d0e350",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 16.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/music_prepare.wav",
+      "bytes": 705644,
+      "sha256": "7577e6b2ddc8007b26099c5078d3157532fe4434b2bb7c4ccd79c96a52308a83",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 16.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/nuclear_blast.wav",
+      "bytes": 307244,
+      "sha256": "b32fbcc87e63e6e63b4016d9c59e8388c2437cc227a523006fffe8c8e883c973",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 3.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/pig_oink.wav",
+      "bytes": 13274,
+      "sha256": "54b584522e4da70a3bcf74d0f1c91786f90221421f8ad1441d7ddf65dc4ee01a",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.3,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/pig_step.wav",
+      "bytes": 3130,
+      "sha256": "38e5f4714a3ab2c08a82f73ca0bbf5d9bc438e81a010521c614cb5958d1d50af",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.07,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/queen_dash.wav",
+      "bytes": 9164,
+      "sha256": "ce0ac77fb989b68f81c7bccea2b59b5b3c9fe2d23a7cc6a74d9dc44bcecec0f6",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.095,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/queen_sting.wav",
+      "bytes": 14924,
+      "sha256": "322736c3c9604c31e61688329d21cbe32f09d5f9a9706786cd3bdc3da8ce4fb5",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.155,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/sty_hit.wav",
+      "bytes": 7540,
+      "sha256": "fe282471f8d431af527b25e82c66259147e0a35c0ec8a9f8009a136ab4937e2a",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.17,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/upgrade.wav",
+      "bytes": 18566,
+      "sha256": "c4c1181a91f18205439640c83959fb43b014283467e58d9f96461f7c2ea12e4c",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.42,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/victory.wav",
+      "bytes": 70604,
+      "sha256": "1e5db829dd7298343ca7db1908143d1dd882ea4fccd3ddeaf3811f2c0fda0100",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 1.6,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    },
+    {
+      "file": "SourceArt/Audio/wave.wav",
+      "bytes": 28708,
+      "sha256": "ed5998026c9cd7462df0b6fe9e16e097d8714d60258a48fb2804fca4bcc502b2",
+      "origin": "Original procedural synthesis; no external samples",
+      "seconds": 0.65,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "usage": "runtime"
+    }
+  ],
+  "runtime_materials": [
+    "M_Farm",
+    "M_Sky",
+    "M_01_pig",
+    "M_02_farmhand",
+    "M_03_runner",
+    "M_04_heavy",
+    "M_05_captain",
+    "M_06_pigsty",
+    "M_07_corn_launcher",
+    "M_08_pumpkin_mortar",
+    "M_09_corn_patch",
+    "M_10_priest",
+    "M_11_slinger",
+    "M_12_mud_sprinkler",
+    "M_13_beehive",
+    "M_14_bee"
+  ],
+  "textures": {
+    "count": 56,
+    "maps_per_model": [
+      "base",
+      "normal",
+      "roughness",
+      "metallic"
+    ],
+    "max_runtime_size": 2048,
+    "default_max_size": 1024,
+    "humanoid_base_color_max_size": 2048
+  },
+  "external_cc0_models_used": [],
+  "animation_status": "Six low-poly humanoids use the full supplied 72-bone hierarchy and 36 original-amplitude clips: Stand and Chat, walk, run, attack, Block8 and Block10. Only net horizontal clip drift is removed; cyclic hip sway is retained. Pig remains static with procedural bob. Towers have aim/recoil and crop growth/harvest motion.",
+  "derived_models": {
+    "parts": {
+      "09_corn_patch": {
+        "Soil": {
+          "file": "SourceArt/Derived/09_corn_patch/Soil.fbx",
+          "vertices": 653,
+          "polygons": 1079,
+          "bounds": [
+            [
+              -0.7413941025733948,
+              -0.7225802540779114,
+              -0.9516487121582031
+            ],
+            [
+              0.743608295917511,
+              0.7064061760902405,
+              -0.562519371509552
+            ]
+          ]
+        },
+        "Crops": {
+          "file": "SourceArt/Derived/09_corn_patch/Crops.fbx",
+          "vertices": 3397,
+          "polygons": 6619,
+          "bounds": [
+            [
+              -0.8488099575042725,
+              -0.8659111261367798,
+              -0.6503145694732666
+            ],
+            [
+              0.8502832055091858,
+              0.8686719536781311,
+              0.9517920613288879
+            ]
+          ]
+        },
+        "CornCob": {
+          "file": "SourceArt/Derived/09_corn_patch/CornCob.fbx",
+          "vertices": 376,
+          "polygons": 674,
+          "color_region_polygons": 672,
+          "regions": [
+            672,
+            650,
+            614,
+            13,
+            4,
+            4,
+            2,
+            2
+          ]
+        }
+      },
+      "07_corn_launcher": {
+        "Base": {
+          "file": "SourceArt/Derived/07_corn_launcher/Base.fbx",
+          "vertices": 724,
+          "polygons": 1407,
+          "bounds": [
+            [
+              -0.5804994702339172,
+              -0.6490302681922913,
+              -0.9527873396873474
+            ],
+            [
+              0.7047188878059387,
+              0.6494380831718445,
+              0.06195729970932007
+            ]
+          ]
+        },
+        "Barrel": {
+          "file": "SourceArt/Derived/07_corn_launcher/Barrel.fbx",
+          "vertices": 1364,
+          "polygons": 2710,
+          "bounds": [
+            [
+              -0.9179615378379822,
+              -0.4499993622303009,
+              -0.17714446783065796
+            ],
+            [
+              0.9161341190338135,
+              0.4501076936721802,
+              0.9502853155136108
+            ]
+          ]
+        }
+      },
+      "08_pumpkin_mortar": {
+        "Base": {
+          "file": "SourceArt/Derived/08_pumpkin_mortar/Base.fbx",
+          "vertices": 584,
+          "polygons": 1127,
+          "bounds": [
+            [
+              -0.7787049412727356,
+              -0.6574493050575256,
+              -0.9517712593078613
+            ],
+            [
+              0.7782981991767883,
+              0.7811386585235596,
+              -0.2245803028345108
+            ]
+          ]
+        },
+        "Barrel": {
+          "file": "SourceArt/Derived/08_pumpkin_mortar/Barrel.fbx",
+          "vertices": 883,
+          "polygons": 1724,
+          "bounds": [
+            [
+              -0.7131742238998413,
+              -0.7794557213783264,
+              -0.4057830572128296
+            ],
+            [
+              0.6862302422523499,
+              0.734753429889679,
+              0.9538899064064026
+            ]
+          ]
+        }
+      },
+      "12_mud_sprinkler": {
+        "Base": {
+          "file": "SourceArt/Derived/12_mud_sprinkler/Base.fbx",
+          "vertices": 1772,
+          "polygons": 3536,
+          "bounds": [
+            [
+              -0.6253376007080078,
+              -0.6553245782852173,
+              -0.9510255455970764
+            ],
+            [
+              0.6249804496765137,
+              0.6550796031951904,
+              0.6925795674324036
+            ]
+          ],
+          "source_file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+          "source_polygons": 4160,
+          "original_faces": 3536,
+          "uv_preserved": true
+        },
+        "Head": {
+          "file": "SourceArt/Derived/12_mud_sprinkler/Head.fbx",
+          "vertices": 322,
+          "polygons": 624,
+          "bounds": [
+            [
+              -0.598786473274231,
+              -0.2265612632036209,
+              0.4284539520740509
+            ],
+            [
+              0.5986825227737427,
+              0.11981728672981262,
+              0.9512487649917603
+            ]
+          ],
+          "source_file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+          "source_polygons": 4160,
+          "original_faces": 624,
+          "uv_preserved": true
+        }
+      },
+      "13_beehive": {
+        "Base": {
+          "file": "SourceArt/Derived/13_beehive/Base.fbx",
+          "vertices": 886,
+          "polygons": 1743,
+          "bounds": [
+            [
+              -0.6591315269470215,
+              -0.6633967161178589,
+              -0.952710747718811
+            ],
+            [
+              0.6550049781799316,
+              0.6649836897850037,
+              -0.3345196545124054
+            ]
+          ],
+          "source_file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+          "source_polygons": 3774,
+          "original_faces": 1742,
+          "uv_preserved": true
+        },
+        "Hive": {
+          "file": "SourceArt/Derived/13_beehive/Hive.fbx",
+          "vertices": 1056,
+          "polygons": 2033,
+          "bounds": [
+            [
+              -0.6591315269470215,
+              -0.6633967161178589,
+              -0.5061367750167847
+            ],
+            [
+              0.6583834290504456,
+              0.6649836897850037,
+              0.9520276188850403
+            ]
+          ],
+          "source_file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+          "source_polygons": 3774,
+          "original_faces": 2032,
+          "uv_preserved": true
+        }
+      },
+      "14_bee": {
+        "Body": {
+          "file": "SourceArt/Derived/14_bee/Body.fbx",
+          "vertices": 1152,
+          "polygons": 2266,
+          "bounds": [
+            [
+              -0.507350742816925,
+              -0.8192071914672852,
+              -0.8199889659881592
+            ],
+            [
+              0.5070773363113403,
+              0.8422273993492126,
+              0.6999043226242065
+            ]
+          ],
+          "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+          "source_polygons": 2832,
+          "original_faces": 2264,
+          "uv_preserved": true
+        },
+        "WingLeft": {
+          "file": "SourceArt/Derived/14_bee/WingLeft.fbx",
+          "vertices": 157,
+          "polygons": 291,
+          "bounds": [
+            [
+              -0.9563934803009033,
+              -0.22658532857894897,
+              0.10474614799022675
+            ],
+            [
+              -0.2089068740606308,
+              0.3197941780090332,
+              0.8198146224021912
+            ]
+          ],
+          "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+          "source_polygons": 2832,
+          "original_faces": 290,
+          "uv_preserved": true
+        },
+        "WingRight": {
+          "file": "SourceArt/Derived/14_bee/WingRight.fbx",
+          "vertices": 149,
+          "polygons": 279,
+          "bounds": [
+            [
+              0.2081596553325653,
+              -0.2255631685256958,
+              0.10154443979263306
+            ],
+            [
+              0.9526333212852478,
+              0.3189024031162262,
+              0.8194053769111633
+            ]
+          ],
+          "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+          "source_polygons": 2832,
+          "original_faces": 278,
+          "uv_preserved": true
+        }
+      }
+    },
+    "rigs": {
+      "02_farmhand": {
+        "mesh": "SourceArt/Derived/02_farmhand/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/02_farmhand/Idle.fbx",
+          "walk": "SourceArt/Derived/02_farmhand/Walk.fbx",
+          "attack": "SourceArt/Derived/02_farmhand/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2783,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      },
+      "03_runner": {
+        "mesh": "SourceArt/Derived/03_runner/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/03_runner/Idle.fbx",
+          "walk": "SourceArt/Derived/03_runner/Walk.fbx",
+          "attack": "SourceArt/Derived/03_runner/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2357,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      },
+      "04_heavy": {
+        "mesh": "SourceArt/Derived/04_heavy/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/04_heavy/Idle.fbx",
+          "walk": "SourceArt/Derived/04_heavy/Walk.fbx",
+          "attack": "SourceArt/Derived/04_heavy/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2827,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      },
+      "05_captain": {
+        "mesh": "SourceArt/Derived/05_captain/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/05_captain/Idle.fbx",
+          "walk": "SourceArt/Derived/05_captain/Walk.fbx",
+          "attack": "SourceArt/Derived/05_captain/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2819,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      },
+      "10_priest": {
+        "mesh": "SourceArt/Derived/10_priest/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/10_priest/Idle.fbx",
+          "walk": "SourceArt/Derived/10_priest/Walk.fbx",
+          "attack": "SourceArt/Derived/10_priest/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2941,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      },
+      "11_slinger": {
+        "mesh": "SourceArt/Derived/11_slinger/Humanoid.fbx",
+        "clips": {
+          "idle": "SourceArt/Derived/11_slinger/Idle.fbx",
+          "walk": "SourceArt/Derived/11_slinger/Walk.fbx",
+          "attack": "SourceArt/Derived/11_slinger/Attack.fbx"
+        },
+        "bones": 14,
+        "vertices": 2886,
+        "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+      }
+    },
+    "segmentation_reference": "SourceArt/Reference/BlacksmithHigh/source.json",
+    "reference_use": "Normalized part boundaries guide shoulder, elbow, wrist and neck proportions. Runtime meshes remain the original low-poly topology."
+  },
+  "high_reference": {
+    "file": "SourceArt/Reference/BlacksmithHigh/source.json",
+    "triangles": 1040776,
+    "runtime": false
+  },
+  "license_note": "Meshy exports are user-supplied. Do not label them CC0. Engine basic shapes and fonts remain subject to their respective engine licenses.",
+  "staged_additional_models": [
+    {
+      "slot": "18_saboteur",
+      "name": "火罐破坏者",
+      "origin": "User-supplied Meshy export; built-in imagegen local albedo repair; native Blender surface correction and vertex blush",
+      "source": "SourceArt/Incoming/18_saboteur/source.json",
+      "prepared_triangles": 6264,
+      "runtime_bound": false,
+      "rigged": false,
+      "material_slots": 1,
+      "sweat_geometry": false,
+      "prompt": "SourceArt/Derived/18_saboteur/albedo_repair.prompt.txt",
+      "files": {
+        "Saboteur_HeatReady.glb": "82aac237590a33a00ce757c2c66d239721190ff347046b8dcf9e67767941a34e",
+        "Saboteur_HeatReady.blend": "6b4967cdf123e521b9cb43cea5d9aba50bc0c36d0bf680ddf985de6cf745d0b0",
+        "Saboteur_HeatReady.fbx": "398492185a4b2c8fc261ec40afd09a08a6d883fb8511d6ece169beac3ac20fd2"
+      },
+      "ue_asset": "/Game/Pigsty/Models/18_saboteur/SM_Saboteur_HeatReady"
+    }
+  ]
+}

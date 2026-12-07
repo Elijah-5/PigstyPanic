@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/Users/linjingyang/Downloads/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Crouch_Charge_and_Throw/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Crouch_Charge_and_Throw.fbx",
+    "local": "SourceArt/AnimationSource/Crouch_Charge_and_Throw/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Crouch_Charge_and_Throw.fbx",
+    "sha256": "8df5f4b389389cf22972df9a8d0c1c07125eedd1b5902dc003cd15348a4f0671"
+  },
+  {
+    "source": "/Users/linjingyang/Downloads/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_mage_soell_cast/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_mage_soell_cast.fbx",
+    "local": "SourceArt/AnimationSource/mage_soell_cast/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_mage_soell_cast.fbx",
+    "sha256": "696cf6c1ad2fa3804ea35670bbab96d060b6066146d05b2ea1273168cd83a625"
+  }
+]

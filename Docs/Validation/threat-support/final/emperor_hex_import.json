@@ -1,0 +1,16 @@
+{
+  "triangles": 40,
+  "vertices": 24,
+  "original_procedural_mesh": true,
+  "new_meshy_models": 0,
+  "slots": [
+    "EmperorEnergy"
+  ],
+  "angle_based_cavity_glow": true,
+  "asset": "/Game/Pigsty/Accessories/EmperorHive/EmperorHexSocket.EmperorHexSocket",
+  "size_cm": [
+    22.516599655151367,
+    26.0,
+    16.0
+  ]
+}

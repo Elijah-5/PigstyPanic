@@ -1,0 +1,20 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "source_image": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-62761a12-85c6-4737-bf2f-414fd4b1238c.png",
+  "image": "main.png",
+  "prompt": "prompt.txt",
+  "width": 1024,
+  "height": 1536,
+  "sha256": "2a1ab4e5db1e83fc46952f685fa0a94a88f307e208295af7bac30499f2e298af",
+  "aspect_ratio_preserved": true,
+  "status": "preview; proportions not an exact match",
+  "refinement": {
+    "prompt": "prompt_refine.txt",
+    "status": "rejected; no output image",
+    "reason": "safety_violations=[sexual]",
+    "stage": "output",
+    "request_id": "8b1f070c-7760-4535-b585-a134f8ee60f1"
+  },
+  "runtime_imported": false
+}

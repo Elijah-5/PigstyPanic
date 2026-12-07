@@ -1,0 +1,20 @@
+{
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "old_app_backup": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-core-defense-20261207-020642.app",
+  "exact_verified_bundle": true,
+  "signature_verified": true,
+  "saves_unchanged": true,
+  "save_hashes": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "fa40b006f9a4e0b10aa564923cf683a63376bc39ae6a9aed5f63bee24beb22b5",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "6a8ea56721a88ea1c4bb495a75294d8fd3f1f6e98435c406e315e267107e0e33"
+  },
+  "configured_save_slots": 3,
+  "existing_save_files_preserved": 2,
+  "zip_created": false,
+  "tests": [
+    "core-defense-basic-packaged",
+    "map-stats-basic-packaged",
+    "core-defense-preview-packaged-1600x1000"
+  ],
+  "time": "2026-12-07 02:06:42 -0600"
+}

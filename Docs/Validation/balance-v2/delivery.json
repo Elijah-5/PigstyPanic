@@ -1,0 +1,35 @@
+{
+  "status": "ready for user playtest",
+  "candidate_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/BalanceCandidate/PigstyPanic.app",
+  "original_app_replaced": false,
+  "production_balance_changed": false,
+  "protected_hashes_match": {
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/Pigsty/Data/DA_Balance.uasset": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app/Contents/MacOS/PigstyPanic": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app/Contents/UE/PigstyPanic/Content/Paks/PigstyPanic-Mac.pak": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": true,
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": true,
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": true
+  },
+  "zip_created": false,
+  "editor_basic_assertions": 30,
+  "packaged_basic_assertions": 30,
+  "native_static_cases": 288,
+  "queen_validation_cases": 60,
+  "queen_dps_means": {
+    "3": 84.99747314453126,
+    "4": 164.99332682291666,
+    "5": 330.01395751953123
+  },
+  "full_campaign_tested": false,
+  "full_composite_scoring_tested": false,
+  "scope": "Basic controlled rules/timing checks only. Native output from one seed is separated from probability expectation; all-stage composite scores remain pending.",
+  "hashes": {
+    "Config/Balance/candidate-v2.json": "2a12d91b8b0b4fac3f9847bd0e40925d550424e152f2a0f61c07bab3bbe3e42f",
+    "Build/BalanceCandidate/PigstyPanic.app/Contents/MacOS/PigstyPanic": "78666a90a8627ca49e8a8fd286052170d67813ea79dfeb16353cca8a2dc71954",
+    "Saved/Validation/balance-v2/compact/core.audit.json": "ef37f76960aec255e82659c0a4b4e5d0d829d5aabdd6c8fcaeb85d1e5031db30",
+    "Saved/Validation/balance-v2/queue/core.audit.json": "76d5053e54bf2b0e06c30099eaf0ec75002b3a7a4005a0866c645d5a592ad0f6",
+    "Saved/Validation/balance-v2/calibrated/calibration.audit.json": "16f5bec489a307b0e271bef5742a1c03f5cf93bfb6341d147406a4a7543eebf9",
+    "Saved/Validation/balance-v2/packaged-basic.json": "df4d8676eac05a2cad25bf5ef4d3443b574567c229d108dae3a894e25051c433"
+  }
+}

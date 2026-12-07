@@ -1,0 +1,13 @@
+{
+  "native_metal_material_compiled": true,
+  "original_geometry_uv0_identical": true,
+  "original_mesh_texture_and_balance_unchanged": true,
+  "dither_used": false,
+  "shared_materials": 4,
+  "screenshot_sha256": {
+    "healing-flight.png": "18c5e65aaea9940a40f15864502985b2f75cba116067932ac1d07a1f30f99053",
+    "hive-charges.png": "9eaf6653d8399943cede40c48f20e05acb7ca82528089988d9e19e36bac1dd4b",
+    "healing-impact.png": "a8def2a50cafec0d4fd5a51c608afd9dc3b1184e2890e4851a9ed54b0decad04",
+    "hive-detail.png": "8ddcb5db43cee30ac040e95f1017239a3c5b107a9b6bc9f5896d943243b86b06"
+  }
+}

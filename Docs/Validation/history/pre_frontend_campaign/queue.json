@@ -1,0 +1,24 @@
+{
+	"scenario": "queue",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 7.0333280563354492,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"native blended animation graph is active",
+		"queue congestion does not restart animations every frame",
+		"unblocked lane retains actual skeletal foot movement",
+		"mixed bodies remain separated in a blocked queue"
+	],
+	"failures": []
+}

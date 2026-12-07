@@ -1,0 +1,29 @@
+{
+	"scenario": "threat-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 2.7228832244873047,
+	"level": 10,
+	"wave": 1,
+	"corn": 3870,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 5,
+			"branch": 2,
+			"invested": 1130
+		}
+	],
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"Queen uses paid build, tier-two, specialty and tier-four interfaces",
+		"fifth Queen costs 600 once, preserves investment and cannot evolve again",
+		"serialized fifth Queen has 18m targeting, 1.8s interval, 40% vulnerability and 75% healing reduction",
+		"scarecrow block chance is 60/80/100/100 percent",
+		"scarecrow cooldown remains 2/1.2/0.8/0 seconds",
+		"portal, blessing and Emperor effects share the bounded 64-slot pool",
+		"new generated portal and blessing materials load in the native renderer"
+	],
+	"failures": []
+}

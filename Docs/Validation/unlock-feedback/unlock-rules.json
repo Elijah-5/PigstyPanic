@@ -1,0 +1,52 @@
+{
+	"scenario": "unlock-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 3,
+	"wave": 1,
+	"corn": 4418,
+	"loadout": [
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 2,
+			"tier": 3,
+			"branch": 1,
+			"invested": 130
+		},
+		{
+			"kind": 0,
+			"tier": 2,
+			"branch": 0,
+			"invested": 85
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"unlocked mortar reaches level two",
+		"mortar level three still requires clearing level four without charging locked attempts",
+		"unlocked almanac entry exposes every tier and both specialties independently of battle gates",
+		"level three advertises mud blueprint and both crop specialties from actual unlock rules",
+		"first clear queues one obvious unlock prompt and replay cannot duplicate it",
+		"unacknowledged unlock popup survives save serialization",
+		"victory immediately presents the unlock modal",
+		"acknowledging unlock clears the persisted prompt",
+		"unlocked specialty fully heals, clears repair cooldown and adds distinctive geometry",
+		"level one half-health repair costs fourteen corn and starts twelve-second cooldown",
+		"cooldown prevents repeated full heals without spending currency",
+		"repair cooldown freezes during pause",
+		"level two upgrade clears running cooldown and restores new maximum health",
+		"level two half-health repair uses eighty-five percent of accumulated investment",
+		"level three upgrade also fully heals and resets repair cooldown",
+		"level three half-health repair uses seventy-five percent of accumulated investment",
+		"both max-level hay branches regenerate three HP per second",
+		"reduced crop upgrades retain real fractional production: five, seven point five, twelve point five"
+	],
+	"failures": []
+}

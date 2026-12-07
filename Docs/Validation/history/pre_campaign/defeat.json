@@ -1,0 +1,16 @@
+{
+	"scenario": "defeat",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 54.066184997558594,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 0,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"undefended route reaches and destroys pigsty",
+		"loss remains terminal and health stays clamped"
+	],
+	"failures": []
+}

@@ -1,0 +1,34 @@
+{
+	"scenario": "crowd-motion",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 6,
+	"wave": 0,
+	"corn": 99970,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 10000000,
+	"checks": [
+		"6-enemy movement keeps walk/idle transitions bounded",
+		"18-enemy movement keeps walk/idle transitions bounded",
+		"36-enemy movement keeps walk/idle transitions bounded",
+		"single-cell wall fixture builds",
+		"dense crowd reaches and attacks the wall with multiple melee units",
+		"no column passes an intact hay wall"
+	],
+	"failures": [
+		"all six roles start and move at their configured speed at 30 FPS",
+		"all six roles start and move at their configured speed at 60 FPS",
+		"all six roles start and move at their configured speed at 120 FPS",
+		"ninety-percent-slowed units still advance at 30, 60 and 120 FPS",
+		"a real root stops movement and movement resumes immediately after release",
+		"map 1: every entrance route clears its first bend",
+		"map 2: every entrance route clears its first bend",
+		"map 3: every entrance route clears its first bend",
+		"6 mixed enemies keep advancing without persistent gridlock",
+		"18 mixed enemies keep advancing without persistent gridlock",
+		"36 mixed enemies keep advancing without persistent gridlock",
+		"after the wall breaks several enemies resume and pass its former cell"
+	]
+}

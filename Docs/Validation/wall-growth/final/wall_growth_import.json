@@ -1,0 +1,105 @@
+{
+  "hay_health": [
+    300.0,
+    660.0,
+    1440.0,
+    960.0,
+    2880.0,
+    1920.0,
+    5040.0,
+    3360.0
+  ],
+  "stage_costs": [
+    30,
+    35,
+    65,
+    160,
+    320
+  ],
+  "unlock_levels": [
+    7,
+    11
+  ],
+  "unrelated_stats_and_art_preserved": true,
+  "pacing_changes": [],
+  "pacing_rule_groups": [
+    {
+      "level": 5,
+      "wave": 5,
+      "squad": 0,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 5,
+      "wave": 5,
+      "squad": 2,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 5,
+      "wave": 6,
+      "squad": 0,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 5,
+      "wave": 6,
+      "squad": 2,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 5,
+      "wave": 6,
+      "squad": 4,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 6,
+      "squad": 0,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 6,
+      "squad": 2,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 6,
+      "squad": 4,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 7,
+      "squad": 0,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 7,
+      "squad": 2,
+      "break_after": 6,
+      "extra_seconds": 2
+    },
+    {
+      "level": 6,
+      "wave": 7,
+      "squad": 4,
+      "break_after": 6,
+      "extra_seconds": 2
+    }
+  ],
+  "timing_note": "Assets that inherit constructor defaults already expose the new timing before import; pacing_rule_groups verifies actual loaded data."
+}

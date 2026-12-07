@@ -1,0 +1,63 @@
+{
+  "textures": [
+    {
+      "area": "UI",
+      "name": "LevelMap",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/LevelMap.png",
+      "asset": "/Game/Pigsty/UI/LevelMap.LevelMap"
+    },
+    {
+      "area": "UI",
+      "name": "DefenseBook",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/DefenseBook.png",
+      "asset": "/Game/Pigsty/UI/DefenseBook.DefenseBook"
+    },
+    {
+      "area": "UI",
+      "name": "CharacterBook",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/CharacterBook.png",
+      "asset": "/Game/Pigsty/UI/CharacterBook.CharacterBook"
+    },
+    {
+      "area": "UI",
+      "name": "FarmMenu",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/FarmMenu.png",
+      "asset": "/Game/Pigsty/UI/FarmMenu.FarmMenu"
+    },
+    {
+      "area": "FX",
+      "name": "ImpactBurst",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/ImpactBurst.png",
+      "asset": "/Game/Pigsty/FX/ImpactBurst.ImpactBurst"
+    },
+    {
+      "area": "FX",
+      "name": "SoftPuff",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/SoftPuff.png",
+      "asset": "/Game/Pigsty/FX/SoftPuff.SoftPuff"
+    },
+    {
+      "area": "FX",
+      "name": "LeafPetal",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/LeafPetal.png",
+      "asset": "/Game/Pigsty/FX/LeafPetal.LeafPetal"
+    },
+    {
+      "area": "FX",
+      "name": "HealingSigil",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/HealingSigil.png",
+      "asset": "/Game/Pigsty/FX/HealingSigil.HealingSigil"
+    },
+    {
+      "area": "FX",
+      "name": "HoneyHex",
+      "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/HoneyHex.png",
+      "asset": "/Game/Pigsty/FX/HoneyHex.HoneyHex"
+    }
+  ],
+  "materials": [
+    "M_FX",
+    "M_Ring"
+  ],
+  "preserved_model_bindings": true
+}

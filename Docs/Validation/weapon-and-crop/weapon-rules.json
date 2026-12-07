@@ -1,0 +1,69 @@
+{
+	"scenario": "weapon-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 1,
+	"wave": 1,
+	"corn": 565,
+	"loadout": [
+		{
+			"kind": 0,
+			"tier": 3,
+			"branch": 1,
+			"invested": 175
+		},
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		},
+		{
+			"kind": 1,
+			"tier": 1,
+			"branch": 0,
+			"invested": 60
+		},
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		},
+		{
+			"kind": 0,
+			"tier": 3,
+			"branch": 2,
+			"invested": 175
+		}
+	],
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"corn cannon strengthens all tiers with its largest proportional buff at level one",
+		"corn cannon retains attack intervals and purchase prices",
+		"all four mortar damage profiles increase by exactly twenty-five percent including fractions",
+		"mortar blast radii and reloads stay unchanged",
+		"actual first-level corn projectile delivers thirty HP damage",
+		"inner third including boundary receives full mortar damage",
+		"middle third including boundary receives fifty percent damage",
+		"outer third receives twenty-five percent and targets beyond radius are excluded",
+		"two ordinary mortar explosions still leave a full-health farmhand alive",
+		"one blast on two protected allies consumes their single shared shield pool",
+		"unshielded splash retains guard explosion resistance and fractional HP damage",
+		"crop level two rounds the requested increase to nine whole corn",
+		"actual crop cycle and collection award exactly nine whole corn",
+		"both crop specialties produce thirteen; gathering expands to eight point five meters and healing restores eighteen percent",
+		"healing harvest upgrades through the normal purchase interface",
+		"crop healing waits for its six-second interval",
+		"crop healing timer freezes while paused",
+		"one pulse heals the lowest health ratio in range by eighteen percent maximum HP",
+		"crop healing cannot farm free repairs during preparation",
+		"next pulse selects the newly lowest ratio and excludes distant walls",
+		"healing crop cannot exceed a tower maximum health",
+		"gathering specialty produces thirteen and collects drops eight meters away",
+		"ranked enemy drops round to whole corn and actual pickup pays six for a rank-two runner"
+	],
+	"failures": []
+}

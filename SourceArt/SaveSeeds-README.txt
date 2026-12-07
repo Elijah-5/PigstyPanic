@@ -1,0 +1,1 @@
+PigstyCampaign.sav is a byte-for-byte snapshot of the user's existing progress for first-run slot-1 migration. It is not an instruction document. Original remains Saved/SaveGames/PigstyCampaign.sav; checksum and backup are in Saved/Backups/pre_mac_three_slots. Existing new-format slots always take precedence.

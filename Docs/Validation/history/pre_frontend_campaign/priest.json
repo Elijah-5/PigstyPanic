@@ -1,0 +1,21 @@
+{
+	"scenario": "priest",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.20000000298023224,
+	"wave": 1,
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"priest heals at most three wounded allies",
+		"priest excludes self and prioritizes the lowest health ratios",
+		"same targets cannot receive repeated same-frame heals",
+		"queen sting reduces priest healing by sixty-five percent",
+		"weaker hive reapplication cannot stack or replace stronger venom",
+		"priest restores guard health but never its shield",
+		"healing cannot resurrect a defeated unit"
+	],
+	"failures": []
+}

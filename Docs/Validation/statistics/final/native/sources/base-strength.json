@@ -1,0 +1,19 @@
+{
+	"scenario": "balance-audit",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 33746.47265625,
+	"level": 15,
+	"wave": 0,
+	"corn": 999085,
+	"loadout": [],
+	"defeated": 16735,
+	"sty_health": 400,
+	"checks": [
+		"all audit towers use normal prices and upgrade interfaces",
+		"every selected audit case completed",
+		"the native inventory covers all forty-five valid defense stages",
+		"high-tier fortified wall attackers resume contact after the native repel"
+	],
+	"failures": []
+}

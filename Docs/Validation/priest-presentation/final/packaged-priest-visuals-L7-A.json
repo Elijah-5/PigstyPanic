@@ -1,0 +1,102 @@
+{
+	"scenario": "priest-visuals",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 58.222908020019531,
+	"level": 7,
+	"wave": 1,
+	"corn": 5,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 3,
+			"branch": 1,
+			"invested": 130
+		},
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 1,
+			"invested": 250
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 5,
+			"tier": 3,
+			"branch": 2,
+			"invested": 290
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 2,
+			"tier": 3,
+			"branch": 1,
+			"invested": 130
+		}
+	],
+	"defeated": 7,
+	"sty_health": 400,
+	"checks": [
+		"normal-HP fixture buys all towers, upgrades and specialties within 3800 corn",
+		"captured naturally charged seals, an active revival target and full-break weakness with normal towers and antiheal"
+	],
+	"failures": []
+}

@@ -1,0 +1,73 @@
+{
+	"scenario": "campaign",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 199.813720703125,
+	"level": 1,
+	"wave": 5,
+	"corn": 73,
+	"loadout": [
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 0,
+			"tier": 1,
+			"branch": 0,
+			"invested": 40
+		},
+		{
+			"kind": 0,
+			"tier": 1,
+			"branch": 0,
+			"invested": 40
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 1,
+			"tier": 1,
+			"branch": 0,
+			"invested": 60
+		},
+		{
+			"kind": 0,
+			"tier": 1,
+			"branch": 0,
+			"invested": 40
+		}
+	],
+	"defeated": 48,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"real budget and real projectiles complete this independent level"
+	],
+	"failures": []
+}

@@ -1,0 +1,15 @@
+Use case: stylized-concept.
+Asset type: transparent 3-by-3 game status icon atlas, an extension to Pigsty Panic's existing mini status icons.
+Input image: STYLE REFERENCE ONLY: existing StatusCoreAtlas. Match its bold very dark brown near-black outlines, chunky rounded silhouettes, gentle flat-color gradients, clean cartoon farm palette, simple forms and identical optical weight. Do not copy its old icons.
+Create ONE square atlas containing exactly NINE isolated icons in exactly equal 3x3 square cells. Transparent background throughout, no panels, no cell borders, no cast shadows outside the icons, no atmospheric glow, no lettering, no numerals, no captions, no watermark. Every glyph centered, equal safe padding, occupies about 72% of its own cell. Each cell must read clearly when reduced to 18–24px, so use very few interior marks and large clean color regions.
+Reading order left to right top to bottom:
+1. EMERGENCY HONEY READY: a squat hexagonal honey jar or single honeycomb vessel, rich amber-gold honey, a small pale mint medical cross embossed centrally, teal-green short lid. Round friendly farm style, distinctive honeycomb silhouette.
+2. EMERGENCY HONEY EMPTY: exact same jar silhouette, proportions, lid and center emblem as cell1, but gray desaturated outlines and faint translucent body, no amber liquid. This is the depleted resource state.
+3. CORN BEAM CHARGE: a golden thick focused ray passing through one emerald leaf-shaped focus ring, bright ivory inner ray, compact triangular widening silhouette. No number; runtime supplies the layer count.
+4. FATIGUE: a drooping teal boot with one short downward green arrow, clearly distinct from the original standing slow boot. Muted lime/teal, visibly tired.
+5. BRIAR VULNERABILITY: a simple curved emerald thorn branch with two broad golden thorns and one small split notch, compact diagonal silhouette. No complex vines.
+6. APIARY ATTACK HASTE: two little honeybee wings around a gold lightning bolt, mint-green accent. Friendly support icon, without any bee face or full insect.
+7. CRITICAL CHANCE UP: a simple rose-pink circular crosshair surrounding one small gold four-point sparkle. Clear 'chance to hit a critical' motif, no medical cross.
+8. CRITICAL DAMAGE UP: one bold orange-red impact starburst pierced by a short ivory diagonal strike, visibly heavier and sharper than cell7. Distinguish power from probability; no fire, no text.
+9. WALL KNOCKBACK: one squat cyan shield pushing two bold cream right-pointing chevrons, compact, no tiny arrows.
+Keep all nine cells evenly aligned and separated by transparent gutters. Keep the art minimal, warm, cute and compatible with the reference, not a glossy ornate mobile RPG item sheet. The empty jar must match the ready jar's physical outline. All icons must be individually square-safe; never stretch shapes.

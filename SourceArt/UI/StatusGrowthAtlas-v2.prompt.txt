@@ -1,0 +1,6 @@
+Use case: precise-object-edit.
+Edit target: the provided transparent 3x3 Pigsty Panic status icon atlas.
+Change ONLY the middle-left icon, row 2 column 1 (the teal boot with downward arrow). Delete that boot and arrow entirely.
+Replace it with ATTACK FATIGUE: one chunky teal padded glove/fist attached to a short limp wrist, tilted downward in a visibly tired pose, with one very simple small pale-gold hourglass beside the fist. Broad clear silhouette, at most two knuckle lines, no long arm, no flesh detail. The fist is the dominant shape and the hourglass is secondary. The symbolism must clearly suggest slow attacks / exhausted strength, NOT slow walking.
+Keep the other EIGHT icons unchanged: both honey jars, beam, thorn branch, winged lightning, pink critical crosshair, orange critical impact, cyan knockback shield.
+Invariants: identical square canvas, exact 3x3 equal-cell layout, same icon centers, scale, padding, bold dark-brown outlines, gentle gradients and cartoon farm style. Preserve transparent background. Do not add any text, numbers, arrows, feet, boots, panels, glow or borders. The replacement must fit entirely within the middle-left cell and be readable at 18–24 pixels. Do not change the colors or shapes of any of the other eight icons.

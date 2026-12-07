@@ -1,0 +1,51 @@
+{
+  "scenario": "healing-storage-rules",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 0.30000004172325134,
+  "level": 11,
+  "wave": 0,
+  "corn": 8200,
+  "loadout": [
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 1,
+      "tier": 1,
+      "branch": 0,
+      "invested": 60
+    }
+  ],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "healing apiaries build through the actual upgrade and evolution interfaces",
+    "zero through three stored charges show exactly that many green vessels on the original lotus rack; remaining bodies are translucent grey",
+    "same 1800-triangle lotus shape independently controls three true glass bodies and three opaque lotus heads; no dither",
+    "wood base, green pipes, brass collars and emblem stay opaque for every healing and nectar stock combination",
+    "sixty combat seconds fill three visually distinct stored charges",
+    "automatic healing consumes one green vial immediately and launches its bottle",
+    "healing flight freezes on pause and restores thirty-six percent maximum health on contact",
+    "a wasted full-health delivery refunds both the charge and green-vial visual"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "41f3cb259ea53d0c0c64a5f015f5991247c1dc981185b82f896181ebae2df67f",
+  "process_exit_code": 0
+}

@@ -1,0 +1,8 @@
+{
+  "origin": "Native Blender render of supplied rigged model",
+  "model": "SourceArt/Derived/18_saboteur/EditableMeshyRig.blend",
+  "width": 1024,
+  "height": 1024,
+  "transparent": true,
+  "aspect_ratio_preserved": true
+}

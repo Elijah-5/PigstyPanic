@@ -1,0 +1,55 @@
+{
+  "schema": "pigsty.audit-repair.v1",
+  "protocol": "queue75-moving108-cold60-strength-v4",
+  "native_protocol": "queue75-moving108-cold60-strength-v3",
+  "repair_protocol": "queue75-moving108-cold60-strength-v4",
+  "affected_profile": "holy",
+  "replaced_cases": 650,
+  "base_snapshot": {
+    "schema": "pigsty.balance-snapshot.v2",
+    "name": "statistics-strength-v3-20261206",
+    "source_sha256": "13e441a9d76bff54a3e22e876948546ce754b8372eb4f119a83d91ac3cfad548",
+    "balance_asset_sha256": "d250132f1dd3462f60196a1807a590e314a9df44be400e2a66be9221f0ed1289",
+    "runner_sha256": "2f1e98984e920e2f772335f07aecf89ed3f6b0d1f329ca1d06ec1dbdf3d37162",
+    "module_sha256": "410184b4b568a9b7c2349bd519a7eeed69dd05ca5f6f030d735fbb551a8976a0",
+    "skip_build": true,
+    "layout": "queue",
+    "hz": 60,
+    "started_at": "2026-12-06T18:54:46-0600",
+    "complete": false,
+    "requested_suites": [
+      "core",
+      "random",
+      "moving",
+      "finite",
+      "mechanics",
+      "support",
+      "budget",
+      "strength"
+    ],
+    "rejected": true,
+    "rejected_reason": "Reporter rejected 160 zero-duration holy encounters; all 650 holy cases require corrected encounter termination. Raw data retained; other scenes reusable with explicit repair provenance."
+  },
+  "repair_build": {
+    "source_sha256": "cf0d1c0a55189f693e9db5bb795aa559232ad8bd4af9863eb7ef5d30d306b0dd",
+    "balance_asset_sha256": "d250132f1dd3462f60196a1807a590e314a9df44be400e2a66be9221f0ed1289",
+    "runner_sha256": "abaf6cd22c8c61456433fe62045ce1ecf329ba07cbaf54d73f8eb988b8f0c425",
+    "module_sha256": "228753559ae8a7c0c1e86310284c788e7b420fbf6edfff3e42d76f512788f80e"
+  },
+  "source_hashes": {
+    "sources/base-strength.audit.json": "37715b4359d870a1cbec6553c6ec547fa83ab74fd7853dd09bf570fd71b04703",
+    "sources/base-strength.json": "3be13fa5801c5d00e8128e33e9f36cca86434e990c7b2a0cf4f269c6def395f4",
+    "sources/repair-strength.json": "97765cdd652c71bd5c8aa7ea6c90d6f0a66d63b2368512a4073e2232cf99fdc0",
+    "sources/repair-strength.audit.json": "eb747ed5fbcc4d71e85ba5c82f3c0925e76a6bebeacc6c6d416062e36912d035"
+  },
+  "assembled_strength_sha256": "58f5bb0728042e65ea213f71d964d15fea48a7814202ef6724560aa14f913a22",
+  "unmodified_suite_hashes": {
+    "mechanics.audit.json": "c4d8c3e1ec65af52fbc6cf9a59ead6d3f1f687293a103a3032d1c49ff88d2351",
+    "moving.audit.json": "a65e1ca735a6d2a99b774b97ed0a9a64cac4630baae5e66c6b45e489bf9a2b24",
+    "random.audit.json": "47909b178af81288a5be0da51a0fdf8d46ec0149d7b7520d68b2ac51cd2d94c6",
+    "support.audit.json": "61b89fae91d355cfbd4df0260e5b9ea80c57f0b195fcd7f55111d760bd749907",
+    "core.audit.json": "c762f81182fa179077e41dfa07a998d2d8deff94932b88504b1c13b768ce7017",
+    "budget.audit.json": "9575c7a8e2e6322db090a1cd8c421dddb4739e7529aad3513f528da4a29b583e",
+    "finite.audit.json": "313cd80e2c06f64164f33d382686a987bfd787c198722dea96b208471aaf7c19"
+  }
+}

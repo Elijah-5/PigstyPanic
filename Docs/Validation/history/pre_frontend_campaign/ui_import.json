@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Corn",
+    "asset": "/Game/Pigsty/UI/Corn.Corn",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Corn.png",
+    "max_size": 512
+  },
+  {
+    "name": "Patch",
+    "asset": "/Game/Pigsty/UI/Patch.Patch",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Patch.png",
+    "max_size": 512
+  },
+  {
+    "name": "Launcher",
+    "asset": "/Game/Pigsty/UI/Launcher.Launcher",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Launcher.png",
+    "max_size": 512
+  },
+  {
+    "name": "Hay",
+    "asset": "/Game/Pigsty/UI/Hay.Hay",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Hay.png",
+    "max_size": 512
+  },
+  {
+    "name": "Mortar",
+    "asset": "/Game/Pigsty/UI/Mortar.Mortar",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Mortar.png",
+    "max_size": 512
+  },
+  {
+    "name": "Harvest",
+    "asset": "/Game/Pigsty/UI/Harvest.Harvest",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Harvest.png",
+    "max_size": 512
+  },
+  {
+    "name": "Sty",
+    "asset": "/Game/Pigsty/UI/Sty.Sty",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Sty.png",
+    "max_size": 512
+  },
+  {
+    "name": "Farmhand",
+    "asset": "/Game/Pigsty/UI/Farmhand.Farmhand",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Farmhand.png",
+    "max_size": 512
+  },
+  {
+    "name": "Runner",
+    "asset": "/Game/Pigsty/UI/Runner.Runner",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Runner.png",
+    "max_size": 512
+  },
+  {
+    "name": "Heavy",
+    "asset": "/Game/Pigsty/UI/Heavy.Heavy",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Heavy.png",
+    "max_size": 512
+  },
+  {
+    "name": "Captain",
+    "asset": "/Game/Pigsty/UI/Captain.Captain",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Captain.png",
+    "max_size": 512
+  },
+  {
+    "name": "Priest",
+    "asset": "/Game/Pigsty/UI/Priest.Priest",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Priest.png",
+    "max_size": 512
+  },
+  {
+    "name": "Slinger",
+    "asset": "/Game/Pigsty/UI/Slinger.Slinger",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Slinger.png",
+    "max_size": 512
+  },
+  {
+    "name": "Mud",
+    "asset": "/Game/Pigsty/UI/Mud.Mud",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Mud.png",
+    "max_size": 512
+  },
+  {
+    "name": "Hive",
+    "asset": "/Game/Pigsty/UI/Hive.Hive",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Hive.png",
+    "max_size": 512
+  }
+]

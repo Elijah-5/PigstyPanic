@@ -1,0 +1,67 @@
+{
+	"scenario": "revision-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 1,
+	"corn": 18960,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		},
+		{
+			"kind": 1,
+			"tier": 1,
+			"branch": 0,
+			"invested": 60
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"serialized balance, maps and wave routes validate: ",
+		"three map layouts and ten levels contain sixty-five authored waves",
+		"every level opens with two basic rank-one waves",
+		"third gate activates on its specified wave in every field level",
+		"fixed schedules are ordered and contain several arrivals across at least thirty seconds",
+		"actual HP plus shared shields match wave budgets within ten percent; worst 9.96%",
+		"mortar tiers retain their distinct full / middle / edge profiles",
+		"deep mud slows seventy-five percent; healing apiary vortex roots for three seconds every nine",
+		"bee specialties expose timed healing suppression and damage vulnerability",
+		"crop prices and integer 5/9/13 yields are preserved; healing is ten percent",
+		"different slow sources multiply remaining speed; refreshing one source does not compound",
+		"each slow expires independently",
+		"vortex temporarily roots its victim",
+		"root and slows expire to normal speed",
+		"queen venom amplifies damage by thirty percent and blocks life healing",
+		"weaker venom resumes after independently expiring stronger venom",
+		"venom refreshes without stacking damage or extending expired strong effects",
+		"all venom modifiers disappear when attacks stop",
+		"vulnerability damage consumes the single shared shield through the common damage entry",
+		"only the two beehive branches have level-four evolutions; mud stays level three",
+		"current map has legal tower cells outside reserved marching shoulders",
+		"healing apiary and queen evolve for 160 and 240 corn; healing apiary grants one healing charge",
+		"healing apiary automatically spends a charge healing the lowest ratio defense by thirty-six percent",
+		"healing charge recharge freezes in preparation",
+		"healing charge recharge freezes during pause",
+		"three charges are stored after sixty combat seconds without wounded allies",
+		"king support grants six-second tower rage and one ten-second queen enchantment",
+		"enchanted queen delivers venom to four distinct targets in a real chained flight",
+		"queen returns after her attack flight",
+		"ordinary queen sortie affects only two distinct targets",
+		"changing priority clears the manual target so the new policy takes effect",
+		"healing bottle flight and impact freeze while paused",
+		"launched healing bottle restores life only on impact"
+	],
+	"failures": []
+}

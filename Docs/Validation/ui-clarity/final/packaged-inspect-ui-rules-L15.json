@@ -1,0 +1,90 @@
+{
+	"scenario": "inspect-ui-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.60000008344650269,
+	"level": 15,
+	"wave": 0,
+	"corn": 480,
+	"loadout": [
+		{
+			"kind": 0,
+			"tier": 2,
+			"branch": 0,
+			"invested": 85
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 2,
+			"tier": 2,
+			"branch": 0,
+			"invested": 65
+		},
+		{
+			"kind": 3,
+			"tier": 2,
+			"branch": 0,
+			"invested": 205
+		},
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 2,
+			"invested": 250
+		},
+		{
+			"kind": 5,
+			"tier": 5,
+			"branch": 2,
+			"invested": 1130
+		},
+		{
+			"kind": 6,
+			"tier": 4,
+			"branch": 2,
+			"invested": 460
+		}
+	],
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"UI fixture builds on a legal grid cell",
+		"selected Emperor shows at most three metrics and no mechanism paragraph",
+		"battle HUD hides duplicate level title and numeric pigsty health",
+		"harvest uses a basket count without production prose",
+		"target priority opens a direct selection grid",
+		"one priority choice selects Boss and closes the popover",
+		"preparation More groups sell and manual target actions",
+		"right click closes a popover before cancelling other state",
+		"manual targeting closes More so the next world click can choose its target",
+		"expanded details pause without changing the current camera",
+		"complete Emperor mechanics appear in the read panel without the ordinary pause menu",
+		"reading details blocks upgrade, sell, repair, build and next-wave inputs",
+		"Esc closes details and restores running state and selection",
+		"details opened from a paused state restore that paused state",
+		"details can switch to close-up inside the same read session",
+		"closing close-up restores the original running state after a details switch",
+		"opening details from close-up also keeps the current camera",
+		"the reverse close-up to details transition also preserves original pause ownership",
+		"entering and leaving a catalog from details does not leak a pause",
+		"wave info opens full formations in the same paused read panel",
+		"all active priest statuses remain available after compact selection",
+		"all defense summaries are bounded and full details remain accessible across both specialties",
+		"catalog default shows the tier-specific plain-language flavor without full mechanism paragraphs",
+		"expanded catalog keeps the complete Emperor mechanism accessible",
+		"conditional boss arrivals show a relay condition rather than a stuck zero-second countdown",
+		"a removed read target releases the read session safely"
+	],
+	"failures": []
+}

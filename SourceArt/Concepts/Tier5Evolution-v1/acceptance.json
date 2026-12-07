@@ -1,0 +1,174 @@
+{
+  "version": "Tier5Evolution-v1",
+  "status": "implemented-basic-validated",
+  "generated_with": "built-in imagegen",
+  "implemented_in_installed_app": true,
+  "branches": [
+    {
+      "id": "solar",
+      "title": "日曜聚能炮",
+      "image": "01-corn-evolution.png",
+      "material": "深胡桃木、金色导能木纹、浅金玉米粒、深青叶片与白金核心",
+      "parts": "保留现有叶片聚焦环，复用两片简单金色叶晶；炮口与本体连接",
+      "effects": "紧贴炮口的分段日曜环；现有聚能射线呈白金核心、随层数增粗",
+      "checks": [
+        "单炮口与四片主叶的轮廓清楚",
+        "四级与五级的整塔配色可区分",
+        "保留现有蓄能与传导规则"
+      ]
+    },
+    {
+      "id": "harvest",
+      "title": "丰收加特林",
+      "image": "01-corn-evolution.png",
+      "material": "深木色、铜色护套、深绿叶壳、琥珀色高压条纹",
+      "parts": "三根现有玉米炮管，共用紧凑连接座；两条散热口优先用材质表现",
+      "effects": "散热口低强度脉动、三发短促玉米弹尾迹",
+      "checks": [
+        "三级、四级、五级仍按现有火力成长",
+        "五级恰好三个炮管，无遗留第四管",
+        "护套、后座和底座之间无悬空"
+      ]
+    },
+    {
+      "id": "corona",
+      "title": "日冕丰收炮",
+      "image": "02-mortar-evolution.png",
+      "material": "焦橙南瓜表皮、宽白金熔核裂纹、炭色炮口与深色木纹",
+      "parts": "保留手工种核反应炉与现有核弹头，追加两片简单籽壳散热鳍",
+      "effects": "裂纹与种核缓慢蓄亮；沿用绿色裂核、白金聚变的爆炸区分",
+      "checks": [
+        "裂纹覆盖主体与底座，整体有不稳定储能感",
+        "炮口无遮挡，辐射符号朝向可见",
+        "载荷概率、范围和伤害不因美术改变"
+      ]
+    },
+    {
+      "id": "flower_rain",
+      "title": "丰收花雨炮",
+      "image": "02-mortar-evolution.png",
+      "material": "深珊瑚橙主体、琥珀种纹、深玉绿叶托；副弹同一纹样",
+      "parts": "六个手工南瓜副弹仓；大卷叶可由一片低模叶重复，根扣复用",
+      "effects": "少量金色花粉与籽粒；沿用现有小南瓜追击轨迹",
+      "checks": [
+        "与重弹的熔核气质区分",
+        "六个副弹仓，不增加弹药数量或额外炮口",
+        "保留爆裂植物的整体成熟感"
+      ]
+    },
+    {
+      "id": "bulwark",
+      "title": "加固墙·守护堡垒",
+      "image": "03-wall-evolution.png",
+      "material": "金色草垛、石化种壳斑块、深色杉木、青金守护纹",
+      "parts": "现有叶脉盾板与两个粗低根石支撑，保持实心草垛体量",
+      "effects": "受击短促守护弧，实际自修复时出现少量修复碎光",
+      "checks": [
+        "外观更厚重且保留清楚的盾牌标识",
+        "所有支撑位于一格占地内，不改变阻挡宽度",
+        "仅在真实修复或击退触发时给对应反馈"
+      ]
+    },
+    {
+      "id": "briarheart",
+      "title": "荆棘墙·噬伤生长",
+      "image": "03-wall-evolution.png",
+      "material": "深赭木、苔绿覆盖、宽暗红根脉，绿色到酒红的钩刺",
+      "parts": "复用提供的三钩荆棘轨，两层前后排布；少量粗藤扣",
+      "effects": "受击时刺尖出现短促红色裂光，易伤状态沿用现有图标",
+      "checks": [
+        "表现反伤与易伤，避免误读为蜂毒塔",
+        "钩刺保持大而少，主体纹理有成熟变异感",
+        "占格、反伤比例、疲劳层数保持现有规则"
+      ]
+    },
+    {
+      "id": "honey_sanctuary",
+      "title": "治疗蜂群·蜜浆圣所",
+      "image": "04-healing-hive-evolution.png",
+      "material": "整座暖象牙蜡、蜂蜜金蜂房纹、琥珀蜜流与薄荷绿入口光",
+      "parts": "现有三瓶一体装置，增加两片简单金边侧叶，不加额外瓶子或皇冠",
+      "effects": "低强度半透明蜂房波纹、少量蜜滴；治疗瓶与急救特效始终指向目标",
+      "checks": [
+        "瓶身普通治疗库存与盖子急救库存独立",
+        "空瓶通透、无急救深灰盖；充能绿瓶、金盖",
+        "与黑紫皇后蜂巢区分，表现治疗和团队支援"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "01-corn-evolution",
+      "path": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Concepts/Tier5Evolution-v1/01-corn-evolution.png",
+      "source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-1d36735e-e0f2-4b23-984f-4e3c795f9c9e.png",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "02-mortar-evolution",
+      "path": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Concepts/Tier5Evolution-v1/02-mortar-evolution.png",
+      "source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-d478357f-ead9-49e1-9158-fefd232e3274.png",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "03-wall-evolution",
+      "path": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Concepts/Tier5Evolution-v1/03-wall-evolution.png",
+      "source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-9c65faea-71ed-4607-bd36-a8177636b698.png",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "04-healing-hive-evolution",
+      "path": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Concepts/Tier5Evolution-v1/04-healing-hive-evolution.png",
+      "source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-c88f9cdb-24a9-47b6-89f2-286cbe0dca29.png",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "prompt_files": [
+    "01-corn-evolution.prompt.txt",
+    "02-mortar-evolution.prompt.txt",
+    "03-wall-evolution.prompt.txt",
+    "04-healing-hive-evolution.prompt.txt"
+  ],
+  "shared_acceptance": [
+    "保留现有主体与配件的识别轮廓，优先改变整塔贴图和材质",
+    "每支只增加少量简单几何类型，可重复使用，不新增 Meshy 模型需求",
+    "缩略到约128–160像素时，主色、核心配件和五级气质仍可区分",
+    "发光纹理为宽而少的纹路；粒子、光弧、治疗反馈半透明，不遮住主体和人类",
+    "使用共享材质、实例或现有特效池，避免局部动态灯与逐帧创建对象",
+    "皇后蜂巢沿用现有黑紫深渊设计；本批不新增建筑等级或战斗机制",
+    "墙体模型和小支撑不改变一格建造占地与道路封堵规则"
+  ],
+  "existing_models": {
+    "handcrafted": {
+      "FarmShield": 176,
+      "PumpkinPod": 264,
+      "PumpkinReactor": 320
+    },
+    "user_meshy": {
+      "LeafFocus": 832,
+      "RepeatBarrel": 699,
+      "BriarRail": 800
+    }
+  },
+  "runtime_prototype_status": "Seven branch themes installed in Build/PigstyPanic.app. Tier IV has restrained matching effects; tier V has full material themes and fitted accents. Native basic checks passed; full gameplay remains user-tested.",
+  "implementation": {
+    "report": "Docs/Validation/tier5-evolution/release.json",
+    "screenshots": "Docs/Validation/tier5-evolution/index.html",
+    "weapon_lines": "continuous actor-wide level-set lines; unchanged gameplay parameters",
+    "hive_inlays": "ray fitted to original mesh triangles, flattened depth, individual outward normals",
+    "new_meshy_models": 0,
+    "new_handcrafted_triangles": 242,
+    "local_lights_added": 0
+  }
+}

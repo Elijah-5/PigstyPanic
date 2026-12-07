@@ -1,0 +1,4 @@
+newmtl Shell
+Kd 1 .5 .05
+newmtl Stem
+Kd .15 .4 .1

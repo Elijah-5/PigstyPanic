@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-1c4b5df4-db5b-4724-a5a2-2eb7fd761004.png",
+  "sha256": "84cd360e1846f06566a6fff514421f7e228c511c1da45276d499446d1fb30357",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 6,
+  "prompt": "StatusSupportAtlas.prompt.txt",
+  "layout": "3 x 3 equal square cells",
+  "runtime_max_size": 128
+}

@@ -1,0 +1,23 @@
+{
+	"scenario": "guard",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.20000000298023224,
+	"wave": 1,
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"one guard protects itself plus only three nearest allies",
+		"all protected hits consume one shared pool",
+		"shield overflow applies armor and starts a twelve-second window",
+		"a broken nearest shield cannot hop to another guard",
+		"shield remains broken before cooldown ends",
+		"living guard restores its finite shield after cooldown",
+		"leaving the radius immediately removes protection",
+		"sting damage consumes shield while healing suppression remains active",
+		"dead or distant guards cannot retain protection"
+	],
+	"failures": []
+}

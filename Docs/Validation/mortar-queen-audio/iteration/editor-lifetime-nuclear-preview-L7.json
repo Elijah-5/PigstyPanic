@@ -1,0 +1,29 @@
+{
+	"scenario": "nuclear-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 4.6021237373352051,
+	"level": 7,
+	"wave": 1,
+	"corn": 9395,
+	"loadout": [
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"only the Heavy specialty evolves through the real interface for 280 corn",
+		"25-percent nuclear shells use increased fourth-tier base damage and retain the Heavy interval; Scatter has no fourth tier",
+		"all mortar stages are stronger and fourth-tier ordinary shells exceed Heavy level three without changing falloff",
+		"the tower rolls nuclear ammunition per shot rather than firing every shell as nuclear"
+	],
+	"failures": [
+		"the clear single-surface mushroom cloud holds its stronger opacity with at most seven hundred triangles and no shadow",
+		"the preview renders the full delayed blast and radiation within the bounded effect pool"
+	]
+}

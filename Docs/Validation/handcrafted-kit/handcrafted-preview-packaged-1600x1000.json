@@ -1,0 +1,39 @@
+{
+  "scenario": "handcrafted-preview",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 7.6000447273254395,
+  "level": 11,
+  "wave": 0,
+  "corn": 10000,
+  "loadout": [
+    {
+      "kind": 6,
+      "tier": 4,
+      "branch": 2,
+      "invested": 90
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 2,
+      "invested": 110
+    }
+  ],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "authored meshes keep their triangle budgets; supplied Meshy accessories use reduced render geometry",
+    "cluster IV/V duplicate one authored pumpkin pod four/six times",
+    "heavy IV/V share one seed reactor, with separated green and solar materials",
+    "fortified walls reuse two authored front/rear shield panels",
+    "upgraded scarecrow reuses the same shield geometry",
+    "supplied reduced corn barrel repeats two/three times without the old centre barrel",
+    "preferred 832-triangle leaf focus medallion is mounted on the beam cannon",
+    "briar IV/V reuse one reduced crescent rail in two/four front-back placements"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "41f3cb259ea53d0c0c64a5f015f5991247c1dc981185b82f896181ebae2df67f",
+  "process_exit_code": 0
+}

@@ -1,0 +1,29 @@
+{
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "old_app_backup": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-boss20-20261207-141247.app",
+  "version": "candidate-v5-boss20-1",
+  "exact_verified_bundle": true,
+  "signature_verified": true,
+  "saves_unchanged": true,
+  "configured_save_slots": 3,
+  "save_version": 6,
+  "levels": 20,
+  "save_hashes": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "fa40b006f9a4e0b10aa564923cf683a63376bc39ae6a9aed5f63bee24beb22b5",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "a4d2e2c8bea4cceb1efbe628e57378472170ab9d723bc583c483f581a07f9e13"
+  },
+  "tests": [
+    "boss20-basic-packaged",
+    "core-defense-basic-packaged",
+    "boss20-budget-a-packaged",
+    "boss20-budget-b-packaged",
+    "boss20-preview-dome-packaged-1600x1000",
+    "boss20-preview-holy-packaged-1600x1000",
+    "boss20-preview-cleanse-packaged-1600x1000"
+  ],
+  "tower_prices_and_output_unchanged": true,
+  "existing_art_unchanged": true,
+  "zip_created": false,
+  "tested_executable_sha256": "6459ddbd227fce6d7efbd0960c4100f24ae7c8a74e7ee8abf08d02226043acc2",
+  "time": "2026-12-07 14:12:47 -0600"
+}

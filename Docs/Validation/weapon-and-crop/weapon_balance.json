@@ -1,0 +1,55 @@
+{
+  "weapons": [
+    {
+      "weapon": "Corn Launcher",
+      "before": [
+        24.0,
+        28.0,
+        48.0,
+        16.0
+      ],
+      "after": [
+        30.0,
+        32.0,
+        52.0,
+        17.0
+      ]
+    },
+    {
+      "weapon": "Pumpkin Mortar",
+      "before": [
+        30.0,
+        36.0,
+        60.0,
+        26.0
+      ],
+      "after": [
+        37.5,
+        45.0,
+        75.0,
+        32.5
+      ]
+    }
+  ],
+  "blast_distance_bands": [
+    1,
+    0.5,
+    0.25
+  ],
+  "band_radius_fractions": [
+    0.3333333333333333,
+    0.6666666666666666,
+    1
+  ],
+  "only_requested_weapon_and_crop_fields_updated": true,
+  "crop_production_per_10s": [
+    5,
+    9,
+    13
+  ],
+  "collector_production_per_10s": 13,
+  "collection_range_cm": 850,
+  "heal_fraction": 0.18,
+  "heal_interval_seconds": 6,
+  "heal_range_cm": 650
+}

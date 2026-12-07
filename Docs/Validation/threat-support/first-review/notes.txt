@@ -1,0 +1,1 @@
+First visual iteration, superseded. Found unconnected ComponentMask pins producing checkerboard planes, a showcase spawn fixture with swapped lane/tier arguments, and an obscured comparison camera. Kept as revision evidence; not final screenshots.

@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "<InvaderKind.FARMHAND: 0>",
+    "base_color": "/Game/Pigsty/Models/02_farmhand/Textures/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.Meshy_AI_Sunlit_Apron_Boy_20261205_texture",
+    "max_size": 2048
+  },
+  {
+    "kind": "<InvaderKind.RUNNER: 1>",
+    "base_color": "/Game/Pigsty/Models/03_runner/Textures/Meshy_AI_Orange_Headband_Hero_20261205_texture.Meshy_AI_Orange_Headband_Hero_20261205_texture",
+    "max_size": 2048
+  },
+  {
+    "kind": "<InvaderKind.HEAVY: 2>",
+    "base_color": "/Game/Pigsty/Models/04_heavy/Textures/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.Meshy_AI_Brave_Little_Blacksmith_20261205_texture",
+    "max_size": 2048
+  },
+  {
+    "kind": "<InvaderKind.CAPTAIN: 3>",
+    "base_color": "/Game/Pigsty/Models/05_captain/Textures/Meshy_AI_Sunstone_Squire_20261205_texture.Meshy_AI_Sunstone_Squire_20261205_texture",
+    "max_size": 2048
+  },
+  {
+    "kind": "<InvaderKind.PRIEST: 4>",
+    "base_color": "/Game/Pigsty/Models/10_priest/Textures/Meshy_AI_Solar_Champion_20261205_texture.Meshy_AI_Solar_Champion_20261205_texture",
+    "max_size": 2048
+  },
+  {
+    "kind": "<InvaderKind.SLINGER: 5>",
+    "base_color": "/Game/Pigsty/Models/11_slinger/Textures/Meshy_AI_Brave_Village_Adventurer_20261205_texture.Meshy_AI_Brave_Village_Adventurer_20261205_texture",
+    "max_size": 2048
+  }
+]

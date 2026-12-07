@@ -1,0 +1,13 @@
+{
+  "mesh": "/Game/Pigsty/Models/10_priest/Humanoid.Humanoid",
+  "materials": [
+    {
+      "material": "/Game/Pigsty/Models/10_priest/M_10_priest.M_10_priest",
+      "textures": []
+    }
+  ],
+  "base": "<Object '/Game/Pigsty/Models/10_priest/Textures/Meshy_AI_Solar_Champion_20261205_texture.Meshy_AI_Solar_Champion_20261205_texture' (0x35e113900) Class 'Texture2D'>",
+  "normal": "<Object '/Game/Pigsty/Models/10_priest/Textures/Meshy_AI_Solar_Champion_20261205_texture_normal.Meshy_AI_Solar_Champion_20261205_texture_normal' (0x35e110f00) Class 'Texture2D'>",
+  "roughness": "<Object '/Game/Pigsty/Models/10_priest/Textures/Meshy_AI_Solar_Champion_20261205_texture_roughness.Meshy_AI_Solar_Champion_20261205_texture_roughness' (0x35e10b900) Class 'Texture2D'>",
+  "metallic": "<Object '/Game/Pigsty/Models/10_priest/Textures/Meshy_AI_Solar_Champion_20261205_texture_metallic.Meshy_AI_Solar_Champion_20261205_texture_metallic' (0x35e112400) Class 'Texture2D'>"
+}

@@ -1,0 +1,18 @@
+{
+	"scenario": "inspect",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 2.0333328247070312,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"inspection freezes movement and shield cooldown",
+		"inspection retains details and switches to a close camera",
+		"leaving inspection resumes the previous running state",
+		"inspection opened from manual pause restores manual pause"
+	],
+	"failures": []
+}

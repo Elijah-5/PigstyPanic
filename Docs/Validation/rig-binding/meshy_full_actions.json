@@ -1,0 +1,236 @@
+{
+  "Walking": {
+    "source": "SourceArt/AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking.fbx",
+    "frames": 32,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/Walk.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 21.546366199107776
+      }
+    }
+  },
+  "Running": {
+    "source": "SourceArt/AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running.fbx",
+    "frames": 20,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/Run.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 37.769105374189195
+      }
+    }
+  },
+  "Attack": {
+    "source": "SourceArt/AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack.fbx",
+    "frames": 85,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/Attack.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 23.237794245169734
+      }
+    }
+  },
+  "Block8": {
+    "source": "SourceArt/AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8.fbx",
+    "frames": 50,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/Block.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 7.140360439940901
+      }
+    }
+  },
+  "Block10": {
+    "source": "SourceArt/AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10.fbx",
+    "frames": 17,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/BlockAlt.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 8.249949856932037
+      }
+    }
+  },
+  "Stand_and_Chat": {
+    "source": "SourceArt/AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat.fbx",
+    "frames": 156,
+    "fps": 30,
+    "limb_motion_gain": 1.0,
+    "method": "Supplied full-hierarchy local bone rotations; original amplitude. Horizontal root travel removed only.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/MeshyActions/Idle.fbx",
+        "bones": 72,
+        "max_leg_step_degrees": 2.446986987143353
+      }
+    }
+  }
+}

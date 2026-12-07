@@ -1,0 +1,10 @@
+{
+  "native_metal_material_compiled": true,
+  "reused_mesh_texture_and_balance_hashes_unchanged": true,
+  "screenshot_sha256": {
+    "healing-flight.png": "67708d77afc6949af59322c37d0ffaeb9abe7aaf142d912b96a8becef0ab574a",
+    "hive-charges.png": "787de3e5b91b7fd00063ceab37ae3ba7b39516b246c12cbc39d0b1c78a4d0e98",
+    "healing-impact.png": "a0c955089a35c51bf561c866688f49fe44c4029b3694d9831453acd7dd61e643",
+    "hive-detail.png": "ddc7eacf77e76b4a873aaf4dc183cb6818b6a88e55c8cf41dfc00cc8a7f61b40"
+  }
+}

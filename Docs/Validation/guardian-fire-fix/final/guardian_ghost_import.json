@@ -1,0 +1,11 @@
+{
+  "triangles": 130,
+  "vertices": 72,
+  "original_procedural_mesh": true,
+  "new_meshy_models": 0,
+  "mesh": "/Game/Pigsty/FX/GhostPanLid.GhostPanLid",
+  "material": "/Game/Pigsty/FX/M_GhostPanLid.M_GhostPanLid",
+  "width_cm": 100.0,
+  "textures_added": 0,
+  "lights_added": 0
+}

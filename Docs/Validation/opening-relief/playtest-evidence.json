@@ -1,0 +1,172 @@
+[
+  {
+    "run": "20261207-120344-0AFAFDDC",
+    "sha256": "59acf086757b3bf00af0fb5cd5091fba7c4e797877543514cf6cfeeb968bb949",
+    "level": 15,
+    "end_reason": "in_progress",
+    "battle_seconds": 104.6171170398593,
+    "waves": [
+      {
+        "wave": 1,
+        "sty_start": 400,
+        "sty_end": 400,
+        "loss_value": 0,
+        "spawns": 11,
+        "saboteurs": 0,
+        "peak_pressure": 0
+      },
+      {
+        "wave": 2,
+        "sty_start": 400,
+        "sty_end": 281,
+        "loss_value": 240,
+        "spawns": 13,
+        "saboteurs": 1,
+        "peak_pressure": 59.90421455938697
+      }
+    ]
+  },
+  {
+    "run": "20261207-120143-B1AA2C7E",
+    "sha256": "996347fa17f5f711eed1a1b79ca6ffa0e5e41c1a2fa851c7d5f428da09fb8a4b",
+    "level": 15,
+    "end_reason": "quit",
+    "battle_seconds": 57.47322266921401,
+    "waves": [
+      {
+        "wave": 1,
+        "sty_start": 400,
+        "sty_end": 280,
+        "loss_value": 0,
+        "spawns": 11,
+        "saboteurs": 0,
+        "peak_pressure": 32.5
+      }
+    ]
+  },
+  {
+    "run": "20261207-115814-1A36325F",
+    "sha256": "ea6eee4975e0880758a2f83965111111233dd557d62de4583838a27763720a72",
+    "level": 15,
+    "end_reason": "lost",
+    "battle_seconds": 157.2213847078383,
+    "waves": [
+      {
+        "wave": 1,
+        "sty_start": 400,
+        "sty_end": 310,
+        "loss_value": 0,
+        "spawns": 11,
+        "saboteurs": 0,
+        "peak_pressure": 22.499999999999996
+      },
+      {
+        "wave": 2,
+        "sty_start": 310,
+        "sty_end": 45.82499313354492,
+        "loss_value": 30,
+        "spawns": 13,
+        "saboteurs": 1,
+        "peak_pressure": 35.143768310546875
+      },
+      {
+        "wave": 3,
+        "sty_start": 45.82499313354492,
+        "sty_end": 0,
+        "loss_value": 90,
+        "spawns": 14,
+        "saboteurs": 1,
+        "peak_pressure": 37.5
+      }
+    ]
+  },
+  {
+    "run": "20261207-115310-E134C0F5",
+    "sha256": "91a3f62d4d5eff49194e8f475db1abcb8686663d9f3bb45c8cef8046448f1f23",
+    "level": 15,
+    "end_reason": "lost",
+    "battle_seconds": 248.40018662065268,
+    "waves": [
+      {
+        "wave": 1,
+        "sty_start": 400,
+        "sty_end": 280,
+        "loss_value": 0,
+        "spawns": 11,
+        "saboteurs": 0,
+        "peak_pressure": 20
+      },
+      {
+        "wave": 2,
+        "sty_start": 280,
+        "sty_end": 280,
+        "loss_value": 0,
+        "spawns": 13,
+        "saboteurs": 1,
+        "peak_pressure": 15
+      },
+      {
+        "wave": 3,
+        "sty_start": 280,
+        "sty_end": 254.6999969482422,
+        "loss_value": 30,
+        "spawns": 14,
+        "saboteurs": 1,
+        "peak_pressure": 44.99999999999999
+      },
+      {
+        "wave": 4,
+        "sty_start": 254.6999969482422,
+        "sty_end": 254.6999969482422,
+        "loss_value": 30,
+        "spawns": 7,
+        "saboteurs": 0,
+        "peak_pressure": 0
+      },
+      {
+        "wave": 5,
+        "sty_start": 254.6999969482422,
+        "sty_end": 0,
+        "loss_value": 340,
+        "spawns": 34,
+        "saboteurs": 2,
+        "peak_pressure": 70
+      }
+    ]
+  },
+  {
+    "run": "20261207-115047-79DCF228",
+    "sha256": "1b50f2429646cb6779d9aec9193fbf89189031b0c757aafc5d420251b1c903ad",
+    "level": 15,
+    "end_reason": "lost",
+    "battle_seconds": 108.14158975332975,
+    "waves": [
+      {
+        "wave": 1,
+        "sty_start": 400,
+        "sty_end": 230,
+        "loss_value": 0,
+        "spawns": 11,
+        "saboteurs": 0,
+        "peak_pressure": 20
+      },
+      {
+        "wave": 2,
+        "sty_start": 230,
+        "sty_end": 0,
+        "loss_value": 0,
+        "spawns": 13,
+        "saboteurs": 1,
+        "peak_pressure": 37.5
+      }
+    ]
+  },
+  {
+    "run": "20261207-115037-8C1C2FE4",
+    "sha256": "fe14152c2188ea50f4a846eee33f378b7baaaa705bc1fc3c0e6a88a9f8c87bfc",
+    "level": 15,
+    "end_reason": "quit",
+    "battle_seconds": 0,
+    "waves": []
+  }
+]

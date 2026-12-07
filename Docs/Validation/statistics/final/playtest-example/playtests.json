@@ -1,0 +1,349 @@
+{
+  "schema": "pigsty.playtest-analysis.v1",
+  "runs": [
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "build": "FF0F9D32F6687AB329F52BE31F3A9F8D371AB3C1",
+      "balance": "334A6E66FE6EEE9A71432A4DB2093D8D932FDDEC",
+      "battle_seconds": 12.696859039366245,
+      "damage_events": 27,
+      "unknown_sources": 0,
+      "peak_pressure": 25,
+      "corn_income": 0,
+      "corn_spent": 1195,
+      "detail_truncated": false
+    }
+  ],
+  "waves": [
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "wave": 1,
+      "duration": 12.696859039366245,
+      "totals": {
+        "life": 1530.69921875,
+        "shield": 0,
+        "mechanic": 0,
+        "amplification_estimate": 82.44444537162781,
+        "healing_prevented": 0,
+        "healing_effective": 100,
+        "healing_requested": 240,
+        "tanked": 0,
+        "blocked": 0,
+        "guard_cost": 0,
+        "control_seconds": 0,
+        "corn_produced": 0,
+        "kills": 0,
+        "hits": 27,
+        "criticals": 8,
+        "attributed_life": 1448.2547733783722,
+        "requested_damage": 1522,
+        "overkill": 0,
+        "periodic_damage": 2.19921875,
+        "damage_by_style": {
+          "0": 135,
+          "1": 58,
+          "2": 255,
+          "3": 0,
+          "4": 515.69921875,
+          "5": 567,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      },
+      "sty_health": 400,
+      "corn": 98805
+    }
+  ],
+  "timeline": [
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 0.21289300074568018,
+      "battle_time": 0,
+      "wave": 0,
+      "phase": "EPigstyPhase::Preparing",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 480,
+      "asset_value": 0,
+      "loss_value": 0,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 0.304588834696915,
+      "battle_time": 0,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 25
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 1.2181892087101005,
+      "battle_time": 8.913600374013186,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 2.2263429154991172,
+      "battle_time": 9.921754080802202,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 3.2337570404051803,
+      "battle_time": 10.929168205708265,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 4.233959960693028,
+      "battle_time": 11.929371125996113,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "level": 15,
+      "time": 5.00144787406316,
+      "battle_time": 12.696859039366245,
+      "wave": 1,
+      "phase": "EPigstyPhase::WaveActive",
+      "sty_health": 400,
+      "sty_loss": 0,
+      "corn": 98805,
+      "asset_value": 1195,
+      "loss_value": 455,
+      "low_health_value": 0,
+      "near_sty_threat": 0,
+      "pressure": 0
+    }
+  ],
+  "openings": [
+    {
+      "run": "20261206-190122-31F219BC",
+      "window": "first_90_seconds",
+      "level": 15,
+      "balance": "334A6E66FE6EEE9A71432A4DB2093D8D932FDDEC",
+      "diagnostic": false,
+      "sequence": [
+        1,
+        5,
+        2
+      ],
+      "upgrade_sequence": [
+        [
+          1,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          1,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          1,
+          4,
+          1,
+          0.304588834696915
+        ],
+        [
+          5,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          5,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          5,
+          4,
+          1,
+          0.304588834696915
+        ],
+        [
+          2,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          2,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          2,
+          4,
+          1,
+          0.304588834696915
+        ]
+      ],
+      "spend": 1195,
+      "economy_spend": 0,
+      "economy_share": 0.0,
+      "positions": [
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "median_sty_grid_distance": 8.06225774829855
+    },
+    {
+      "run": "20261206-190122-31F219BC",
+      "window": "first_two_waves",
+      "level": 15,
+      "balance": "334A6E66FE6EEE9A71432A4DB2093D8D932FDDEC",
+      "diagnostic": false,
+      "sequence": [
+        1,
+        5,
+        2
+      ],
+      "upgrade_sequence": [
+        [
+          1,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          1,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          1,
+          4,
+          1,
+          0.304588834696915
+        ],
+        [
+          5,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          5,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          5,
+          4,
+          1,
+          0.304588834696915
+        ],
+        [
+          2,
+          2,
+          0,
+          0.304588834696915
+        ],
+        [
+          2,
+          3,
+          1,
+          0.304588834696915
+        ],
+        [
+          2,
+          4,
+          1,
+          0.304588834696915
+        ]
+      ],
+      "spend": 1195,
+      "economy_spend": 0,
+      "economy_share": 0.0,
+      "positions": [
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "median_sty_grid_distance": 8.06225774829855
+    }
+  ],
+  "similarities": []
+}

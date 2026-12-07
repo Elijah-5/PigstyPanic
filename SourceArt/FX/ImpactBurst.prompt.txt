@@ -1,0 +1,1 @@
+Game VFX texture, isolated single flat stylized six point impact burst, broad tapered rays and a few chunky shard flecks, monochrome white and soft gray with bright center and smoothly fading edges, no glow baked against black, no text, no perspective, fills 75 percent of square canvas, transparent background.

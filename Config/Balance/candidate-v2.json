@@ -1,0 +1,511 @@
+{
+  "schema": "pigsty.balance-candidate.v2",
+  "version": "candidate-v5-boss20-1",
+  "stage_count": 46,
+  "stages": [
+    {
+      "kind": 0,
+      "tier": 1,
+      "branch": 0,
+      "price": 40,
+      "stats": {}
+    },
+    {
+      "kind": 0,
+      "tier": 2,
+      "branch": 0,
+      "price": 35,
+      "stats": {}
+    },
+    {
+      "kind": 0,
+      "tier": 3,
+      "branch": 1,
+      "price": 100,
+      "stats": {
+        "HealFraction": 0.08,
+        "HealFlat": 30
+      }
+    },
+    {
+      "kind": 0,
+      "tier": 3,
+      "branch": 2,
+      "price": 55,
+      "stats": {
+        "CollectionRange": 1000,
+        "Range": 1000
+      }
+    },
+    {
+      "kind": 1,
+      "tier": 1,
+      "branch": 0,
+      "price": 60,
+      "stats": {}
+    },
+    {
+      "kind": 1,
+      "tier": 2,
+      "branch": 0,
+      "price": 45,
+      "stats": {}
+    },
+    {
+      "kind": 1,
+      "tier": 3,
+      "branch": 1,
+      "price": 100,
+      "stats": {
+        "Damage": 65
+      }
+    },
+    {
+      "kind": 1,
+      "tier": 3,
+      "branch": 2,
+      "price": 100,
+      "stats": {}
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "price": 210,
+      "stats": {
+        "BeamDPS": [
+          90,
+          160,
+          210
+        ]
+      }
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "price": 200,
+      "stats": {}
+    },
+    {
+      "kind": 1,
+      "tier": 5,
+      "branch": 1,
+      "price": 500,
+      "stats": {
+        "BeamDPS": [
+          100,
+          190,
+          280,
+          400
+        ]
+      }
+    },
+    {
+      "kind": 1,
+      "tier": 5,
+      "branch": 2,
+      "price": 480,
+      "stats": {
+        "Damage": 36
+      }
+    },
+    {
+      "kind": 2,
+      "tier": 1,
+      "branch": 0,
+      "price": 30,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 2,
+      "branch": 0,
+      "price": 35,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 3,
+      "branch": 1,
+      "price": 65,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 3,
+      "branch": 2,
+      "price": 65,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 1,
+      "price": 160,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 2,
+      "price": 160,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 5,
+      "branch": 1,
+      "price": 320,
+      "stats": {}
+    },
+    {
+      "kind": 2,
+      "tier": 5,
+      "branch": 2,
+      "price": 320,
+      "stats": {}
+    },
+    {
+      "kind": 3,
+      "tier": 1,
+      "branch": 0,
+      "price": 110,
+      "stats": {
+        "Damage": 80,
+        "Interval": 4.8,
+        "Radius": 160,
+        "FlatSplash": true,
+        "SmoothFalloff": false,
+        "CoreRadius": 35
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 2,
+      "branch": 0,
+      "price": 70,
+      "stats": {
+        "Damage": 110,
+        "Interval": 4.3,
+        "Radius": 230,
+        "FlatSplash": true,
+        "SmoothFalloff": false,
+        "CoreRadius": 35
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 3,
+      "branch": 1,
+      "price": 100,
+      "stats": {
+        "Damage": 390,
+        "Interval": 5.2,
+        "Radius": 190,
+        "FlatSplash": false,
+        "SmoothFalloff": true,
+        "CoreRadius": 35
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 1,
+      "price": 300,
+      "stats": {
+        "Damage": 430,
+        "Interval": 5.2,
+        "Radius": 190,
+        "FlatSplash": false,
+        "SmoothFalloff": true,
+        "CoreRadius": 35,
+        "NuclearDamage": 1200
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 5,
+      "branch": 1,
+      "price": 740,
+      "stats": {
+        "Damage": 480,
+        "Interval": 5,
+        "Radius": 220,
+        "FlatSplash": false,
+        "SmoothFalloff": true,
+        "CoreRadius": 35,
+        "NuclearDamage": 1450,
+        "SuperDamage": 3400
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 3,
+      "branch": 2,
+      "price": 130,
+      "stats": {
+        "Damage": 200,
+        "Interval": 5,
+        "Radius": 420,
+        "FlatSplash": true,
+        "SmoothFalloff": false,
+        "CoreRadius": 35
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 2,
+      "price": 260,
+      "stats": {
+        "Damage": 290,
+        "Interval": 4.6,
+        "Radius": 450,
+        "FlatSplash": true,
+        "SmoothFalloff": false,
+        "CoreRadius": 35,
+        "ClusterDamage": 110
+      }
+    },
+    {
+      "kind": 3,
+      "tier": 5,
+      "branch": 2,
+      "price": 650,
+      "stats": {
+        "Damage": 600,
+        "Interval": 4.2,
+        "Radius": 480,
+        "FlatSplash": true,
+        "SmoothFalloff": false,
+        "CoreRadius": 35,
+        "ClusterDamage": 180
+      }
+    },
+    {
+      "kind": 4,
+      "tier": 1,
+      "branch": 0,
+      "price": 85,
+      "stats": {}
+    },
+    {
+      "kind": 4,
+      "tier": 2,
+      "branch": 0,
+      "price": 65,
+      "stats": {}
+    },
+    {
+      "kind": 4,
+      "tier": 3,
+      "branch": 1,
+      "price": 150,
+      "stats": {}
+    },
+    {
+      "kind": 4,
+      "tier": 3,
+      "branch": 2,
+      "price": 90,
+      "stats": {
+        "Slow": 0.55,
+        "VortexInterval": 7
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 1,
+      "branch": 0,
+      "price": 90,
+      "stats": {
+        "StingDPS": 10,
+        "Range": 700
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 2,
+      "branch": 0,
+      "price": 60,
+      "stats": {
+        "StingDPS": 13,
+        "Range": 700
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 3,
+      "branch": 1,
+      "price": 100,
+      "stats": {
+        "Health": 280,
+        "Range": 750,
+        "Targets": 4,
+        "StingDPS": 8,
+        "HealCut": 0.45,
+        "Vulnerability": 0.15,
+        "HealingRange": 1000,
+        "HealingPeriod": 24,
+        "HealingCapacity": 1,
+        "HealFraction": 0.24,
+        "NectarPeriod": 0,
+        "NectarCapacity": 0,
+        "NectarFraction": 0,
+        "NectarThreshold": 0,
+        "SupportTargets": 0,
+        "SupportRange": 0,
+        "SupportInterval": 8,
+        "SupportDuration": 6,
+        "SupportRateBonus": 0.25,
+        "HealFlat": 60
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "price": 330,
+      "stats": {
+        "Health": 420,
+        "Range": 800,
+        "Targets": 4,
+        "StingDPS": 8,
+        "HealCut": 0.45,
+        "Vulnerability": 0.25,
+        "HealingRange": 1200,
+        "HealingPeriod": 20,
+        "HealingCapacity": 3,
+        "HealFraction": 0.36,
+        "NectarPeriod": 18,
+        "NectarCapacity": 2,
+        "NectarFraction": 0.16,
+        "NectarThreshold": 0.35,
+        "SupportTargets": 1,
+        "SupportRange": 800,
+        "SupportInterval": 8,
+        "SupportDuration": 6,
+        "SupportRateBonus": 0.25,
+        "HealFlat": 100,
+        "NectarFlat": 70
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 1,
+      "price": 370,
+      "stats": {
+        "Health": 600,
+        "Range": 900,
+        "Targets": 6,
+        "StingDPS": 8,
+        "HealCut": 0.45,
+        "Vulnerability": 0.35,
+        "HealingRange": 1400,
+        "HealingPeriod": 18,
+        "HealingCapacity": 3,
+        "HealFraction": 0.45,
+        "NectarPeriod": 15,
+        "NectarCapacity": 3,
+        "NectarFraction": 0.24,
+        "NectarThreshold": 0.4,
+        "SupportTargets": 2,
+        "SupportRange": 1000,
+        "SupportInterval": 8,
+        "SupportDuration": 6,
+        "SupportRateBonus": 0.25,
+        "HealFlat": 160,
+        "NectarFlat": 120
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 3,
+      "branch": 2,
+      "price": 110,
+      "stats": {
+        "Vulnerability": 0,
+        "QueenImpactDamage": 235,
+        "QueenTargetDPS": 85,
+        "QueenHopRange": 300,
+        "QueenEnchantInterval": 8,
+        "QueenFinisherRadius": 120,
+        "Range": 750,
+        "Interval": 3
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 2,
+      "price": 270,
+      "stats": {
+        "Vulnerability": 0,
+        "QueenImpactDamage": 264.8,
+        "QueenTargetDPS": 165,
+        "QueenHopRange": 300,
+        "QueenEnchantInterval": 8,
+        "QueenFinisherRadius": 120
+      }
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 2,
+      "price": 750,
+      "stats": {
+        "Vulnerability": 0,
+        "QueenImpactDamage": 272.4,
+        "QueenTargetDPS": 330,
+        "QueenHopRange": 300,
+        "QueenEnchantInterval": 8,
+        "QueenFinisherRadius": 120,
+        "Range": 1400
+      }
+    },
+    {
+      "kind": 6,
+      "tier": 1,
+      "branch": 0,
+      "price": 90,
+      "stats": {}
+    },
+    {
+      "kind": 6,
+      "tier": 2,
+      "branch": 0,
+      "price": 70,
+      "stats": {}
+    },
+    {
+      "kind": 6,
+      "tier": 3,
+      "branch": 1,
+      "price": 100,
+      "stats": {}
+    },
+    {
+      "kind": 6,
+      "tier": 3,
+      "branch": 2,
+      "price": 100,
+      "stats": {}
+    },
+    {
+      "kind": 6,
+      "tier": 4,
+      "branch": 1,
+      "price": 160,
+      "stats": {}
+    },
+    {
+      "kind": 6,
+      "tier": 4,
+      "branch": 2,
+      "price": 200,
+      "stats": {}
+    }
+  ]
+}

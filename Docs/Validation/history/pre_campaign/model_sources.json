@@ -1,0 +1,182 @@
+[
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 1445
+      },
+      {
+        "polygons": 2894,
+        "triangles": 2894
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "01_pig"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 2783
+      },
+      {
+        "polygons": 5606,
+        "triangles": 5606
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "02_farmhand"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 2357
+      },
+      {
+        "polygons": 4730,
+        "triangles": 4730
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "03_runner"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 2827
+      },
+      {
+        "polygons": 5690,
+        "triangles": 5690
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "04_heavy"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 2819
+      },
+      {
+        "polygons": 5682,
+        "triangles": 5682
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "05_captain"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 1796
+      },
+      {
+        "polygons": 3588,
+        "triangles": 3588
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "06_pigsty"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 2048
+      },
+      {
+        "polygons": 4112,
+        "triangles": 4112
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "07_corn_launcher"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 1421
+      },
+      {
+        "polygons": 2846,
+        "triangles": 2846
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "08_pumpkin_mortar"
+  },
+  {
+    "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 3824
+      },
+      {
+        "polygons": 7676,
+        "triangles": 7676
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false,
+    "slot": "09_corn_patch"
+  }
+]

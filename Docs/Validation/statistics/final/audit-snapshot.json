@@ -1,0 +1,44 @@
+{
+  "schema": "pigsty.balance-snapshot.composite.v1",
+  "name": "statistics-strength-verified-20261206",
+  "complete": true,
+  "case_count": 7035,
+  "protocol": "queue75-moving108-cold60-strength-v4",
+  "composite": true,
+  "base_build": {
+    "schema": "pigsty.balance-snapshot.v2",
+    "name": "statistics-strength-v3-20261206",
+    "source_sha256": "13e441a9d76bff54a3e22e876948546ce754b8372eb4f119a83d91ac3cfad548",
+    "balance_asset_sha256": "d250132f1dd3462f60196a1807a590e314a9df44be400e2a66be9221f0ed1289",
+    "runner_sha256": "2f1e98984e920e2f772335f07aecf89ed3f6b0d1f329ca1d06ec1dbdf3d37162",
+    "module_sha256": "410184b4b568a9b7c2349bd519a7eeed69dd05ca5f6f030d735fbb551a8976a0",
+    "skip_build": true,
+    "layout": "queue",
+    "hz": 60,
+    "started_at": "2026-12-06T18:54:46-0600",
+    "complete": false,
+    "requested_suites": [
+      "core",
+      "random",
+      "moving",
+      "finite",
+      "mechanics",
+      "support",
+      "budget",
+      "strength"
+    ],
+    "rejected": true,
+    "rejected_reason": "Reporter rejected 160 zero-duration holy encounters; all 650 holy cases require corrected encounter termination. Raw data retained; other scenes reusable with explicit repair provenance."
+  },
+  "repair_build": {
+    "source_sha256": "cf0d1c0a55189f693e9db5bb795aa559232ad8bd4af9863eb7ef5d30d306b0dd",
+    "balance_asset_sha256": "d250132f1dd3462f60196a1807a590e314a9df44be400e2a66be9221f0ed1289",
+    "runner_sha256": "abaf6cd22c8c61456433fe62045ce1ecf329ba07cbaf54d73f8eb988b8f0c425",
+    "module_sha256": "228753559ae8a7c0c1e86310284c788e7b420fbf6edfff3e42d76f512788f80e"
+  },
+  "source_sha256": "13e441a9d76bff54a3e22e876948546ce754b8372eb4f119a83d91ac3cfad548",
+  "balance_asset_sha256": "d250132f1dd3462f60196a1807a590e314a9df44be400e2a66be9221f0ed1289",
+  "module_sha256": "410184b4b568a9b7c2349bd519a7eeed69dd05ca5f6f030d735fbb551a8976a0",
+  "note": "Use per-source manifest. This snapshot does not claim a single binary produced every case.",
+  "finished_at": "2026-12-06T19:30:39-0600"
+}

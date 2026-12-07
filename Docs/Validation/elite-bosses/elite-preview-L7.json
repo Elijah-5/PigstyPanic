@@ -1,0 +1,95 @@
+{
+	"scenario": "elite-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 6.5022492408752441,
+	"level": 7,
+	"wave": 1,
+	"corn": 35,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 1,
+			"invested": 250
+		},
+		{
+			"kind": 5,
+			"tier": 3,
+			"branch": 2,
+			"invested": 290
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		}
+	],
+	"defeated": 0,
+	"sty_health": 1000000,
+	"checks": [
+		"real grid and paid upgrades build the bounded firing-line fixture"
+	],
+	"failures": []
+}

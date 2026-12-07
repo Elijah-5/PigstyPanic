@@ -1,0 +1,14 @@
+[
+  {
+    "name": "SpecialtyStatusAtlas",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/SpecialtyStatusAtlas.png",
+    "asset": "/Game/Pigsty/UI/SpecialtyStatusAtlas.SpecialtyStatusAtlas",
+    "alpha_preserved": true
+  },
+  {
+    "name": "VortexSwirl",
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/FX/VortexSwirl.png",
+    "asset": "/Game/Pigsty/FX/VortexSwirl.VortexSwirl",
+    "alpha_preserved": true
+  }
+]

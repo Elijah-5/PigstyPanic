@@ -1,0 +1,10 @@
+{
+  "name": "queen_finish",
+  "seconds": 0.43,
+  "rate": 48000,
+  "peak": 0.84,
+  "rms": 0.07276213871899959,
+  "lowpass_250hz_energy_fraction": 0.35249106827038323,
+  "sharp_band_energy_fraction": 0.1686780615116705,
+  "origin": "Original procedural synthesis; no external samples"
+}

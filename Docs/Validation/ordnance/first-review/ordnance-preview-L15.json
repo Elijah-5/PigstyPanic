@@ -1,0 +1,24 @@
+{
+	"scenario": "ordnance-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 22.494745254516602,
+	"level": 15,
+	"wave": 8,
+	"corn": 100000,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"average_fps": 119.7129198702545,
+	"p95_frame_ms": 9.1074183583259583,
+	"sampled_frames": 814,
+	"cpu": "Apple M1 Max",
+	"resolution": "1600x1000",
+	"checks": [
+		"cluster visuals reuse the fixed 128-instance pool",
+		"native full-charge conduction, cluster fruit, fission and fusion are captured"
+	],
+	"failures": [
+		"twenty legal mixed high-tier towers and thirty-two humans maintain at least thirty average rendered FPS in the short native scene"
+	]
+}

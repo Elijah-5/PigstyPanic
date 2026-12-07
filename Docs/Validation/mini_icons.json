@@ -1,0 +1,14 @@
+[
+  {
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/ShieldMini.png",
+    "asset": "/Game/Pigsty/UI/ShieldMini.ShieldMini",
+    "max_runtime_size": 128,
+    "display_size": 17
+  },
+  {
+    "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/StarMini.png",
+    "asset": "/Game/Pigsty/UI/StarMini.StarMini",
+    "max_runtime_size": 128,
+    "display_size": 17
+  }
+]

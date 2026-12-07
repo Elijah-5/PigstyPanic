@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Solar",
+    "title": "日曜聚能炮",
+    "features": "深木、金纹、白金核心与分段日曜环",
+    "image": "Evolution_Solar.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Harvest",
+    "title": "丰收加特林",
+    "features": "三联炮管、铜色后座、琥珀散热条",
+    "image": "Evolution_Harvest.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Corona",
+    "title": "日冕丰收炮",
+    "features": "熔核裂纹、种核反应炉与散热鳍",
+    "image": "Evolution_Corona.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Flower",
+    "title": "丰收花雨炮",
+    "features": "六个副弹仓、琥珀种纹与卷叶",
+    "image": "Evolution_Flower.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Bulwark",
+    "title": "守护堡垒",
+    "features": "青金守护纹、盾板与根石支撑",
+    "image": "Evolution_Bulwark.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Briar",
+    "title": "噬伤荆棘墙",
+    "features": "暗红根脉、两层钩刺与受击裂光",
+    "image": "Evolution_Briar.png",
+    "left_tier": 4,
+    "right_tier": 5
+  },
+  {
+    "id": "Sanctuary",
+    "title": "蜜浆圣所",
+    "features": "象牙蜡、金色蜂房、绿叶和薄荷波纹",
+    "image": "Evolution_Sanctuary.png",
+    "left_tier": 4,
+    "right_tier": 5
+  }
+]

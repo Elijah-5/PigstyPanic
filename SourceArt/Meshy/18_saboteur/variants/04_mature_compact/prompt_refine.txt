@@ -1,0 +1,11 @@
+Use case: precise-object-edit
+Asset type: low-poly adult game-character modeling reference, proportion correction.
+
+Image 1 is the edit target, the clearly mature bearded ADULT man with goggles, three canisters, nipple rings and small opaque black leather front panel.
+Image 2 is ONLY the exact body-proportion and pose template for the same game. NEVER copy its youthful facial features, expression or eye size.
+
+The latest image 1 has an oversized head and legs that are too short compared with image 2. Correct ONLY its proportions to closely match image 2: reduce the overall head height by approximately 15 percent, lengthen the legs, and bring the waist and shoulders to the same relative heights as in image 2. Do not scale the whole body down under an oversized head. Match the template's head-to-body ratio, overall shoulder width, hand size, arm length, torso length, knee position and chunky boot size. Align the complete character to the same framing as image 2, approximately top of hair y=55 and boot soles y=1460 in a 1024x1536 composition, shoulder line around y=450, waist around y=780, knees around y=1180. These are approximate landmarks to preserve the art style, not text to draw.
+
+Keep the edit target's clearly mature adult face, angular jaw, ADULT smaller eyes, grey-blue hair, prominent neat beard stubble and calm expression. His visible age remains approximately 32. Retain the mature athletic adult anatomy in compact cartoon proportions, not a baby or teen face.
+Keep all outfit details from image 1 unchanged: TWO small silver nipple rings, minimal flat OPAQUE black leather front panel with complete genital coverage, slender hip straps, dark work gloves, brown boots, diagonal chest strap, exactly THREE orange-red fire canisters, two on hips and one on chest. Do not enlarge the front panel, expose genitals, or add anatomical outlining.
+Keep white background, neutral A-pose, full body with separated hands and feet, bright even ambient lighting, broad matte low-poly planes, soft contact shadow. No extra views, labels, writing or erotic posing.

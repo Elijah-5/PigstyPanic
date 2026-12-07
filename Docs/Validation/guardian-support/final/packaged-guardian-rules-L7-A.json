@@ -1,0 +1,65 @@
+{
+	"scenario": "guardian-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 18770,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 1,
+			"branch": 0,
+			"invested": 110
+		},
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		},
+		{
+			"kind": 1,
+			"tier": 2,
+			"branch": 0,
+			"invested": 105
+		},
+		{
+			"kind": 6,
+			"tier": 4,
+			"branch": 1,
+			"invested": 90
+		}
+	],
+	"defeated": 10,
+	"sty_health": 400,
+	"checks": [
+		"seven-defense serialized roster validates: ",
+		"the supplied reduced guardian model is bound",
+		"guardian unlock UI is attached",
+		"guardian blueprint and specialty rewards each present a valid unlock popup",
+		"guardian blueprint and specialty rewards each present a valid unlock popup",
+		"following human passes a parked ranged/boss body while staying on the one-cell road",
+		"following human passes a parked ranged/boss body while staying on the one-cell road",
+		"following human passes a parked ranged/boss body while staying on the one-cell road",
+		"support rule fixture builds on legal cells",
+		"taunt affects only eligible levels and pays eight durability per affected human",
+		"last low-durability taunt resolves then destroys its source and releases the lure",
+		"last-use fire-can block prevents damage, burn and oil ignition even when durability breaks",
+		"a reflected can hits its thrower and the surviving level-four mirror guardian self-heals",
+		"pause freezes guardian cooldowns and prevents interception payments",
+		"splash fixture includes neighboring towers with their own maximum life",
+		"bottle heals thirty-six percent primary and eighteen percent of each neighbor's own maximum",
+		"bottle cleanses each affected tower once and starts eighteen-second regeneration",
+		"regeneration refreshes rather than stacking its rate",
+		"complete regeneration adds eighteen percent primary and nine percent splash life",
+		"later burning is not repeatedly cleansed by regeneration",
+		"pause freezes the remaining healing duration",
+		"mirror and other guardians receive only twenty-five percent allied healing",
+		"level-four sanctuary receives fifty percent allied healing and extends cover to seven-and-a-half meters",
+		"mud now douses ordinary throwers and interrupts their current throw",
+		"ordinary throwers dry out and get the normal re-ignition grace"
+	],
+	"failures": []
+}

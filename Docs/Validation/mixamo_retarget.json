@@ -1,0 +1,434 @@
+{
+  "Walking": {
+    "source": "SourceArt/AnimationSource/Walking",
+    "source_sha256": "db402c526bae46a565c4393fd26885dd93e485d028bd4adc1fabc93c8cb58b89",
+    "source_action": "SmartRigArmature|Walking|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 32,
+    "seconds": 1.0333333333333334,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.4932754635810852
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.49311432242393494
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.4943343997001648
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.4951668977737427
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.4915792942047119
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/Walk.fbx",
+        "bones": 14,
+        "frames": 32,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.49345073103904724
+      }
+    }
+  },
+  "Running": {
+    "source": "SourceArt/AnimationSource/Running",
+    "source_sha256": "f82f3c2b9b7c0c97104d0c9193ebfa633e602d4a1d78b582693d76c46d67c75d",
+    "source_action": "SmartRigArmature|Running|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 20,
+    "seconds": 0.6333333333333333,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.034130334854126
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.0337412357330322
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.0366411209106445
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.0385711193084717
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.029975414276123
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/Run.fbx",
+        "bones": 14,
+        "frames": 20,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.0345489978790283
+      }
+    }
+  },
+  "Attack": {
+    "source": "SourceArt/AnimationSource/Attack",
+    "source_sha256": "1a0dea2c78529e48b102db268e8d421f3968c6af8603a0595ee6e78871eb91bb",
+    "source_action": "SmartRigArmature|Attack|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 85,
+    "seconds": 2.8,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.1232028007507324
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.140308141708374
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.0790300369262695
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.079782485961914
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.0761518478393555
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/Attack.fbx",
+        "bones": 14,
+        "frames": 85,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 3.101874351501465
+      }
+    }
+  },
+  "Block8": {
+    "source": "SourceArt/AnimationSource/Block8",
+    "source_sha256": "794f109ac14ce80cdf12c01024e020fb6633cabdd03cc82fe1431224ad76fc25",
+    "source_action": "SmartRigArmature|Block8|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 50,
+    "seconds": 1.6333333333333333,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.490297555923462
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.4899210929870605
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.4927029609680176
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.494523763656616
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.486215591430664
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/Block.fbx",
+        "bones": 14,
+        "frames": 50,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 2.4907021522521973
+      }
+    }
+  },
+  "Block10": {
+    "source": "SourceArt/AnimationSource/Block10",
+    "source_sha256": "86f866bcfa144153ba40a33bd21a5dce9678bf82ece96a7fb040c0fc1fa4cfa0",
+    "source_action": "SmartRigArmature|Block10|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 17,
+    "seconds": 0.5333333333333333,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.484582781791687
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.4844920635223389
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.4851865768432617
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.4856691360473633
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.4836468696594238
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/BlockAlt.fbx",
+        "bones": 14,
+        "frames": 17,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 1.4846813678741455
+      }
+    }
+  },
+  "Stand_and_Chat": {
+    "source": "SourceArt/AnimationSource/Stand_and_Chat",
+    "source_sha256": "123903ad7dc38b0375101a30d5ec0d44ec0874115bf02e2d02262e14a886b200",
+    "source_action": "SmartRigArmature|Stand_and_Chat|BaseLayer",
+    "source_bones": 72,
+    "fps": 30,
+    "frames": 156,
+    "seconds": 5.166666666666667,
+    "root_motion": "Horizontal root motion removed; target proportions and scaled vertical pelvis motion retained.",
+    "clips": {
+      "02_farmhand": {
+        "file": "SourceArt/Derived/02_farmhand/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2783,
+        "unchanged_polygons": 5606,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7467661499977112
+      },
+      "03_runner": {
+        "file": "SourceArt/Derived/03_runner/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2357,
+        "unchanged_polygons": 4730,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7471425533294678
+      },
+      "04_heavy": {
+        "file": "SourceArt/Derived/04_heavy/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2827,
+        "unchanged_polygons": 5690,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7443469762802124
+      },
+      "05_captain": {
+        "file": "SourceArt/Derived/05_captain/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2819,
+        "unchanged_polygons": 5682,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7425011396408081
+      },
+      "10_priest": {
+        "file": "SourceArt/Derived/10_priest/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2941,
+        "unchanged_polygons": 5954,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7508124113082886
+      },
+      "11_slinger": {
+        "file": "SourceArt/Derived/11_slinger/Idle.fbx",
+        "bones": 14,
+        "frames": 156,
+        "unchanged_vertices": 2886,
+        "unchanged_polygons": 5780,
+        "uv_preserved": true,
+        "root_fixed": true,
+        "forearm_max_angle": 0.7463607788085938
+      }
+    }
+  }
+}

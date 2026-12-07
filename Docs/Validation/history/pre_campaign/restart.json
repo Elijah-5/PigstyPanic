@@ -1,0 +1,18 @@
+{
+	"scenario": "restart",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.20000000298023224,
+	"wave": 0,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"restart fixture had purchased a defense",
+		"restart resets economy and waves",
+		"restart removes runtime gameplay actors",
+		"restart restores pigsty health"
+	],
+	"failures": []
+}

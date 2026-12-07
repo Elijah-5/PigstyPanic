@@ -1,0 +1,125 @@
+{
+  "scenario": "map-stats-basic",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 0.5000001788139343,
+  "level": 11,
+  "wave": 0,
+  "corn": 100000,
+  "loadout": [],
+  "defeated": 0,
+  "remaining_enemies": [
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 200
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2808.546630859375
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2846.81298828125
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2742.83056640625
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2639.864990234375
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2705.76416015625
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2846.509765625
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2762.37109375
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2758.87841796875
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2717.20068359375
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2575.796875
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2799.08642578125
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 2497.361083984375
+    }
+  ],
+  "sty_health": 400,
+  "checks": [
+    "six late layouts and fifteen campaign levels available",
+    "all fifteen levels preserve total enemy counts and ranks including boss escorts",
+    "levels one through nine keep their existing spawns and timings",
+    "road footprint matches rendering and integer grid within each active map",
+    "all wide and narrow travel columns stay inside the road mask at bends",
+    "every late-map road has at least eight full-cell nearby tower sites",
+    "wide-road check runs on level eleven",
+    "one wall leaves the other half passable",
+    "human actually passes the single wall without waiting",
+    "two walls stop both halves and select the corresponding wall",
+    "wide-road crowds respect six ordinary attackers independently per wall",
+    "a packed crowd uses the open half after one of two walls breaks",
+    "wide-road crowd bypass stays on the road",
+    "atomic landing predicts flight plus fuse along the route",
+    "stationary atomic target retains its lateral position without over-leading"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "aef7c5d5769c6691ddb6cc477f5399002c11d182f741535cb535bc8974599670",
+  "process_exit_code": 0
+}

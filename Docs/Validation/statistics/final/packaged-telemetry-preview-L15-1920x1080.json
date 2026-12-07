@@ -1,0 +1,56 @@
+{
+  "scenario": "telemetry-preview",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 7.000068664550781,
+  "level": 15,
+  "wave": 1,
+  "corn": 98805,
+  "loadout": [
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 455
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 450
+    },
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 1,
+      "invested": 290
+    }
+  ],
+  "defeated": 0,
+  "sty_health": 400,
+  "checks": [
+    "actual health damage is recorded exactly once with its originating tower",
+    "effective and overhealing are separated and attributed to the healer",
+    "paid repair is excluded from passive allied healing credit",
+    "estimated amplification partitions contribution without inflating actual team damage",
+    "each direct and periodic tick remains an independent recorded event",
+    "a projectile retains its value source context after its tower is destroyed",
+    "stacked output and support bar segments equal the sorted combined contribution",
+    "support appears in normalized contribution rankings whose shares sum to one hundred",
+    "the diagnostic damage has complete source attribution",
+    "Tab-style compact statistics is realtime and initially opt-in",
+    "expanded statistics pauses combat",
+    "modal statistics blocks inspection shortcuts and nested pause states",
+    "closing expanded statistics restores the running state",
+    "statistics also preserves a pre-existing pause",
+    "local exported summary roundtrips the observed event count",
+    "damage capture retains independent visible number records",
+    "floating numbers remain pooled and bounded independently of event records"
+  ],
+  "failures": [],
+  "tested_executable": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app/Contents/MacOS/PigstyPanic",
+  "tested_executable_sha256": "30206f4e56445bbf618a82f0409680ba080bdcd455fa2b26fba2cc0f25b04119",
+  "process_exit_code": 0,
+  "rendered": true,
+  "viewport": "1920x1080"
+}

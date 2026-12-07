@@ -1,0 +1,23 @@
+{
+  "schema": "pigsty.balance-snapshot.v1",
+  "name": "baseline-20261206-final",
+  "source_sha256": "d375bbe52d4b887e7e8e0417441d10d4e9c07ffe6ea3370ad881b63f1fd1d9aa",
+  "module_sha256": "2d6640d3b262b3fdba8acb315f5548732d546dc908fe93eae3801efbe6c5e7e4",
+  "skip_build": true,
+  "hz": 60,
+  "started_at": "2026-12-06T17:23:55-0600",
+  "complete": true,
+  "requested_suites": [
+    "core",
+    "random",
+    "moving",
+    "finite",
+    "mechanics",
+    "support",
+    "budget"
+  ],
+  "finished_at": "2026-12-06T17:26:30-0600",
+  "case_count": 953,
+  "accepted": true,
+  "acceptance_note": "Final 953-case run; fortified wall re-contact validated. Original v1 provenance retained."
+}

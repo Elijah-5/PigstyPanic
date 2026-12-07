@@ -1,0 +1,12 @@
+{
+  "architecture": "Apple Silicon / arm64",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app",
+  "zip": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic-Mac-MovementFix.zip",
+  "binary_sha256": "d37b1af95c3039cd017c8764e24edd001e3857b59e1e1af81f9cb2591ea813a5",
+  "original_save_sha256": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+  "original_save_unchanged": true,
+  "three_slots_preserved": true,
+  "native_checks": 21,
+  "wall_simultaneous_attackers": 9,
+  "source_assets_unchanged_and_reused": true
+}

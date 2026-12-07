@@ -1,0 +1,29 @@
+{
+	"scenario": "pressure-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 320,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"the serialized campaign passes production validation: ",
+		"all sixty-five waves account for each body and authored formation",
+		"all timed schedules are ordered, finite and agree with travel-aware formation metadata",
+		"gate three opens on time without dropping pressure from either original road",
+		"the first three levels retain rank-one bodies rather than health inflation",
+		"guarded captains, priests and slingers spawn behind their guard",
+		"main formations have an opposing arrival within five nominal combat seconds",
+		"levels four, five, eight and ten have exactly one short recovery followed by a higher peak",
+		"wave three raises early-level pressure beyond the development opening",
+		"level nine keeps increasing contact threat without a recovery wave",
+		"late waves challenge developed defenses with more combined pressure",
+		"the finale combines all six roles across three gates",
+		"the campaign update preserves the latest mortar and queen tuning",
+		"corn economy and crop support remain unchanged"
+	],
+	"failures": []
+}

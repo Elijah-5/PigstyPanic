@@ -1,0 +1,127 @@
+{
+  "scenario": "boss20-basic",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 0.5000001788139343,
+  "level": 15,
+  "wave": 0,
+  "corn": 98665,
+  "loadout": [
+    {
+      "kind": 1,
+      "tier": 3,
+      "branch": 2,
+      "invested": 205
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 5,
+      "tier": 3,
+      "branch": 2,
+      "invested": 260
+    },
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 1,
+      "invested": 290
+    }
+  ],
+  "defeated": 2,
+  "remaining_enemies": [
+    {
+      "kind": 0,
+      "hp": 16000,
+      "tier": 5,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    },
+    {
+      "kind": 0,
+      "hp": 150,
+      "tier": 1,
+      "shield": 0,
+      "progress": 0
+    }
+  ],
+  "sty_health": 400,
+  "checks": [
+    "dome scales 6000/9000/12000/15000; entry never refills; twelve-second lifetime expires",
+    "five simultaneous 100 hits spend 200 dome durability",
+    "heavy payload spends three times the aggregate dome cost",
+    "broken heavy dome spills proportional original damage and interrupts without tripling life damage",
+    "one nuclear impact retains its maximum across separate expansion bands",
+    "pause freezes boss skill and dome clocks",
+    "mechanism fixtures buy legal paid stages",
+    "mechanism fixtures buy legal paid stages",
+    "mechanism fixtures buy legal paid stages",
+    "holy paralysis and suppression have sixty/ninety-second sourced durations",
+    "caster death removes only that caster's control immediately",
+    "full-health emergency nectar consumes a charge, dispels and grants immunity",
+    "healing swarm is immune while queen remains controllable",
+    "normal healing bottle can cleanse a full-health tower",
+    "flat plus percent nectar rescues lethal damage with the full negative-health debt",
+    "unrescuable overkill does not waste a nectar charge",
+    "all three healing-swarm tiers use the specified flat plus maximum-health formula",
+    "escort ward is one sixty-hit layer; poison strips three without repeated granting",
+    "long holy control naturally expires in game time",
+    "mechanism fixtures buy legal paid stages",
+    "uninterrupted contact charge applies fixed plus maximum-wall-life damage",
+    "version-five progress migrates to twenty levels preserving completion and best health",
+    "holy immunity does not make healing hives immune to fire-volley targeting",
+    "boss dousing expires in game time instead of permanently disabling fire attacks",
+    "banner rally affects at most six allies and ends immediately when its flag bearer dies",
+    "twenty distinct whole-cell layouts have three shared-fire zones and all travel columns remain on roads",
+    "twenty-level campaign preserves fire-free openings and exact new middle-wave body/rank budgets"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "6459ddbd227fce6d7efbd0960c4100f24ae7c8a74e7ee8abf08d02226043acc2",
+  "process_exit_code": 0
+}

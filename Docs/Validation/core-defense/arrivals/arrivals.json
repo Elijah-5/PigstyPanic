@@ -1,0 +1,7876 @@
+{
+  "version": "candidate-v3-core-defense-1",
+  "source_sha256": "9bf8011e58a9aff782b02f0d0e781a3e8baa871c462769cacdb1224a8a4ed1ca",
+  "assumptions": [
+    "7m tower at each authored zone centre; sampled travel columns.",
+    "Free marching: no walls, slowing, crowd pacing, captain/farmer haste or engagement slow.",
+    "Conditional boss relays are not assigned invented start times.",
+    "These are geometry estimates, not observed pressure or proof that an opening wins."
+  ],
+  "formations": [
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 2.1,
+      "last_exit_s": 14.26,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 12.41,
+      "last_exit_s": 30.5,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 19.02,
+      "last_exit_s": 33.4,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 29.07,
+      "last_exit_s": 61.18,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 25.81,
+      "last_exit_s": 49.44,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 42.04,
+      "last_exit_s": 74.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 6.06,
+      "last_exit_s": 20.77,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.89,
+      "last_exit_s": 21.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 17.1,
+      "last_exit_s": 25.66,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 22.72,
+      "last_exit_s": 41.22,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 22.85,
+      "last_exit_s": 48.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 34.02,
+      "last_exit_s": 44.8,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 35.69,
+      "last_exit_s": 50.4,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 28.72,
+      "last_exit_s": 72.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 40.81,
+      "last_exit_s": 60.84,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 2.89,
+      "last_exit_s": 14.96,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 11.65,
+      "last_exit_s": 30.5,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 20.41,
+      "last_exit_s": 38.5,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 20.37,
+      "last_exit_s": 43.09,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 26.05,
+      "last_exit_s": 61.18,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 37.07,
+      "last_exit_s": 69.18,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 27.16,
+      "last_exit_s": 67.17,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 37.25,
+      "last_exit_s": 74.94,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 50.04,
+      "last_exit_s": 82.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 7.1,
+      "last_exit_s": 20.16,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 24.02,
+      "last_exit_s": 39.3,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 30.81,
+      "last_exit_s": 55.34,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 2.89,
+      "last_exit_s": 16.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 11.65,
+      "last_exit_s": 32.08,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 10.89,
+      "last_exit_s": 24.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 16.66,
+      "last_exit_s": 24.62,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 17.41,
+      "last_exit_s": 23.41,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 28.41,
+      "last_exit_s": 48.08,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 17.85,
+      "last_exit_s": 43.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 26.05,
+      "last_exit_s": 61.18,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 28.37,
+      "last_exit_s": 51.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 26.13,
+      "last_exit_s": 36.25,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 27.03,
+      "last_exit_s": 34.29,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 45.07,
+      "last_exit_s": 77.18,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 23.72,
+      "last_exit_s": 67.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 37.25,
+      "last_exit_s": 74.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 35.16,
+      "last_exit_s": 75.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 33.5,
+      "last_exit_s": 41.47,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 30.89,
+      "last_exit_s": 43.41,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 58.04,
+      "last_exit_s": 90.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 3.66,
+      "last_exit_s": 13.27,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 7.89,
+      "last_exit_s": 25.56,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 10.66,
+      "last_exit_s": 20.27,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 14.89,
+      "last_exit_s": 32.56,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 21.41,
+      "last_exit_s": 41.97,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 20.41,
+      "last_exit_s": 28.06,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 13.13,
+      "last_exit_s": 24.9,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 22.85,
+      "last_exit_s": 48.09,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 20.13,
+      "last_exit_s": 31.9,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 29.85,
+      "last_exit_s": 55.09,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 38.07,
+      "last_exit_s": 70.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 30.03,
+      "last_exit_s": 38.94,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 20.5,
+      "last_exit_s": 30.12,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 28.72,
+      "last_exit_s": 72.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 27.5,
+      "last_exit_s": 37.12,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 35.72,
+      "last_exit_s": 79.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 51.04,
+      "last_exit_s": 83.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 33.89,
+      "last_exit_s": 48.06,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 2.89,
+      "last_exit_s": 16.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 11.65,
+      "last_exit_s": 32.97,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 8.89,
+      "last_exit_s": 26.56,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 17.65,
+      "last_exit_s": 37.62,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 14.89,
+      "last_exit_s": 28.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 24.41,
+      "last_exit_s": 43.62,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 20.89,
+      "last_exit_s": 34.51,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 30.41,
+      "last_exit_s": 50.97,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 36.41,
+      "last_exit_s": 55.62,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 17.85,
+      "last_exit_s": 43.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 26.05,
+      "last_exit_s": 61.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 26.37,
+      "last_exit_s": 49.09,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 32.05,
+      "last_exit_s": 67.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 32.37,
+      "last_exit_s": 55.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 41.07,
+      "last_exit_s": 73.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 38.37,
+      "last_exit_s": 61.09,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 47.07,
+      "last_exit_s": 79.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 53.07,
+      "last_exit_s": 85.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 23.72,
+      "last_exit_s": 67.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 37.25,
+      "last_exit_s": 74.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 33.16,
+      "last_exit_s": 73.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 43.25,
+      "last_exit_s": 80.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 39.16,
+      "last_exit_s": 79.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 54.04,
+      "last_exit_s": 86.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 45.16,
+      "last_exit_s": 85.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 60.04,
+      "last_exit_s": 92.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 66.04,
+      "last_exit_s": 98.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 9.15,
+      "last_exit_s": 36.5,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 26.32,
+      "last_exit_s": 80.67,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 39.29,
+      "last_exit_s": 100.5,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 8.33,
+      "last_exit_s": 40.9,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 5.5,
+      "last_exit_s": 21.11,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 15.99,
+      "last_exit_s": 49.11,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 12.2,
+      "last_exit_s": 34.07,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 32.33,
+      "last_exit_s": 78.28,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 36.98,
+      "last_exit_s": 52.59,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 18.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 11.98,
+      "last_exit_s": 36.03,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 7.5,
+      "last_exit_s": 19.51,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.64,
+      "last_exit_s": 36.61,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 19.64,
+      "last_exit_s": 41.51,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 14.2,
+      "last_exit_s": 32.47,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 29.05,
+      "last_exit_s": 64.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 35.98,
+      "last_exit_s": 60.95,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 38.98,
+      "last_exit_s": 50.99,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 5.5,
+      "last_exit_s": 22.01,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 12.2,
+      "last_exit_s": 34.97,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 36.98,
+      "last_exit_s": 53.49,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 18.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 13.33,
+      "last_exit_s": 45.9,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 9.5,
+      "last_exit_s": 26.32,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.64,
+      "last_exit_s": 36.61,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 20.99,
+      "last_exit_s": 54.11,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 17.55,
+      "last_exit_s": 45.61,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 29.05,
+      "last_exit_s": 64.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 37.33,
+      "last_exit_s": 83.28,
+      "crossings": 10,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 42.33,
+      "last_exit_s": 73.39,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 7.45,
+      "last_exit_s": 40.9,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 23.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 12.18,
+      "last_exit_s": 25.46,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 13.5,
+      "last_exit_s": 33.02,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 24.33,
+      "last_exit_s": 56.9,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 21.5,
+      "last_exit_s": 29.47,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 14.07,
+      "last_exit_s": 49.11,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 12.64,
+      "last_exit_s": 41.61,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 16.54,
+      "last_exit_s": 28.57,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 21.55,
+      "last_exit_s": 49.61,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 31.99,
+      "last_exit_s": 65.11,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 25.31,
+      "last_exit_s": 36.83,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 28.18,
+      "last_exit_s": 78.28,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 34.05,
+      "last_exit_s": 69.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 25.82,
+      "last_exit_s": 39.62,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 46.33,
+      "last_exit_s": 77.39,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 48.33,
+      "last_exit_s": 94.28,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 39.39,
+      "last_exit_s": 47.36,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 22.41,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 9.18,
+      "last_exit_s": 24.11,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 12.5,
+      "last_exit_s": 34.41,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 21.18,
+      "last_exit_s": 36.11,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 24.5,
+      "last_exit_s": 46.41,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 33.18,
+      "last_exit_s": 48.11,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 7.64,
+      "last_exit_s": 36.61,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 13.54,
+      "last_exit_s": 27.22,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 19.64,
+      "last_exit_s": 48.61,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 25.54,
+      "last_exit_s": 39.22,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 32.55,
+      "last_exit_s": 60.61,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 37.54,
+      "last_exit_s": 51.22,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 29.05,
+      "last_exit_s": 64.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 22.82,
+      "last_exit_s": 38.27,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 41.05,
+      "last_exit_s": 76.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 34.82,
+      "last_exit_s": 50.27,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 57.33,
+      "last_exit_s": 88.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 46.82,
+      "last_exit_s": 62.27,
+      "crossings": 14,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.45,
+      "last_exit_s": 40.9,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 26.06,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 13.45,
+      "last_exit_s": 46.9,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 11.5,
+      "last_exit_s": 33.41,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 20.33,
+      "last_exit_s": 52.9,
+      "crossings": 16,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 17.5,
+      "last_exit_s": 35.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 26.33,
+      "last_exit_s": 58.9,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 23.5,
+      "last_exit_s": 44.06,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 32.33,
+      "last_exit_s": 64.9,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 14.07,
+      "last_exit_s": 49.11,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 12.64,
+      "last_exit_s": 41.61,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 20.07,
+      "last_exit_s": 55.11,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 19.55,
+      "last_exit_s": 47.61,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 27.99,
+      "last_exit_s": 61.11,
+      "crossings": 16,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 25.55,
+      "last_exit_s": 53.61,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 33.99,
+      "last_exit_s": 67.11,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 31.55,
+      "last_exit_s": 59.61,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 39.99,
+      "last_exit_s": 73.11,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 28.18,
+      "last_exit_s": 78.28,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 34.05,
+      "last_exit_s": 69.39,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 34.18,
+      "last_exit_s": 84.28,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 44.33,
+      "last_exit_s": 75.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 44.33,
+      "last_exit_s": 90.28,
+      "crossings": 16,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 50.33,
+      "last_exit_s": 81.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 50.33,
+      "last_exit_s": 96.28,
+      "crossings": 18,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 56.33,
+      "last_exit_s": 87.39,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 56.33,
+      "last_exit_s": 102.28,
+      "crossings": 12,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 8.18,
+      "last_exit_s": 101.5,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 15.84,
+      "last_exit_s": 122.03,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 30.43,
+      "last_exit_s": 194.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 0.5,
+      "last_exit_s": 26.91,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 14.26,
+      "last_exit_s": 27.72,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 19.94,
+      "last_exit_s": 32.47,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 29.07,
+      "last_exit_s": 61.18,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 24.88,
+      "last_exit_s": 49.44,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 42.04,
+      "last_exit_s": 74.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 7.91,
+      "last_exit_s": 18.91,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 38.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 15.5,
+      "last_exit_s": 38.31,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 22.72,
+      "last_exit_s": 41.22,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 23.65,
+      "last_exit_s": 46.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 34.94,
+      "last_exit_s": 43.87,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 35.69,
+      "last_exit_s": 50.4,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 27.92,
+      "last_exit_s": 72.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 39.88,
+      "last_exit_s": 60.84,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 0.5,
+      "last_exit_s": 33.37,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 13.25,
+      "last_exit_s": 27.72,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 23.26,
+      "last_exit_s": 36.72,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 21.29,
+      "last_exit_s": 41.7,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 26.05,
+      "last_exit_s": 61.18,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 38.07,
+      "last_exit_s": 70.18,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 26.23,
+      "last_exit_s": 67.17,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 37.25,
+      "last_exit_s": 74.94,
+      "crossings": 6,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 51.04,
+      "last_exit_s": 83.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 8.25,
+      "last_exit_s": 24.72,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 38.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 17.26,
+      "last_exit_s": 32.72,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 13.5,
+      "last_exit_s": 27.61,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 20.71,
+      "last_exit_s": 26.57,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 21.5,
+      "last_exit_s": 54.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 21.05,
+      "last_exit_s": 56.18,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 23.65,
+      "last_exit_s": 46.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 32.07,
+      "last_exit_s": 64.18,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 24.55,
+      "last_exit_s": 30.76,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 29.13,
+      "last_exit_s": 39.25,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 42.29,
+      "last_exit_s": 62.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 32.25,
+      "last_exit_s": 69.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 27.92,
+      "last_exit_s": 72.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 45.04,
+      "last_exit_s": 77.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 27.36,
+      "last_exit_s": 40.41,
+      "crossings": 8,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 36.5,
+      "last_exit_s": 44.47,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 47.23,
+      "last_exit_s": 88.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 0.5,
+      "last_exit_s": 27.81,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 19.94,
+      "last_exit_s": 33.37,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 24.88,
+      "last_exit_s": 50.34,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 4.71,
+      "last_exit_s": 12.22,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 38.37,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 11.71,
+      "last_exit_s": 19.22,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 12.5,
+      "last_exit_s": 45.37,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 23.26,
+      "last_exit_s": 40.11,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 19.5,
+      "last_exit_s": 35.26,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 13.13,
+      "last_exit_s": 24.9,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 23.65,
+      "last_exit_s": 46.7,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 20.13,
+      "last_exit_s": 31.9,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 30.65,
+      "last_exit_s": 53.7,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 38.07,
+      "last_exit_s": 70.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 30.55,
+      "last_exit_s": 38.41,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 20.5,
+      "last_exit_s": 30.12,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 27.92,
+      "last_exit_s": 72.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 27.5,
+      "last_exit_s": 37.12,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 34.92,
+      "last_exit_s": 79.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 51.04,
+      "last_exit_s": 83.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 33.36,
+      "last_exit_s": 48.06,
+      "crossings": 14,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 33.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 13.25,
+      "last_exit_s": 31.11,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 6.5,
+      "last_exit_s": 39.37,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 19.25,
+      "last_exit_s": 35.76,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 12.5,
+      "last_exit_s": 45.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 26.26,
+      "last_exit_s": 41.76,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 18.5,
+      "last_exit_s": 51.37,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 32.26,
+      "last_exit_s": 49.11,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 38.26,
+      "last_exit_s": 53.76,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 18.65,
+      "last_exit_s": 41.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 26.05,
+      "last_exit_s": 61.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 27.29,
+      "last_exit_s": 47.7,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 32.05,
+      "last_exit_s": 67.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 33.29,
+      "last_exit_s": 53.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 41.07,
+      "last_exit_s": 73.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 39.29,
+      "last_exit_s": 59.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 47.07,
+      "last_exit_s": 79.18,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 53.07,
+      "last_exit_s": 85.18,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 22.92,
+      "last_exit_s": 67.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 37.25,
+      "last_exit_s": 74.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 32.23,
+      "last_exit_s": 73.17,
+      "crossings": 18,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 43.25,
+      "last_exit_s": 80.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 38.23,
+      "last_exit_s": 79.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 54.04,
+      "last_exit_s": 86.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 44.23,
+      "last_exit_s": 85.17,
+      "crossings": 12,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 60.04,
+      "last_exit_s": 92.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 66.04,
+      "last_exit_s": 98.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 11.23,
+      "last_exit_s": 32.5,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 26.32,
+      "last_exit_s": 80.67,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 39.29,
+      "last_exit_s": 100.5,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 5.55,
+      "last_exit_s": 22.72,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 5.5,
+      "last_exit_s": 21.11,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 16.61,
+      "last_exit_s": 35.93,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 25.25,
+      "last_exit_s": 47.04,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 18.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 9.2,
+      "last_exit_s": 23.91,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 11.45,
+      "last_exit_s": 39.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 6.73,
+      "last_exit_s": 17.51,
+      "crossings": 2,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 18.92,
+      "last_exit_s": 56.06,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 16.61,
+      "last_exit_s": 32.33,
+      "crossings": 2,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 5.5,
+      "last_exit_s": 22.01,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 16.61,
+      "last_exit_s": 36.83,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 25.25,
+      "last_exit_s": 47.94,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 5.55,
+      "last_exit_s": 22.72,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 5.5,
+      "last_exit_s": 22.32,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 17.96,
+      "last_exit_s": 44.39,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.35,
+      "last_exit_s": 23.36,
+      "crossings": 6,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 26.6,
+      "last_exit_s": 61.06,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 16.45,
+      "last_exit_s": 44.39,
+      "crossings": 6,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 18.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 10.05,
+      "last_exit_s": 29.72,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 7.5,
+      "last_exit_s": 25.36,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 17.55,
+      "last_exit_s": 36.72,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 11.45,
+      "last_exit_s": 39.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 6.2,
+      "last_exit_s": 13.47,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 19.96,
+      "last_exit_s": 46.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 13.2,
+      "last_exit_s": 20.47,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 18.92,
+      "last_exit_s": 56.06,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 11.82,
+      "last_exit_s": 21.89,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 28.6,
+      "last_exit_s": 63.06,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 18.82,
+      "last_exit_s": 28.89,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 27.41,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 7.61,
+      "last_exit_s": 17.22,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 22.55,
+      "last_exit_s": 43.11,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 17.5,
+      "last_exit_s": 27.12,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 1.2,
+      "last_exit_s": 10.12,
+      "crossings": 7,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 16.45,
+      "last_exit_s": 44.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 14.35,
+      "last_exit_s": 34.41,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 23.82,
+      "last_exit_s": 35.54,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 6.82,
+      "last_exit_s": 18.54,
+      "crossings": 7,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 23.92,
+      "last_exit_s": 61.06,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 23.45,
+      "last_exit_s": 51.39,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 28.73,
+      "last_exit_s": 41.85,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Farmhand",
+      "first_entry_s": 6.21,
+      "last_exit_s": 37.54,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 13,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 5.4,
+      "last_exit_s": 56.06,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 0.5,
+      "last_exit_s": 17.04,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 11.48,
+      "last_exit_s": 26.33,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 12.54,
+      "last_exit_s": 33.7,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 21.18,
+      "last_exit_s": 43.89,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 46.05,
+      "last_exit_s": 67.54,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 5.13,
+      "last_exit_s": 17.99,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 24.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 15.5,
+      "last_exit_s": 28.44,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 17.25,
+      "last_exit_s": 48.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 27.54,
+      "last_exit_s": 45.1,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 39.7,
+      "last_exit_s": 45.46,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 24.72,
+      "last_exit_s": 63.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 36.18,
+      "last_exit_s": 55.29,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 6.48,
+      "last_exit_s": 21.33,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 5.5,
+      "last_exit_s": 23.56,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 18.89,
+      "last_exit_s": 48.56,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 8.28,
+      "last_exit_s": 25.25,
+      "crossings": 6,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 41.05,
+      "last_exit_s": 62.54,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 27.53,
+      "last_exit_s": 63.83,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 18.08,
+      "last_exit_s": 47.17,
+      "crossings": 6,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 0.5,
+      "last_exit_s": 17.94,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 12.54,
+      "last_exit_s": 34.6,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 21.18,
+      "last_exit_s": 44.79,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 24.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 10.85,
+      "last_exit_s": 28.55,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 13.5,
+      "last_exit_s": 32.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 19.48,
+      "last_exit_s": 36.55,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 1.55,
+      "last_exit_s": 9.54,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 17.25,
+      "last_exit_s": 48.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 9.55,
+      "last_exit_s": 17.54,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 26.89,
+      "last_exit_s": 56.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 7.89,
+      "last_exit_s": 17.94,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 24.72,
+      "last_exit_s": 63.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 40.72,
+      "last_exit_s": 67.54,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 15.89,
+      "last_exit_s": 25.94,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 35.53,
+      "last_exit_s": 71.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 54.05,
+      "last_exit_s": 75.54,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 3.13,
+      "last_exit_s": 11.69,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 5.5,
+      "last_exit_s": 28.34,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 13.48,
+      "last_exit_s": 32.19,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 12.5,
+      "last_exit_s": 22.64,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 17.25,
+      "last_exit_s": 48.56,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 6.55,
+      "last_exit_s": 16.19,
+      "crossings": 7,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 15.28,
+      "last_exit_s": 36.3,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 19.34,
+      "last_exit_s": 32.12,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 22.78,
+      "last_exit_s": 27.31,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 24.72,
+      "last_exit_s": 63.83,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 12.89,
+      "last_exit_s": 24.59,
+      "crossings": 7,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 48.05,
+      "last_exit_s": 69.54,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 25.08,
+      "last_exit_s": 54.17,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 24.25,
+      "last_exit_s": 37.91,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 19.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 10.85,
+      "last_exit_s": 28.84,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 10.5,
+      "last_exit_s": 29.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 21.48,
+      "last_exit_s": 38.84,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 20.5,
+      "last_exit_s": 39.29,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 31.48,
+      "last_exit_s": 48.84,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 12.25,
+      "last_exit_s": 43.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 8.28,
+      "last_exit_s": 29.3,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 23.89,
+      "last_exit_s": 53.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 18.28,
+      "last_exit_s": 39.3,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 33.89,
+      "last_exit_s": 63.56,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 28.28,
+      "last_exit_s": 49.3,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 19.72,
+      "last_exit_s": 58.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 40.72,
+      "last_exit_s": 67.54,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 18.08,
+      "last_exit_s": 47.17,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 32.53,
+      "last_exit_s": 68.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 56.05,
+      "last_exit_s": 77.54,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 29.85,
+      "last_exit_s": 57.17,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 42.53,
+      "last_exit_s": 78.83,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 66.05,
+      "last_exit_s": 87.54,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 39.85,
+      "last_exit_s": 67.17,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 6.33,
+      "last_exit_s": 52.58,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "BOSS: Priest",
+      "first_entry_s": 9.53,
+      "last_exit_s": 41.56,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Iron Guard",
+      "first_entry_s": 37.97,
+      "last_exit_s": 155.59,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "BOSS: Priest",
+      "first_entry_s": 39.97,
+      "last_exit_s": 118.82,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 0.5,
+      "last_exit_s": 14.23,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 3.5,
+      "last_exit_s": 18.19,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 9.98,
+      "last_exit_s": 27.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Shield escort",
+      "first_entry_s": 17.59,
+      "last_exit_s": 44.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 16.26,
+      "last_exit_s": 33.93,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 17.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 3.5,
+      "last_exit_s": 15.43,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 10.5,
+      "last_exit_s": 21.59,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 7.45,
+      "last_exit_s": 29.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 16.98,
+      "last_exit_s": 30.84,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 12.88,
+      "last_exit_s": 39.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Farm patrol",
+      "first_entry_s": 19.24,
+      "last_exit_s": 36.73,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "New gate probe",
+      "first_entry_s": 23.26,
+      "last_exit_s": 37.33,
+      "crossings": 2,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 0.5,
+      "last_exit_s": 16.14,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 3.5,
+      "last_exit_s": 17.23,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 8.33,
+      "last_exit_s": 29.67,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 5.35,
+      "last_exit_s": 21.26,
+      "crossings": 6,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers",
+      "first_entry_s": 14.61,
+      "last_exit_s": 39.39,
+      "crossings": 3,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest",
+      "first_entry_s": 20.59,
+      "last_exit_s": 47.94,
+      "crossings": 5,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 3.5,
+      "last_exit_s": 19.09,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 9.98,
+      "last_exit_s": 28.34,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Farm patrol",
+      "first_entry_s": 16.26,
+      "last_exit_s": 34.83,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 16.93,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 3.5,
+      "last_exit_s": 20.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 8.5,
+      "last_exit_s": 24.93,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 11.5,
+      "last_exit_s": 28.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 10.45,
+      "last_exit_s": 32.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Runner flank",
+      "first_entry_s": 4.2,
+      "last_exit_s": 11.41,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 19.33,
+      "last_exit_s": 40.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 12.2,
+      "last_exit_s": 19.41,
+      "crossings": 4,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Full escort + fire",
+      "first_entry_s": 15.45,
+      "last_exit_s": 44.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 15.88,
+      "last_exit_s": 42.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Full escort",
+      "first_entry_s": 25.59,
+      "last_exit_s": 52.94,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 25.61,
+      "last_exit_s": 50.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 0.5,
+      "last_exit_s": 21.49,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 3.5,
+      "last_exit_s": 11.54,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 7.5,
+      "last_exit_s": 16.59,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 10.5,
+      "last_exit_s": 29.63,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 7.45,
+      "last_exit_s": 30.74,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Runner flank",
+      "first_entry_s": 4.2,
+      "last_exit_s": 13.06,
+      "crossings": 7,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 11.18,
+      "last_exit_s": 21.85,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 12.35,
+      "last_exit_s": 32.31,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 12.88,
+      "last_exit_s": 39.39,
+      "crossings": 9,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Runner flank",
+      "first_entry_s": 12.45,
+      "last_exit_s": 23.64,
+      "crossings": 7,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Runner flank",
+      "first_entry_s": 14.75,
+      "last_exit_s": 25.54,
+      "crossings": 7,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Wall breakers",
+      "first_entry_s": 27.59,
+      "last_exit_s": 54.94,
+      "crossings": 9,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 3.5,
+      "last_exit_s": 21.28,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 3.5,
+      "last_exit_s": 20.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 9.5,
+      "last_exit_s": 27.28,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 9.5,
+      "last_exit_s": 26.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 15.5,
+      "last_exit_s": 33.28,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 15.5,
+      "last_exit_s": 32.44,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "Rally + healing + fire",
+      "first_entry_s": 2.35,
+      "last_exit_s": 22.31,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 10.45,
+      "last_exit_s": 32.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 3,
+      "label": "Rally + healing",
+      "first_entry_s": 8.35,
+      "last_exit_s": 28.31,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 17.33,
+      "last_exit_s": 38.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 6,
+      "label": "Rally + healing",
+      "first_entry_s": 14.35,
+      "last_exit_s": 34.31,
+      "crossings": 9,
+      "lanes": [
+        3
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 23.33,
+      "last_exit_s": 44.67,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "Guard + priest + fire",
+      "first_entry_s": 18.45,
+      "last_exit_s": 47.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 2,
+      "label": "Wall breakers + fire",
+      "first_entry_s": 15.88,
+      "last_exit_s": 42.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 4,
+      "label": "Guard + priest",
+      "first_entry_s": 26.59,
+      "last_exit_s": 53.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 5,
+      "label": "Wall breakers",
+      "first_entry_s": 23.61,
+      "last_exit_s": 48.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 7,
+      "label": "Guard + priest",
+      "first_entry_s": 32.59,
+      "last_exit_s": 59.94,
+      "crossings": 8,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 8,
+      "label": "Wall breakers",
+      "first_entry_s": 29.61,
+      "last_exit_s": 54.39,
+      "crossings": 6,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Farmhand",
+      "first_entry_s": 0.5,
+      "last_exit_s": 21.33,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "front",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 2.5,
+      "last_exit_s": 24.5,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "middle",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 12.19,
+      "last_exit_s": 44.5,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 0,
+      "label": "BOSS: Farmhand",
+      "first_entry_s": 13.05,
+      "last_exit_s": 74.57,
+      "crossings": 4,
+      "lanes": [
+        1
+      ]
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "rear",
+      "map_revision": "core-defense-1",
+      "squad": 1,
+      "label": "BOSS: Fire Saboteur",
+      "first_entry_s": 18.86,
+      "last_exit_s": 58.5,
+      "crossings": 4,
+      "lanes": [
+        2
+      ]
+    }
+  ],
+  "peaks": [
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 6.6,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 23.52,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 9,
+      "estimated_peak_at_s": 44.74,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 13.85,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 12,
+      "estimated_peak_at_s": 34.92,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 43.99,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 24.46,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 41.2,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 55.78,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 12.5,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 29.42,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 42.38,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 19.06,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 32.42,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 39.67,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 19,
+      "estimated_peak_at_s": 24.11,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 17,
+      "estimated_peak_at_s": 35.07,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 60.49,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 28,
+      "estimated_peak_at_s": 26.51,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 31,
+      "estimated_peak_at_s": 47.07,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 34,
+      "estimated_peak_at_s": 56.74,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 12.5,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 3,
+      "estimated_peak_at_s": 35.03,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 2,
+      "estimated_peak_at_s": 42.48,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 12.38,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 29.05,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 46.21,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 12,
+      "estimated_peak_at_s": 15.58,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 21.44,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 12,
+      "estimated_peak_at_s": 47.72,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 10.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 17.6,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 42.38,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 15.49,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 25.04,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 9,
+      "estimated_peak_at_s": 42.48,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 21.71,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 21,
+      "estimated_peak_at_s": 31.99,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 53.48,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 17,
+      "estimated_peak_at_s": 13.85,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 33.41,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 17,
+      "estimated_peak_at_s": 48.03,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 35,
+      "estimated_peak_at_s": 32.6,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 40,
+      "estimated_peak_at_s": 39.72,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 45,
+      "estimated_peak_at_s": 60.38,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 26.86,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 3,
+      "estimated_peak_at_s": 28.94,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 3,
+      "estimated_peak_at_s": 37.18,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 20.84,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 24.44,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 9,
+      "estimated_peak_at_s": 44.74,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 12.25,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 12,
+      "estimated_peak_at_s": 35.84,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 44.69,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 23.26,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 47.83,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 56.78,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 17,
+      "estimated_peak_at_s": 19.62,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 37.55,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 53.28,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 5.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 25.34,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 38.0,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 23.65,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 15,
+      "estimated_peak_at_s": 34.67,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 60.65,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 27,
+      "estimated_peak_at_s": 23.99,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 29,
+      "estimated_peak_at_s": 46.47,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 34,
+      "estimated_peak_at_s": 58.28,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 16.5,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 3,
+      "estimated_peak_at_s": 35.03,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 2,
+      "estimated_peak_at_s": 42.48,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 10.0,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 21.11,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 29.75,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 12.8,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 17.17,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 30.13,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 10.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 22.01,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 30.65,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 9.6,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 13.48,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 35.13,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 16,
+      "estimated_peak_at_s": 15.61,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 24.17,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 37.13,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 14,
+      "estimated_peak_at_s": 13.6,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 24,
+      "estimated_peak_at_s": 27.41,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 25,
+      "estimated_peak_at_s": 36.05,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 9.76,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 0,
+      "estimated_peak_at_s": 0,
+      "lanes_at_peak": 0,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 0,
+      "estimated_peak_at_s": 0,
+      "lanes_at_peak": 0,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 14.39,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 0,
+      "estimated_peak_at_s": 0,
+      "lanes_at_peak": 0,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 13,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 0,
+      "estimated_peak_at_s": 0,
+      "lanes_at_peak": 0,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 12.44,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 17.04,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 25.68,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 12.25,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 28.44,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 10,
+      "estimated_peak_at_s": 41.5,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 10.53,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 23.56,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 36.52,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 5.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 17.94,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 26.58,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 21.46,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 31.56,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 40.93,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 21,
+      "estimated_peak_at_s": 18.88,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 24,
+      "estimated_peak_at_s": 28.34,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 34.47,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 19,
+      "estimated_peak_at_s": 23.41,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 24,
+      "estimated_peak_at_s": 32.75,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 30,
+      "estimated_peak_at_s": 49.47,
+      "lanes_at_peak": 3,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 15.52,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 0,
+      "estimated_peak_at_s": 0,
+      "lanes_at_peak": 0,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 2,
+      "estimated_peak_at_s": 40.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "front",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 8.0,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "middle",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 14.48,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 1,
+      "zone": "rear",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 24.11,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "front",
+      "estimated_peak_enemies": 12,
+      "estimated_peak_at_s": 10.5,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "middle",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 17.88,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 2,
+      "zone": "rear",
+      "estimated_peak_enemies": 13,
+      "estimated_peak_at_s": 24.16,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "front",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 8.9,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "middle",
+      "estimated_peak_enemies": 9,
+      "estimated_peak_at_s": 11.48,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 3,
+      "zone": "rear",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 27.11,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "front",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 8.9,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "middle",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 15.38,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 4,
+      "zone": "rear",
+      "estimated_peak_enemies": 7,
+      "estimated_peak_at_s": 21.66,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "front",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 15.55,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "middle",
+      "estimated_peak_enemies": 11,
+      "estimated_peak_at_s": 24.73,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 5,
+      "zone": "rear",
+      "estimated_peak_enemies": 23,
+      "estimated_peak_at_s": 32.34,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "front",
+      "estimated_peak_enemies": 18,
+      "estimated_peak_at_s": 13.2,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "middle",
+      "estimated_peak_enemies": 22,
+      "estimated_peak_at_s": 18.48,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 6,
+      "zone": "rear",
+      "estimated_peak_enemies": 20,
+      "estimated_peak_at_s": 20.01,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "front",
+      "estimated_peak_enemies": 26,
+      "estimated_peak_at_s": 18.2,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "middle",
+      "estimated_peak_enemies": 26,
+      "estimated_peak_at_s": 20.48,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 7,
+      "zone": "rear",
+      "estimated_peak_enemies": 33,
+      "estimated_peak_at_s": 35.91,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 0
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "front",
+      "estimated_peak_enemies": 8,
+      "estimated_peak_at_s": 6.1,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 8
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "middle",
+      "estimated_peak_enemies": 4,
+      "estimated_peak_at_s": 16.5,
+      "lanes_at_peak": 1,
+      "conditional_spawns_not_predicted": 8
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "zone": "rear",
+      "estimated_peak_enemies": 6,
+      "estimated_peak_at_s": 30.07,
+      "lanes_at_peak": 2,
+      "conditional_spawns_not_predicted": 8
+    }
+  ]
+}

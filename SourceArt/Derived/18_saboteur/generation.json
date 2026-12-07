@@ -1,0 +1,9 @@
+{
+  "tool": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "prompt": "albedo_repair.prompt.txt",
+  "image": "AI_RepairSource.png",
+  "original_output": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-16dc0a1c-bb5b-4a7d-b2d5-18c5b275a568.png",
+  "sha256": "022ecaf857486151831b727d307ac27bb550b4b06d7992a200a570bf1bc9929e",
+  "usage": "local skin color source only; strict UV mask; not a complete atlas replacement"
+}

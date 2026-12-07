@@ -1,0 +1,122 @@
+{
+  "levels": 15,
+  "waves": 105,
+  "model_bindings_preserved": true,
+  "starting_corn": [
+    260,
+    280,
+    300,
+    260,
+    280,
+    300,
+    320,
+    340,
+    360,
+    380,
+    400,
+    420,
+    440,
+    460,
+    480
+  ],
+  "bosses": [
+    {
+      "level": 7,
+      "wave": 7,
+      "kind": "<InvaderKind.FARMHAND: 0>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 8,
+      "wave": 7,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 9,
+      "wave": 8,
+      "kind": "<InvaderKind.PRIEST: 4>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 10,
+      "wave": 8,
+      "kind": "<InvaderKind.SABOTEUR: 6>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 11,
+      "wave": 8,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 12,
+      "wave": 8,
+      "kind": "<InvaderKind.SABOTEUR: 6>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 13,
+      "wave": 7,
+      "kind": "<InvaderKind.FARMHAND: 0>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 13,
+      "wave": 8,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 14,
+      "wave": 8,
+      "kind": "<InvaderKind.PRIEST: 4>",
+      "gate": 2,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "kind": "<InvaderKind.FARMHAND: 0>",
+      "gate": 1,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "gate": 1,
+      "after_boss_defeats": 1
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "kind": "<InvaderKind.SABOTEUR: 6>",
+      "gate": 2,
+      "after_boss_defeats": 0
+    },
+    {
+      "level": 15,
+      "wave": 8,
+      "kind": "<InvaderKind.PRIEST: 4>",
+      "gate": 2,
+      "after_boss_defeats": 1
+    }
+  ]
+}

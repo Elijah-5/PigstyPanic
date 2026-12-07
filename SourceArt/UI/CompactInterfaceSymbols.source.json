@@ -1,0 +1,28 @@
+{
+  "type": "code-native vector symbols",
+  "runtime": "UPigstySymbol::NativePaint",
+  "source": "Private/PigstyIndicators.cpp",
+  "style": "single green stroke, transparent, square cells",
+  "layout": "4 x 4, 64px cells",
+  "symbols": [
+    "Damage",
+    "Clock",
+    "Range",
+    "Splash",
+    "Health",
+    "Speed",
+    "Shield",
+    "Focus",
+    "Water",
+    "Reflect",
+    "Taunt",
+    "Blueprint",
+    "Save",
+    "Gate",
+    "Crown",
+    "Info"
+  ],
+  "sha256": "a86fb9002fdfb031dde596a908737e8a7e48559ce4af98b46a458174240ea063",
+  "image_generation_used": false,
+  "notes": "Runtime glyphs are painted as Slate geometry; the SVG is an editable source sheet, not an imported raster texture."
+}

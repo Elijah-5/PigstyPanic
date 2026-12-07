@@ -1,0 +1,16 @@
+[
+  {
+    "asset": "/Game/Pigsty/UI/StatusCoreAtlas",
+    "max_texture_size": 128,
+    "icons": 9,
+    "cell_aspect": 1,
+    "source_file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/StatusCoreAtlas.png"
+  },
+  {
+    "asset": "/Game/Pigsty/UI/StatusSupportAtlas",
+    "max_texture_size": 128,
+    "icons": 9,
+    "cell_aspect": 1,
+    "source_file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/StatusSupportAtlas.png"
+  }
+]

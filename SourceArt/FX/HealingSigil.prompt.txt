@@ -1,0 +1,1 @@
+Game VFX sprite texture, one flat white mint-tintable healing sigil: a simple central four petal flower with four tiny leaf sparks around it, soft translucent edges, readable at small size, no outer circle, no text, no runes, no background, no perspective. Transparent background.

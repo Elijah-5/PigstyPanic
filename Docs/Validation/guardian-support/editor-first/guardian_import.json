@@ -1,0 +1,17 @@
+{
+  "source_triangles": 4778,
+  "runtime_triangles": 2800,
+  "uv_retained": true,
+  "icon_size": [
+    512,
+    512
+  ],
+  "source_unchanged": true,
+  "mesh": "/Game/Pigsty/Models/19_tin_scarecrow/TinScarecrow_Low.TinScarecrow_Low",
+  "material": "/Game/Pigsty/Models/19_tin_scarecrow/M_Guardian.M_Guardian",
+  "icon": "/Game/Pigsty/UI/Scarecrow.Scarecrow",
+  "roster_count": 7,
+  "old_six_model_bindings_preserved": true,
+  "unlock_level": 7,
+  "specialty_unlock_level": 8
+}

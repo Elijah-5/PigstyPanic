@@ -1,0 +1,77 @@
+{
+  "levels": [
+    {
+      "number": 1,
+      "title": "First footsteps",
+      "waves": 5,
+      "starting_corn": 260,
+      "enemies": 42
+    },
+    {
+      "number": 2,
+      "title": "Quick feet",
+      "waves": 5,
+      "starting_corn": 280,
+      "enemies": 55
+    },
+    {
+      "number": 3,
+      "title": "Iron vanguard",
+      "waves": 6,
+      "starting_corn": 300,
+      "enemies": 75
+    },
+    {
+      "number": 4,
+      "title": "Split raid",
+      "waves": 6,
+      "starting_corn": 260,
+      "enemies": 110
+    },
+    {
+      "number": 5,
+      "title": "Rally round",
+      "waves": 6,
+      "starting_corn": 280,
+      "enemies": 118
+    },
+    {
+      "number": 6,
+      "title": "Priest on patrol",
+      "waves": 7,
+      "starting_corn": 300,
+      "enemies": 161
+    },
+    {
+      "number": 7,
+      "title": "Stones over hay",
+      "waves": 7,
+      "starting_corn": 320,
+      "enemies": 176
+    },
+    {
+      "number": 8,
+      "title": "Shield convoy",
+      "waves": 7,
+      "starting_corn": 340,
+      "enemies": 176
+    },
+    {
+      "number": 9,
+      "title": "Two-front trouble",
+      "waves": 8,
+      "starting_corn": 360,
+      "enemies": 222
+    },
+    {
+      "number": 10,
+      "title": "Last harvest",
+      "waves": 8,
+      "starting_corn": 380,
+      "enemies": 230
+    }
+  ],
+  "defenses": 6,
+  "invaders": 6,
+  "preserved_existing_art": true
+}

@@ -1,0 +1,50 @@
+{
+  "A": {
+    "result": {
+      "case": 2,
+      "kind": 4,
+      "t": 106.8987045288086,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 48000,
+      "sty_hp": 400,
+      "revivals": 6
+    },
+    "first_seal": 8.500003814697266,
+    "first_revival": 19.600040435791016,
+    "first_weakness": 37.9330940246582,
+    "first_recovery": 45.9329719543457,
+    "next_seal": 53.23286056518555,
+    "seal_cycles": 3,
+    "revivals": 6,
+    "weakness_cycles": 2,
+    "normal_towers_match_previous": true,
+    "source": "packaged Mac app",
+    "seal_healing": 120,
+    "revival_healing": 60
+  },
+  "B": {
+    "result": {
+      "case": 2,
+      "kind": 4,
+      "t": 200.94735717773438,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 48000,
+      "sty_hp": 400,
+      "revivals": 11
+    },
+    "first_seal": 14.466750144958496,
+    "first_revival": 20.80002212524414,
+    "first_weakness": 99.13215637207031,
+    "first_recovery": 107.13203430175781,
+    "next_seal": 109.5653305053711,
+    "seal_cycles": 2,
+    "revivals": 11,
+    "weakness_cycles": 2,
+    "normal_towers_match_previous": true,
+    "source": "packaged Mac app",
+    "seal_healing": 120,
+    "revival_healing": 60
+  }
+}

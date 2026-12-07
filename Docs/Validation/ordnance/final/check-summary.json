@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "assertions": 88,
+  "reports": [
+    "packaged-ordnance-rules-L15",
+    "packaged-wall-rules-L15",
+    "packaged-ordnance-preview-L15"
+  ],
+  "material_fallback_warnings": false,
+  "cluster_color_visually_verified": true,
+  "captures": [
+    "Ordnance_Beam4Chain.png",
+    "Ordnance_Cluster.png",
+    "Ordnance_Fission.png",
+    "Ordnance_Fusion.png",
+    "Ordnance_FusionWarhead.png",
+    "Ordnance_Mixed20.png"
+  ],
+  "short_render_scene": {
+    "average_fps": 117.08593309018988,
+    "p95_frame_ms": 9.048830717802048,
+    "sampled_frames": 797,
+    "cpu": "Apple M1 Max",
+    "resolution": "1600x1000"
+  },
+  "scope": "Targeted native mechanics fixtures and a short staged 20-tower/32-human render scene; no full campaign balance acceptance. Enemy movement is frozen in the render diagnostic.",
+  "launch_retry": "A concurrent wall-rules process did not start or produce a fresh report; its isolated rerun passed all 46 checks."
+}

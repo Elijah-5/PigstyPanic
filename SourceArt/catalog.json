@@ -1,0 +1,6949 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1240894,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 3082712,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 143593,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1339561,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 5933228,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 2414180,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 260209,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3083572,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1800000,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862300,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 695148,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1181836,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 486732,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 2019269,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 4392995,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 7616588,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/02_farmhand/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 395676,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 279708,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 399148,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/02_farmhand/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 387292,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862060,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694620,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1182044,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 392268,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 2257498,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 4291120,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 33550,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 918534,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 7697596,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4416859,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 33550,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4291980,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 918534,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/03_runner/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 358924,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 242956,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 362252,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/03_runner/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 350476,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862204,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694428,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1181964,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 437948,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 2117970,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 4745569,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 28217,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1011623,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 8137612,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4116016,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 28217,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4746429,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1011623,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/04_heavy/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 399308,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 283180,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 402876,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/04_heavy/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 390908,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862156,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694476,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1181916,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 436460,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1939595,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 4606374,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 151480,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1008320,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 7938140,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3771124,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 151480,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4607234,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1008320,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/05_captain/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 398764,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 282796,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 402284,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/05_captain/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 390332,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1521215,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 2594660,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 157024,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1060824,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 5489708,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 2678745,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 294024,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 2595520,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1559594,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1878513,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 3177637,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 73590,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 989164,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6292508,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3653037,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 158185,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3178497,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1461250,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1924291,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 2616144,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 63417,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1055876,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 5786620,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3877301,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 136398,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 2617004,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1528229,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 2297463,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 5148815,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 21625,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1115285,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 8882748,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4594862,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 21625,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 5149675,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1115285,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862204,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694540,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1182508,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 452684,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 8502364,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4205917,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 309665,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4887559,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1091836,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/10_priest/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 412236,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 296284,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 415724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/10_priest/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 403756,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 862108,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694828,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1182188,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 440252,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 8226812,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4394396,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 32115,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4718925,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1065879,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/11_slinger/Rigged/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 401356,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/Rigged/Humanoid.fbx",
+      "category": "Incoming",
+      "bytes": 285388,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/Rigged/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 404668,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/11_slinger/Rigged/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 392940,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1768658,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 3431496,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 171620,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1358794,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6905356,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3022052,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 307763,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3432356,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1817693,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1900508,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 2930586,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 20587,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1066087,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6076828,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3759576,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 63497,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 2931446,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1482482,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbm/Image_0.jpg",
+      "category": "Incoming",
+      "bytes": 1176582,
+      "type": ".jpg"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbm/Image_2.png",
+      "category": "Incoming",
+      "bytes": 3015959,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 108858,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 1053381,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 5476764,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 2249319,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 218689,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3016819,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1515267,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 7260012,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4450739,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 20916,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3810628,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/15_bee_crown/Meshy_AI_Honeywing_Crown_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1127927,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/15_bee_crown/source.json",
+      "category": "Incoming",
+      "bytes": 563,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 8569532,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4210221,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 140836,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4710737,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1230586,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/16_mud_healing/source.json",
+      "category": "Incoming",
+      "bytes": 587,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6280460,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 4275443,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 19256,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3326082,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 863127,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/Attack.fbx",
+      "category": "Incoming",
+      "bytes": 861916,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/Block.fbx",
+      "category": "Incoming",
+      "bytes": 694044,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/BlockAlt.fbx",
+      "category": "Incoming",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/Idle.fbx",
+      "category": "Incoming",
+      "bytes": 1182620,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/MeshyHumanoid.fbx",
+      "category": "Incoming",
+      "bytes": 463052,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/Run.fbx",
+      "category": "Incoming",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/MeshyRig/Walk.fbx",
+      "category": "Incoming",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 7663356,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 3180553,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 189196,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 4039332,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1659780,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/18_saboteur/source.json",
+      "category": "Incoming",
+      "bytes": 1121,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/Meshy_AI_Sunny_Shield_Guardian_20261205_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6749500,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/Meshy_AI_Sunny_Shield_Guardian_20261205_texture.png",
+      "category": "Incoming",
+      "bytes": 2746712,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/Meshy_AI_Sunny_Shield_Guardian_20261205_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 839003,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/Meshy_AI_Sunny_Shield_Guardian_20261205_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 3344191,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/Meshy_AI_Sunny_Shield_Guardian_20261205_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1608292,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/19_tin_scarecrow/source.json",
+      "category": "Incoming",
+      "bytes": 201,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.fbm/texture_0.png",
+      "category": "Incoming",
+      "bytes": 2464600,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 5005,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.fbm/texture_0_normal.png",
+      "category": "Incoming",
+      "bytes": 1639491,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 504897,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.fbx",
+      "category": "Incoming",
+      "bytes": 4668572,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture.png",
+      "category": "Incoming",
+      "bytes": 2464600,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 5005,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 1639491,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/Meshy_AI_Triple_Crescent_Sculpture_20261207_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 504897,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/briar-rail/source.json",
+      "category": "Incoming",
+      "bytes": 237,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.fbm/texture_0.png",
+      "category": "Incoming",
+      "bytes": 2461542,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 5052,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.fbm/texture_0_normal.png",
+      "category": "Incoming",
+      "bytes": 1742279,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 664084,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.fbx",
+      "category": "Incoming",
+      "bytes": 4987260,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture.png",
+      "category": "Incoming",
+      "bytes": 2461542,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 5052,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 1742279,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/Meshy_AI_Leafy_Honeycannon_20261207_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 664084,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-barrel/source.json",
+      "category": "Incoming",
+      "bytes": 229,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/Meshy_AI_Golden_Leaf_Emblem_20261207_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6425372,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/Meshy_AI_Golden_Leaf_Emblem_20261207_texture.png",
+      "category": "Incoming",
+      "bytes": 3868779,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/Meshy_AI_Golden_Leaf_Emblem_20261207_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 198402,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/Meshy_AI_Golden_Leaf_Emblem_20261207_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 2969610,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/Meshy_AI_Golden_Leaf_Emblem_20261207_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 1706055,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus/source.json",
+      "category": "Incoming",
+      "bytes": 230,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.fbm/texture_0.png",
+      "category": "Incoming",
+      "bytes": 3169673,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.fbm/texture_0_metallic.png",
+      "category": "Incoming",
+      "bytes": 5593,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.fbm/texture_0_normal.png",
+      "category": "Incoming",
+      "bytes": 2164101,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.fbm/texture_0_roughness.png",
+      "category": "Incoming",
+      "bytes": 748803,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.fbx",
+      "category": "Incoming",
+      "bytes": 6134684,
+      "type": ".fbx"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture.png",
+      "category": "Incoming",
+      "bytes": 3169673,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture_metallic.png",
+      "category": "Incoming",
+      "bytes": 5593,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture_normal.png",
+      "category": "Incoming",
+      "bytes": 2164101,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/Meshy_AI_Golden_Leaf_Medallion_20261207_texture_roughness.png",
+      "category": "Incoming",
+      "bytes": 748803,
+      "type": ".png"
+    },
+    {
+      "path": "Incoming/UpgradeKit/corn-focus-lowpoly/source.json",
+      "category": "Incoming",
+      "bytes": 237,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/archive_sources.json",
+      "category": "Incoming",
+      "bytes": 15694,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/bindings.example.json",
+      "category": "Incoming",
+      "bytes": 994,
+      "type": ".json"
+    },
+    {
+      "path": "Incoming/bindings.json",
+      "category": "Incoming",
+      "bytes": 4801,
+      "type": ".json"
+    },
+    {
+      "path": "Derived/02_farmhand/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187580,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/Block.fbx",
+      "category": "Derived",
+      "bytes": 153580,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 30679411,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 30326611,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 29993971,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 31395091,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 30053266,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 29931823,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 30024211,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 30145171,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 279708,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254380,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862300,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 695148,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 14247674,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 12433274,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 10722554,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 17928314,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 10878074,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 11500154,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1181836,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 486732,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 395676,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 399148,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 387292,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/Run.fbx",
+      "category": "Derived",
+      "bytes": 123260,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/02_farmhand/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187532,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/Block.fbx",
+      "category": "Derived",
+      "bytes": 153564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 38968016,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 38615216,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 38282576,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 39683696,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 38209964,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 38259320,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 38312816,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 38433776,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 242956,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254332,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862060,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694620,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 15007580,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 13193180,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 11482460,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 18688220,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 11637980,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 12260060,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1182044,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 392268,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 358924,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 362252,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 350476,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/Run.fbx",
+      "category": "Derived",
+      "bytes": 123244,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/03_runner/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187676,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/Block.fbx",
+      "category": "Derived",
+      "bytes": 153564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 47871842,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 47519042,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 47186402,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 48587522,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 47118942,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 47202038,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 47216642,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 47337602,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 283180,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254380,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862204,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694428,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 16404080,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 14589680,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 12878960,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 20084720,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 13034480,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 13656560,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1181964,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 437948,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 399308,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 402876,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 390908,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/Run.fbx",
+      "category": "Derived",
+      "bytes": 123244,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/04_heavy/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187580,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/Block.fbx",
+      "category": "Derived",
+      "bytes": 153548,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 56466260,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 56113460,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 55780820,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 57181940,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 55712800,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 55835348,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 55811060,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 55932020,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 282796,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254364,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862156,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694476,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 17082783,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 15268383,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 13557663,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 20763423,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 13713183,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 14335263,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1181916,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 436460,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 398764,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 402284,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 390332,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/Run.fbx",
+      "category": "Derived",
+      "bytes": 123244,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/05_captain/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/07_corn_launcher/Barrel.fbx",
+      "category": "Derived",
+      "bytes": 121980,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/07_corn_launcher/Base.fbx",
+      "category": "Derived",
+      "bytes": 75612,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/07_corn_launcher/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 15601755,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/08_pumpkin_mortar/Barrel.fbx",
+      "category": "Derived",
+      "bytes": 85868,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/08_pumpkin_mortar/Base.fbx",
+      "category": "Derived",
+      "bytes": 66284,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/08_pumpkin_mortar/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 21197656,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/09_corn_patch/CornCob.fbx",
+      "category": "Derived",
+      "bytes": 49292,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/09_corn_patch/Crops.fbx",
+      "category": "Derived",
+      "bytes": 265740,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/09_corn_patch/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 9820070,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/09_corn_patch/Soil.fbx",
+      "category": "Derived",
+      "bytes": 65980,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187532,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/Block.fbx",
+      "category": "Derived",
+      "bytes": 153532,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 11194665,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 10841865,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 10509225,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 11910345,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 10445117,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 10330401,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 10539465,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 10660425,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 296284,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254412,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862204,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694540,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Cast.fbx",
+      "category": "Derived",
+      "bytes": 795228,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 15036673,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 13222273,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 11511553,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableCast.blend",
+      "category": "Derived",
+      "bytes": 14207233,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 18717313,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 11667073,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableThrow.blend",
+      "category": "Derived",
+      "bytes": 22605313,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 12289153,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1182508,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Throw.fbx",
+      "category": "Derived",
+      "bytes": 1509724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636076,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 452684,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 412236,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 415724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 403756,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/Run.fbx",
+      "category": "Derived",
+      "bytes": 123244,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/10_priest/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/Attack.fbx",
+      "category": "Derived",
+      "bytes": 187548,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/Block.fbx",
+      "category": "Derived",
+      "bytes": 153564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 119068,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 20057872,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 19705072,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 19372432,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 20773552,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 19306500,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableRig.blend",
+      "category": "Derived",
+      "bytes": 19232500,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 19402672,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 19523632,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/Humanoid.fbx",
+      "category": "Derived",
+      "bytes": 285388,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/Idle.fbx",
+      "category": "Derived",
+      "bytes": 254364,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 862108,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694828,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 15629404,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 13815004,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 12104284,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 19310044,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 12259804,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 12881884,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1182188,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 440252,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/ProceduralAttack.fbx",
+      "category": "Derived",
+      "bytes": 401356,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/ProceduralIdle.fbx",
+      "category": "Derived",
+      "bytes": 404668,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/ProceduralWalk.fbx",
+      "category": "Derived",
+      "bytes": 392940,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/Run.fbx",
+      "category": "Derived",
+      "bytes": 123244,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/11_slinger/Walk.fbx",
+      "category": "Derived",
+      "bytes": 139724,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/12_mud_sprinkler/Base.fbx",
+      "category": "Derived",
+      "bytes": 150684,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/12_mud_sprinkler/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 7987403,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/12_mud_sprinkler/Head.fbx",
+      "category": "Derived",
+      "bytes": 47212,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/13_beehive/Base.fbx",
+      "category": "Derived",
+      "bytes": 86844,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/13_beehive/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 13886906,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/13_beehive/Hive.fbx",
+      "category": "Derived",
+      "bytes": 96876,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/14_bee/Body.fbx",
+      "category": "Derived",
+      "bytes": 102844,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/14_bee/EditableParts.blend",
+      "category": "Derived",
+      "bytes": 19122814,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/14_bee/WingLeft.fbx",
+      "category": "Derived",
+      "bytes": 34108,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/14_bee/WingRight.fbx",
+      "category": "Derived",
+      "bytes": 33564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/15_bee_crown/HoneywingCrown_Low.blend",
+      "category": "Derived",
+      "bytes": 7755405,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/15_bee_crown/HoneywingCrown_Low.fbx",
+      "category": "Derived",
+      "bytes": 81052,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/16_mud_healing/HealingBottle.blend",
+      "category": "Derived",
+      "bytes": 491164,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/16_mud_healing/HealingBottle.fbx",
+      "category": "Derived",
+      "bytes": 32812,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/16_mud_healing/LotusHealing_Low.blend",
+      "category": "Derived",
+      "bytes": 8926440,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/16_mud_healing/LotusHealing_Low.fbx",
+      "category": "Derived",
+      "bytes": 92092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/17_nuclear_pumpkin/NuclearCracks.png",
+      "category": "Derived",
+      "bytes": 4289,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/17_nuclear_pumpkin/NuclearMushroom_Low.fbx",
+      "category": "Derived",
+      "bytes": 46316,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/17_nuclear_pumpkin/NuclearPumpkin_Low.blend",
+      "category": "Derived",
+      "bytes": 6809529,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/17_nuclear_pumpkin/NuclearPumpkin_Low.fbx",
+      "category": "Derived",
+      "bytes": 85788,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/AI_RepairSource.png",
+      "category": "Derived",
+      "bytes": 1825264,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/EditableMeshyRig.blend",
+      "category": "Derived",
+      "bytes": 16930079,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/FireCan.blend",
+      "category": "Derived",
+      "bytes": 13957138,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/FireCan.fbx",
+      "category": "Derived",
+      "bytes": 16252,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Attack.fbx",
+      "category": "Derived",
+      "bytes": 861916,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Block.fbx",
+      "category": "Derived",
+      "bytes": 694044,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/BlockAlt.fbx",
+      "category": "Derived",
+      "bytes": 535564,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Cast.fbx",
+      "category": "Derived",
+      "bytes": 795004,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableAttack.blend",
+      "category": "Derived",
+      "bytes": 19693427,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableBlock.blend",
+      "category": "Derived",
+      "bytes": 17879027,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableBlockAlt.blend",
+      "category": "Derived",
+      "bytes": 16168307,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableCast.blend",
+      "category": "Derived",
+      "bytes": 18863987,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableIdle.blend",
+      "category": "Derived",
+      "bytes": 23374067,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableRun.blend",
+      "category": "Derived",
+      "bytes": 16323827,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableThrow.blend",
+      "category": "Derived",
+      "bytes": 27262067,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/EditableWalk.blend",
+      "category": "Derived",
+      "bytes": 16945907,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Idle.fbx",
+      "category": "Derived",
+      "bytes": 1182620,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Run.fbx",
+      "category": "Derived",
+      "bytes": 555932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Throw.fbx",
+      "category": "Derived",
+      "bytes": 1509580,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyActions/Walk.fbx",
+      "category": "Derived",
+      "bytes": 636092,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/MeshyHumanoid.fbx",
+      "category": "Derived",
+      "bytes": 463052,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/Preview.png",
+      "category": "Derived",
+      "bytes": 657274,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/README.md",
+      "category": "Derived",
+      "bytes": 1715,
+      "type": ".md"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_BaseColor_Fixed.png",
+      "category": "Derived",
+      "bytes": 3404782,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.blend",
+      "category": "Derived",
+      "bytes": 24143803,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbm/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_metallic.png",
+      "category": "Derived",
+      "bytes": 189196,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbm/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_normal.png",
+      "category": "Derived",
+      "bytes": 4039332,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbm/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_roughness.png",
+      "category": "Derived",
+      "bytes": 1659780,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbm/Saboteur_Normal_Fixed.png",
+      "category": "Derived",
+      "bytes": 4943848,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbm/Saboteur_Roughness_Fixed.png",
+      "category": "Derived",
+      "bytes": 1717999,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.fbx",
+      "category": "Derived",
+      "bytes": 254220,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_HeatReady.glb",
+      "category": "Derived",
+      "bytes": 10405224,
+      "type": ".glb"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_Normal_Fixed.png",
+      "category": "Derived",
+      "bytes": 4943848,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/Saboteur_Roughness_Fixed.png",
+      "category": "Derived",
+      "bytes": 1717999,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/18_saboteur/albedo_repair.prompt.txt",
+      "category": "Derived",
+      "bytes": 1328,
+      "type": ".txt"
+    },
+    {
+      "path": "Derived/18_saboteur/asset.json",
+      "category": "Derived",
+      "bytes": 879,
+      "type": ".json"
+    },
+    {
+      "path": "Derived/18_saboteur/final_checks.json",
+      "category": "Derived",
+      "bytes": 1957,
+      "type": ".json"
+    },
+    {
+      "path": "Derived/18_saboteur/generation.json",
+      "category": "Derived",
+      "bytes": 462,
+      "type": ".json"
+    },
+    {
+      "path": "Derived/19_tin_scarecrow/GhostPanLid.blend",
+      "category": "Derived",
+      "bytes": 434514,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/19_tin_scarecrow/GhostPanLid.fbx",
+      "category": "Derived",
+      "bytes": 13228,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/19_tin_scarecrow/Scarecrow.png",
+      "category": "Derived",
+      "bytes": 196927,
+      "type": ".png"
+    },
+    {
+      "path": "Derived/19_tin_scarecrow/TinScarecrow_Low.blend",
+      "category": "Derived",
+      "bytes": 7274611,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/19_tin_scarecrow/TinScarecrow_Low.fbx",
+      "category": "Derived",
+      "bytes": 119484,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/BeeQueen/QueenBodyEcho.blend",
+      "category": "Derived",
+      "bytes": 455965,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/BeeQueen/QueenBodyEcho.fbx",
+      "category": "Derived",
+      "bytes": 33324,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/BeeQueen/QueenStinger.blend",
+      "category": "Derived",
+      "bytes": 428833,
+      "type": ".blend"
+    },
+    {
+      "path": "Derived/BeeQueen/QueenStinger.fbx",
+      "category": "Derived",
+      "bytes": 15932,
+      "type": ".fbx"
+    },
+    {
+      "path": "Derived/BeeQueen/README.md",
+      "category": "Derived",
+      "bytes": 1298,
+      "type": ".md"
+    },
+    {
+      "path": "Derived/EmperorHive/EmperorHexSocket.mtl",
+      "category": "Derived",
+      "bytes": 75,
+      "type": ".mtl"
+    },
+    {
+      "path": "Derived/EmperorHive/EmperorHexSocket.obj",
+      "category": "Derived",
+      "bytes": 1114,
+      "type": ".obj"
+    },
+    {
+      "path": "Derived/Ordnance/MiniPumpkin.mtl",
+      "category": "Derived",
+      "bytes": 50,
+      "type": ".mtl"
+    },
+    {
+      "path": "Derived/Ordnance/MiniPumpkin.obj",
+      "category": "Derived",
+      "bytes": 932,
+      "type": ".obj"
+    },
+    {
+      "path": "Derived/Ordnance/source.json",
+      "category": "Derived",
+      "bytes": 625,
+      "type": ".json"
+    },
+    {
+      "path": "Derived/README.md",
+      "category": "Derived",
+      "bytes": 3966,
+      "type": ".md"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/CalyxLeaf.mtl",
+      "category": "Handcrafted",
+      "bytes": 65,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/CalyxLeaf.obj",
+      "category": "Handcrafted",
+      "bytes": 3522,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/EvolutionLeaf.mtl",
+      "category": "Handcrafted",
+      "bytes": 65,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/EvolutionLeaf.obj",
+      "category": "Handcrafted",
+      "bytes": 1357,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/HoneyRiver.mtl",
+      "category": "Handcrafted",
+      "bytes": 33,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/HoneyRiver.obj",
+      "category": "Handcrafted",
+      "bytes": 1575,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/RootStone.mtl",
+      "category": "Handcrafted",
+      "bytes": 33,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/RootStone.obj",
+      "category": "Handcrafted",
+      "bytes": 2650,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/SolarHalo.mtl",
+      "category": "Handcrafted",
+      "bytes": 34,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/SolarHalo.obj",
+      "category": "Handcrafted",
+      "bytes": 4204,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/fitted-honey.json",
+      "category": "Handcrafted",
+      "bytes": 3214,
+      "type": ".json"
+    },
+    {
+      "path": "Handcrafted/Tier5Evolution/manifest.json",
+      "category": "Handcrafted",
+      "bytes": 663,
+      "type": ".json"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/FarmShield.mtl",
+      "category": "Handcrafted",
+      "bytes": 208,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/FarmShield.obj",
+      "category": "Handcrafted",
+      "bytes": 5944,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/FarmShieldGhost.mtl",
+      "category": "Handcrafted",
+      "bytes": 50,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/FarmShieldGhost.obj",
+      "category": "Handcrafted",
+      "bytes": 5946,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinFruit.mtl",
+      "category": "Handcrafted",
+      "bytes": 158,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinFruit.obj",
+      "category": "Handcrafted",
+      "bytes": 8639,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinLeafTray.mtl",
+      "category": "Handcrafted",
+      "bytes": 97,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinLeafTray.obj",
+      "category": "Handcrafted",
+      "bytes": 3259,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinPod.mtl",
+      "category": "Handcrafted",
+      "bytes": 206,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinPod.obj",
+      "category": "Handcrafted",
+      "bytes": 12070,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinReactor.mtl",
+      "category": "Handcrafted",
+      "bytes": 216,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/PumpkinReactor.obj",
+      "category": "Handcrafted",
+      "bytes": 13985,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ReactorCup.mtl",
+      "category": "Handcrafted",
+      "bytes": 108,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ReactorCup.obj",
+      "category": "Handcrafted",
+      "bytes": 7668,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ReactorSeed.mtl",
+      "category": "Handcrafted",
+      "bytes": 107,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ReactorSeed.obj",
+      "category": "Handcrafted",
+      "bytes": 5917,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ShieldPanelOnly.mtl",
+      "category": "Handcrafted",
+      "bytes": 155,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ShieldPanelOnly.obj",
+      "category": "Handcrafted",
+      "bytes": 5578,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ShieldSocket.mtl",
+      "category": "Handcrafted",
+      "bytes": 52,
+      "type": ".mtl"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/ShieldSocket.obj",
+      "category": "Handcrafted",
+      "bytes": 458,
+      "type": ".obj"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/WORK-IN-PROGRESS.txt",
+      "category": "Handcrafted",
+      "bytes": 167,
+      "type": ".txt"
+    },
+    {
+      "path": "Handcrafted/UpgradeKit/manifest.json",
+      "category": "Handcrafted",
+      "bytes": 5422,
+      "type": ".json"
+    },
+    {
+      "path": "AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack.fbx",
+      "category": "AnimationSource",
+      "bytes": 8204348,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Attack/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Attack_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10.fbx",
+      "category": "AnimationSource",
+      "bytes": 8040812,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block10/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block10_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8.fbx",
+      "category": "AnimationSource",
+      "bytes": 8114364,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block8/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Block8_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Block8/README.md",
+      "category": "AnimationSource",
+      "bytes": 619,
+      "type": ".md"
+    },
+    {
+      "path": "AnimationSource/Crouch_Charge_and_Throw/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Crouch_Charge_and_Throw.fbx",
+      "category": "AnimationSource",
+      "bytes": 8540812,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/README.md",
+      "category": "AnimationSource",
+      "bytes": 799,
+      "type": ".md"
+    },
+    {
+      "path": "AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running.fbx",
+      "category": "AnimationSource",
+      "bytes": 8051228,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Running/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Running_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat.fbx",
+      "category": "AnimationSource",
+      "bytes": 8372988,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Stand_and_Chat/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Stand_and_Chat_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking.fbx",
+      "category": "AnimationSource",
+      "bytes": 8092556,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking.png",
+      "category": "AnimationSource",
+      "bytes": 3942396,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking_metallic.png",
+      "category": "AnimationSource",
+      "bytes": 21525,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking_normal.png",
+      "category": "AnimationSource",
+      "bytes": 4393855,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking_roughness.png",
+      "category": "AnimationSource",
+      "bytes": 951227,
+      "type": ".png"
+    },
+    {
+      "path": "AnimationSource/mage_soell_cast/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_mage_soell_cast.fbx",
+      "category": "AnimationSource",
+      "bytes": 8174124,
+      "type": ".fbx"
+    },
+    {
+      "path": "AnimationSource/skill_sources.json",
+      "category": "AnimationSource",
+      "bytes": 840,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/01_pig/back.png",
+      "category": "Meshy",
+      "bytes": 1228613,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/01_pig/front.png",
+      "category": "Meshy",
+      "bytes": 1236642,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/01_pig/main.png",
+      "category": "Meshy",
+      "bytes": 1555456,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/01_pig/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1253,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/01_pig/prompt_back.txt",
+      "category": "Meshy",
+      "bytes": 1061,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/01_pig/prompt_front.txt",
+      "category": "Meshy",
+      "bytes": 1042,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/01_pig/prompt_side.txt",
+      "category": "Meshy",
+      "bytes": 1042,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/01_pig/side.png",
+      "category": "Meshy",
+      "bytes": 1248270,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/bulky_v1.png",
+      "category": "Meshy",
+      "bytes": 1344246,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/main.png",
+      "category": "Meshy",
+      "bytes": 1576014,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/previous_main.png",
+      "category": "Meshy",
+      "bytes": 1305307,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2179,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt_costume_v6.txt",
+      "category": "Meshy",
+      "bytes": 2107,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt_final.txt",
+      "category": "Meshy",
+      "bytes": 2245,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt_role_final.txt",
+      "category": "Meshy",
+      "bytes": 2375,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt_soft_adult_chibi_v3.txt",
+      "category": "Meshy",
+      "bytes": 1512,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/prompt_soft_adult_v2.txt",
+      "category": "Meshy",
+      "bytes": 1875,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/02_farmhand/role_v5.png",
+      "category": "Meshy",
+      "bytes": 1588669,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/soft_adult_chibi_v3.png",
+      "category": "Meshy",
+      "bytes": 1281551,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/02_farmhand/soft_adult_v2.png",
+      "category": "Meshy",
+      "bytes": 1291766,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/03_runner/main.png",
+      "category": "Meshy",
+      "bytes": 1552602,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/03_runner/previous_main.png",
+      "category": "Meshy",
+      "bytes": 1475074,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/03_runner/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1912,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/03_runner/prompt_costume_v6.txt",
+      "category": "Meshy",
+      "bytes": 1984,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/03_runner/prompt_role_final.txt",
+      "category": "Meshy",
+      "bytes": 2448,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/03_runner/role_v5.png",
+      "category": "Meshy",
+      "bytes": 1548029,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/04_heavy/main.png",
+      "category": "Meshy",
+      "bytes": 1554714,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/04_heavy/previous_main.png",
+      "category": "Meshy",
+      "bytes": 1587044,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/04_heavy/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2027,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/04_heavy/prompt_costume_v6.txt",
+      "category": "Meshy",
+      "bytes": 2143,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/04_heavy/prompt_role_final.txt",
+      "category": "Meshy",
+      "bytes": 2489,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/04_heavy/role_v5.png",
+      "category": "Meshy",
+      "bytes": 1537178,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/05_captain/main.png",
+      "category": "Meshy",
+      "bytes": 1590447,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/05_captain/previous_main.png",
+      "category": "Meshy",
+      "bytes": 1522009,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/05_captain/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2057,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/05_captain/prompt_costume_v6.txt",
+      "category": "Meshy",
+      "bytes": 2184,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/05_captain/prompt_role_final.txt",
+      "category": "Meshy",
+      "bytes": 2535,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/05_captain/role_v5.png",
+      "category": "Meshy",
+      "bytes": 1556701,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/06_pigsty/back.png",
+      "category": "Meshy",
+      "bytes": 1428298,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/06_pigsty/front.png",
+      "category": "Meshy",
+      "bytes": 1394558,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/06_pigsty/main.png",
+      "category": "Meshy",
+      "bytes": 1599672,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/06_pigsty/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1571,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/06_pigsty/prompt_back.txt",
+      "category": "Meshy",
+      "bytes": 869,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/06_pigsty/prompt_front.txt",
+      "category": "Meshy",
+      "bytes": 850,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/06_pigsty/side.png",
+      "category": "Meshy",
+      "bytes": 1234814,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/07_corn_launcher/front.png",
+      "category": "Meshy",
+      "bytes": 1340245,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/07_corn_launcher/main.png",
+      "category": "Meshy",
+      "bytes": 1522064,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/07_corn_launcher/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1568,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/07_corn_launcher/prompt_front.txt",
+      "category": "Meshy",
+      "bytes": 850,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/08_pumpkin_mortar/main.png",
+      "category": "Meshy",
+      "bytes": 1402228,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/08_pumpkin_mortar/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1540,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/10_priest/ceremonial_chain_v2.png",
+      "category": "Meshy",
+      "bytes": 1626576,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/10_priest/main.png",
+      "category": "Meshy",
+      "bytes": 1627969,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/10_priest/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2001,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/10_priest/prompt_v2.txt",
+      "category": "Meshy",
+      "bytes": 1108,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/11_slinger/main.png",
+      "category": "Meshy",
+      "bytes": 1583091,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/11_slinger/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2014,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/12_mud_sprinkler/main.png",
+      "category": "Meshy",
+      "bytes": 1643292,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/12_mud_sprinkler/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1415,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/13_beehive/main.png",
+      "category": "Meshy",
+      "bytes": 1438624,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/13_beehive/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1353,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/14_bee/main.png",
+      "category": "Meshy",
+      "bytes": 1280129,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/14_bee/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1301,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/README.md",
+      "category": "Meshy",
+      "bytes": 959,
+      "type": ".md"
+    },
+    {
+      "path": "Meshy/18_saboteur/generation.json",
+      "category": "Meshy",
+      "bytes": 444,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/18_saboteur/main.png",
+      "category": "Meshy",
+      "bytes": 1275952,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/18_saboteur/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2414,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/02_work_shorts/generation.json",
+      "category": "Meshy",
+      "bytes": 559,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/02_work_shorts/main.png",
+      "category": "Meshy",
+      "bytes": 1257705,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/02_work_shorts/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1605,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/03_mature_leather/generation.json",
+      "category": "Meshy",
+      "bytes": 563,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/03_mature_leather/main.png",
+      "category": "Meshy",
+      "bytes": 1263111,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/03_mature_leather/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2297,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/04_mature_compact/README.md",
+      "category": "Meshy",
+      "bytes": 807,
+      "type": ".md"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/04_mature_compact/generation.json",
+      "category": "Meshy",
+      "bytes": 724,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/04_mature_compact/main.png",
+      "category": "Meshy",
+      "bytes": 1289544,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/04_mature_compact/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2485,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/04_mature_compact/prompt_refine.txt",
+      "category": "Meshy",
+      "bytes": 2081,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/05_work_mature_baseline/README.md",
+      "category": "Meshy",
+      "bytes": 951,
+      "type": ".md"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/05_work_mature_baseline/generation.json",
+      "category": "Meshy",
+      "bytes": 571,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/05_work_mature_baseline/main.png",
+      "category": "Meshy",
+      "bytes": 1279449,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/05_work_mature_baseline/prompt.txt",
+      "category": "Meshy",
+      "bytes": 1912,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/18_saboteur/variants/README.md",
+      "category": "Meshy",
+      "bytes": 1448,
+      "type": ".md"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/README.md",
+      "category": "Meshy",
+      "bytes": 1767,
+      "type": ".md"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/cute_volume_v2.png",
+      "category": "Meshy",
+      "bytes": 1373639,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/generation.json",
+      "category": "Meshy",
+      "bytes": 444,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/generation_cute_volume_v2.json",
+      "category": "Meshy",
+      "bytes": 498,
+      "type": ".json"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/main.png",
+      "category": "Meshy",
+      "bytes": 1369964,
+      "type": ".png"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/prompt.txt",
+      "category": "Meshy",
+      "bytes": 2524,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/19_tin_scarecrow/prompt_cute_volume_v2.txt",
+      "category": "Meshy",
+      "bytes": 2885,
+      "type": ".txt"
+    },
+    {
+      "path": "Meshy/README.md",
+      "category": "Meshy",
+      "bytes": 2121,
+      "type": ".md"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive-v2.png",
+      "category": "Concepts",
+      "bytes": 1638362,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive-v2.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2945,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive-v2.source.json",
+      "category": "Concepts",
+      "bytes": 510,
+      "type": ".json"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive.png",
+      "category": "Concepts",
+      "bytes": 1412037,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2468,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/EmperorHive/EmperorHive.source.json",
+      "category": "Concepts",
+      "bytes": 361,
+      "type": ".json"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/01-corn-evolution.png",
+      "category": "Concepts",
+      "bytes": 1825486,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/01-corn-evolution.prompt.txt",
+      "category": "Concepts",
+      "bytes": 3502,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/02-mortar-evolution.png",
+      "category": "Concepts",
+      "bytes": 1831469,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/02-mortar-evolution.prompt.txt",
+      "category": "Concepts",
+      "bytes": 3802,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/03-wall-evolution.png",
+      "category": "Concepts",
+      "bytes": 1829975,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/03-wall-evolution.prompt.txt",
+      "category": "Concepts",
+      "bytes": 3582,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/04-healing-hive-evolution.png",
+      "category": "Concepts",
+      "bytes": 1811603,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/04-healing-hive-evolution.prompt.txt",
+      "category": "Concepts",
+      "bytes": 3890,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/acceptance.json",
+      "category": "Concepts",
+      "bytes": 7791,
+      "type": ".json"
+    },
+    {
+      "path": "Concepts/Tier5Evolution-v1/index.html",
+      "category": "Concepts",
+      "bytes": 7454,
+      "type": ".html"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/01-corn-family.png",
+      "category": "Concepts",
+      "bytes": 1680967,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/01-corn-family.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2240,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/02-corn-focus-collar.png",
+      "category": "Concepts",
+      "bytes": 1421730,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/02-corn-focus-collar.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1360,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/03-corn-repeat-barrel.png",
+      "category": "Concepts",
+      "bytes": 1142507,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/03-corn-repeat-barrel.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1287,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/04-mortar-family.png",
+      "category": "Concepts",
+      "bytes": 1756345,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/04-mortar-family.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2197,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/05-wall-family.png",
+      "category": "Concepts",
+      "bytes": 1740445,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/05-wall-family.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2311,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/06-hive-family-reuse.png",
+      "category": "Concepts",
+      "bytes": 1758817,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/06-hive-family-reuse.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1426,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/07-scarecrow-family.png",
+      "category": "Concepts",
+      "bytes": 1732924,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/07-scarecrow-family.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2279,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/08-pumpkin-reactor.png",
+      "category": "Concepts",
+      "bytes": 1254348,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/08-pumpkin-reactor.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1288,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/09-pumpkin-cluster-pod.png",
+      "category": "Concepts",
+      "bytes": 1230394,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/09-pumpkin-cluster-pod.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1266,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/10-shared-shield-panel.png",
+      "category": "Concepts",
+      "bytes": 1297048,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/10-shared-shield-panel.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1380,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/11-briar-harrow-rail.png",
+      "category": "Concepts",
+      "bytes": 1198537,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/11-briar-harrow-rail.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1296,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/Drafts/06-hive-family.png",
+      "category": "Concepts",
+      "bytes": 1761928,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/Drafts/06-hive-family.prompt.txt",
+      "category": "Concepts",
+      "bytes": 2296,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/Drafts/12-lotus-charge-states.png",
+      "category": "Concepts",
+      "bytes": 1676539,
+      "type": ".png"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/Drafts/12-lotus-charge-states.prompt.txt",
+      "category": "Concepts",
+      "bytes": 1658,
+      "type": ".txt"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/index.html",
+      "category": "Concepts",
+      "bytes": 7682,
+      "type": ".html"
+    },
+    {
+      "path": "Concepts/UpgradeKit-v1/manifest.json",
+      "category": "Concepts",
+      "bytes": 5580,
+      "type": ".json"
+    },
+    {
+      "path": "Accessories/17_nuclear_pumpkin/NuclearPumpkinReference.png",
+      "category": "Accessories",
+      "bytes": 1694183,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/17_nuclear_pumpkin/prompt.txt",
+      "category": "Accessories",
+      "bytes": 1169,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/01_crop_healing/main.png",
+      "category": "Accessories",
+      "bytes": 1246183,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/01_crop_healing/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1046,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/02_crop_collector/main.png",
+      "category": "Accessories",
+      "bytes": 1247709,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/02_crop_collector/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1020,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/03_cannon_piercer/main.png",
+      "category": "Accessories",
+      "bytes": 1197789,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/03_cannon_piercer/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1097,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/04_cannon_rapid/main.png",
+      "category": "Accessories",
+      "bytes": 1188171,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/04_cannon_rapid/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1058,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/05_hay_fortified/main.png",
+      "category": "Accessories",
+      "bytes": 1325786,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/05_hay_fortified/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1099,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/06_hay_thorns/main.png",
+      "category": "Accessories",
+      "bytes": 1194260,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/06_hay_thorns/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1050,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/07_mortar_heavy/main.png",
+      "category": "Accessories",
+      "bytes": 1176594,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/07_mortar_heavy/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1055,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/08_mortar_scatter/main.png",
+      "category": "Accessories",
+      "bytes": 1316445,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/08_mortar_scatter/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1034,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/09_mud_deep/main.png",
+      "category": "Accessories",
+      "bytes": 1222882,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/09_mud_deep/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1074,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/10_mud_wide/main.png",
+      "category": "Accessories",
+      "bytes": 1244632,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/FutureTier3/10_mud_wide/main.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1089,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/FutureTier3/README.md",
+      "category": "Accessories",
+      "bytes": 1445,
+      "type": ".md"
+    },
+    {
+      "path": "Accessories/FutureTier3/references.json",
+      "category": "Accessories",
+      "bytes": 3134,
+      "type": ".json"
+    },
+    {
+      "path": "Accessories/HealingTankAccessory/HealingTankAccessory.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1061,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/HealingTankAccessory/MudHealing-v2.png",
+      "category": "Accessories",
+      "bytes": 1464675,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/HealingTankAccessory/MudHealing-v2.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1403,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/HealingTankAccessory/main.png",
+      "category": "Accessories",
+      "bytes": 1295701,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/README.md",
+      "category": "Accessories",
+      "bytes": 3333,
+      "type": ".md"
+    },
+    {
+      "path": "Accessories/RoyalCrownAccessory/BeeRoyal-v2.png",
+      "category": "Accessories",
+      "bytes": 1338732,
+      "type": ".png"
+    },
+    {
+      "path": "Accessories/RoyalCrownAccessory/BeeRoyal-v2.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1579,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/RoyalCrownAccessory/RoyalCrownAccessory.prompt.txt",
+      "category": "Accessories",
+      "bytes": 1013,
+      "type": ".txt"
+    },
+    {
+      "path": "Accessories/RoyalCrownAccessory/main.png",
+      "category": "Accessories",
+      "bytes": 1213846,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Captain.png",
+      "category": "UI",
+      "bytes": 1254338,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Captain.prompt.txt",
+      "category": "UI",
+      "bytes": 906,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/CharacterBook.png",
+      "category": "UI",
+      "bytes": 1435300,
+      "type": ".png"
+    },
+    {
+      "path": "UI/CharacterBook.prompt.txt",
+      "category": "UI",
+      "bytes": 441,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/CompactInterfaceSymbols.source.json",
+      "category": "UI",
+      "bytes": 701,
+      "type": ".json"
+    },
+    {
+      "path": "UI/CompactInterfaceSymbols.svg",
+      "category": "UI",
+      "bytes": 2794,
+      "type": ".svg"
+    },
+    {
+      "path": "UI/CooperationAtlas-v1.png",
+      "category": "UI",
+      "bytes": 912565,
+      "type": ".png"
+    },
+    {
+      "path": "UI/CooperationAtlas-v1.prompt.txt",
+      "category": "UI",
+      "bytes": 841,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/CooperationAtlas-v1.source.json",
+      "category": "UI",
+      "bytes": 386,
+      "type": ".json"
+    },
+    {
+      "path": "UI/Corn.png",
+      "category": "UI",
+      "bytes": 1186043,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Corn.prompt.txt",
+      "category": "UI",
+      "bytes": 591,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/DefenseBook.png",
+      "category": "UI",
+      "bytes": 1209632,
+      "type": ".png"
+    },
+    {
+      "path": "UI/DefenseBook.prompt.txt",
+      "category": "UI",
+      "bytes": 369,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/FarmMenu.png",
+      "category": "UI",
+      "bytes": 1742929,
+      "type": ".png"
+    },
+    {
+      "path": "UI/FarmMenu.prompt.txt",
+      "category": "UI",
+      "bytes": 518,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Farmhand.png",
+      "category": "UI",
+      "bytes": 1556848,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Farmhand.prompt.txt",
+      "category": "UI",
+      "bytes": 877,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Harvest.png",
+      "category": "UI",
+      "bytes": 1626576,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Harvest.prompt.txt",
+      "category": "UI",
+      "bytes": 739,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Hay.png",
+      "category": "UI",
+      "bytes": 1368858,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Hay.prompt.txt",
+      "category": "UI",
+      "bytes": 739,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Heavy.png",
+      "category": "UI",
+      "bytes": 1338830,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Heavy.prompt.txt",
+      "category": "UI",
+      "bytes": 892,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Hive.png",
+      "category": "UI",
+      "bytes": 1384872,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Hive.prompt.txt",
+      "category": "UI",
+      "bytes": 715,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Launcher.png",
+      "category": "UI",
+      "bytes": 1135735,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Launcher.prompt.txt",
+      "category": "UI",
+      "bytes": 792,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/LevelMap.png",
+      "category": "UI",
+      "bytes": 1805283,
+      "type": ".png"
+    },
+    {
+      "path": "UI/LevelMap.prompt.txt",
+      "category": "UI",
+      "bytes": 386,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Mortar.png",
+      "category": "UI",
+      "bytes": 1455752,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Mortar.prompt.txt",
+      "category": "UI",
+      "bytes": 776,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Mud.png",
+      "category": "UI",
+      "bytes": 1039127,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Mud.prompt.txt",
+      "category": "UI",
+      "bytes": 718,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/OrdnanceAbilities.source.json",
+      "category": "UI",
+      "bytes": 264,
+      "type": ".json"
+    },
+    {
+      "path": "UI/OrdnanceAbilities.svg",
+      "category": "UI",
+      "bytes": 586,
+      "type": ".svg"
+    },
+    {
+      "path": "UI/Patch.png",
+      "category": "UI",
+      "bytes": 1272619,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Patch.prompt.txt",
+      "category": "UI",
+      "bytes": 783,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Priest.png",
+      "category": "UI",
+      "bytes": 1409966,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Priest.prompt.txt",
+      "category": "UI",
+      "bytes": 692,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/README.md",
+      "category": "UI",
+      "bytes": 2937,
+      "type": ".md"
+    },
+    {
+      "path": "UI/Runner.png",
+      "category": "UI",
+      "bytes": 1241451,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Runner.prompt.txt",
+      "category": "UI",
+      "bytes": 891,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Saboteur.png",
+      "category": "UI",
+      "bytes": 687546,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Saboteur.render.json",
+      "category": "UI",
+      "bytes": 224,
+      "type": ".json"
+    },
+    {
+      "path": "UI/Scarecrow.png",
+      "category": "UI",
+      "bytes": 1251234,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Scarecrow.prompt.txt",
+      "category": "UI",
+      "bytes": 1080,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Scarecrow.source.json",
+      "category": "UI",
+      "bytes": 537,
+      "type": ".json"
+    },
+    {
+      "path": "UI/ShieldMini.png",
+      "category": "UI",
+      "bytes": 849877,
+      "type": ".png"
+    },
+    {
+      "path": "UI/ShieldMini.prompt.txt",
+      "category": "UI",
+      "bytes": 659,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/Slinger.png",
+      "category": "UI",
+      "bytes": 1323175,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Slinger.prompt.txt",
+      "category": "UI",
+      "bytes": 668,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/SpecialtyStatusAtlas.png",
+      "category": "UI",
+      "bytes": 1677120,
+      "type": ".png"
+    },
+    {
+      "path": "UI/SpecialtyStatusAtlas.prompt.txt",
+      "category": "UI",
+      "bytes": 1152,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StarMini.png",
+      "category": "UI",
+      "bytes": 577170,
+      "type": ".png"
+    },
+    {
+      "path": "UI/StarMini.prompt.txt",
+      "category": "UI",
+      "bytes": 585,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StatusCoreAtlas.png",
+      "category": "UI",
+      "bytes": 844506,
+      "type": ".png"
+    },
+    {
+      "path": "UI/StatusCoreAtlas.prompt.txt",
+      "category": "UI",
+      "bytes": 1831,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StatusCoreAtlas.source.json",
+      "category": "UI",
+      "bytes": 433,
+      "type": ".json"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas-v2.png",
+      "category": "UI",
+      "bytes": 942100,
+      "type": ".png"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas-v2.prompt.txt",
+      "category": "UI",
+      "bytes": 1270,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas-v2.source.json",
+      "category": "UI",
+      "bytes": 946,
+      "type": ".json"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas-v2.uv.json",
+      "category": "UI",
+      "bytes": 2190,
+      "type": ".json"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas.png",
+      "category": "UI",
+      "bytes": 968308,
+      "type": ".png"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas.prompt.txt",
+      "category": "UI",
+      "bytes": 2843,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas.source.json",
+      "category": "UI",
+      "bytes": 785,
+      "type": ".json"
+    },
+    {
+      "path": "UI/StatusGrowthAtlas.uv.json",
+      "category": "UI",
+      "bytes": 2172,
+      "type": ".json"
+    },
+    {
+      "path": "UI/StatusSupportAtlas.png",
+      "category": "UI",
+      "bytes": 902017,
+      "type": ".png"
+    },
+    {
+      "path": "UI/StatusSupportAtlas.prompt.txt",
+      "category": "UI",
+      "bytes": 1873,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/StatusSupportAtlas.source.json",
+      "category": "UI",
+      "bytes": 436,
+      "type": ".json"
+    },
+    {
+      "path": "UI/Sty.png",
+      "category": "UI",
+      "bytes": 1330169,
+      "type": ".png"
+    },
+    {
+      "path": "UI/Sty.prompt.txt",
+      "category": "UI",
+      "bytes": 779,
+      "type": ".txt"
+    },
+    {
+      "path": "UI/WallAbilities.source.json",
+      "category": "UI",
+      "bytes": 293,
+      "type": ".json"
+    },
+    {
+      "path": "UI/WallAbilities.svg",
+      "category": "UI",
+      "bytes": 539,
+      "type": ".svg"
+    },
+    {
+      "path": "FX/AbyssPortal.png",
+      "category": "FX",
+      "bytes": 1522520,
+      "type": ".png"
+    },
+    {
+      "path": "FX/AbyssPortal.prompt.txt",
+      "category": "FX",
+      "bytes": 922,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/AbyssPortal.source.json",
+      "category": "FX",
+      "bytes": 341,
+      "type": ".json"
+    },
+    {
+      "path": "FX/DivineBlessing.png",
+      "category": "FX",
+      "bytes": 1461584,
+      "type": ".png"
+    },
+    {
+      "path": "FX/DivineBlessing.prompt.txt",
+      "category": "FX",
+      "bytes": 801,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/DivineBlessing.source.json",
+      "category": "FX",
+      "bytes": 341,
+      "type": ".json"
+    },
+    {
+      "path": "FX/EmperorWaxCracks.png",
+      "category": "FX",
+      "bytes": 913556,
+      "type": ".png"
+    },
+    {
+      "path": "FX/EmperorWaxCracks.prompt.txt",
+      "category": "FX",
+      "bytes": 1260,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/EmperorWaxCracks.source.json",
+      "category": "FX",
+      "bytes": 389,
+      "type": ".json"
+    },
+    {
+      "path": "FX/HealingSigil.png",
+      "category": "FX",
+      "bytes": 891002,
+      "type": ".png"
+    },
+    {
+      "path": "FX/HealingSigil.prompt.txt",
+      "category": "FX",
+      "bytes": 281,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/HoneyHex.png",
+      "category": "FX",
+      "bytes": 1344112,
+      "type": ".png"
+    },
+    {
+      "path": "FX/HoneyHex.prompt.txt",
+      "category": "FX",
+      "bytes": 264,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/ImpactBurst.png",
+      "category": "FX",
+      "bytes": 1042433,
+      "type": ".png"
+    },
+    {
+      "path": "FX/ImpactBurst.prompt.txt",
+      "category": "FX",
+      "bytes": 312,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/LeafPetal.png",
+      "category": "FX",
+      "bytes": 996320,
+      "type": ".png"
+    },
+    {
+      "path": "FX/LeafPetal.prompt.txt",
+      "category": "FX",
+      "bytes": 270,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/QueenGroundFracture.png",
+      "category": "FX",
+      "bytes": 381574,
+      "type": ".png"
+    },
+    {
+      "path": "FX/QueenGroundFracture.prompt.txt",
+      "category": "FX",
+      "bytes": 1028,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/QueenGroundFracture.source.json",
+      "category": "FX",
+      "bytes": 392,
+      "type": ".json"
+    },
+    {
+      "path": "FX/README.md",
+      "category": "FX",
+      "bytes": 580,
+      "type": ".md"
+    },
+    {
+      "path": "FX/SoftPuff.png",
+      "category": "FX",
+      "bytes": 1338270,
+      "type": ".png"
+    },
+    {
+      "path": "FX/SoftPuff.prompt.txt",
+      "category": "FX",
+      "bytes": 255,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/Tier5/LivingSapVeins.png",
+      "category": "FX",
+      "bytes": 871461,
+      "type": ".png"
+    },
+    {
+      "path": "FX/Tier5/LivingSapVeins.prompt.txt",
+      "category": "FX",
+      "bytes": 868,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/Tier5/LivingSapVeins.source.json",
+      "category": "FX",
+      "bytes": 271,
+      "type": ".json"
+    },
+    {
+      "path": "FX/Tier5/SolarFissures.png",
+      "category": "FX",
+      "bytes": 564635,
+      "type": ".png"
+    },
+    {
+      "path": "FX/Tier5/SolarFissures.prompt.txt",
+      "category": "FX",
+      "bytes": 758,
+      "type": ".txt"
+    },
+    {
+      "path": "FX/Tier5/SolarFissures.source.json",
+      "category": "FX",
+      "bytes": 271,
+      "type": ".json"
+    },
+    {
+      "path": "FX/VortexSwirl.png",
+      "category": "FX",
+      "bytes": 920064,
+      "type": ".png"
+    },
+    {
+      "path": "FX/VortexSwirl.prompt.txt",
+      "category": "FX",
+      "bytes": 771,
+      "type": ".txt"
+    },
+    {
+      "path": "Audio/ambience.wav",
+      "category": "Audio",
+      "bytes": 529244,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/beam_charge.wav",
+      "category": "Audio",
+      "bytes": 28844,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/beam_loop.wav",
+      "category": "Audio",
+      "bytes": 96044,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/break.wav",
+      "category": "Audio",
+      "bytes": 14156,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/build.wav",
+      "category": "Audio",
+      "bytes": 10628,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/click.wav",
+      "category": "Audio",
+      "bytes": 3572,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/collect.wav",
+      "category": "Audio",
+      "bytes": 7100,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/defeat.wav",
+      "category": "Audio",
+      "bytes": 66194,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/enemy_out.wav",
+      "category": "Audio",
+      "bytes": 8422,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/explosion.wav",
+      "category": "Audio",
+      "bytes": 17684,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/harvest.wav",
+      "category": "Audio",
+      "bytes": 18566,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/hit.wav",
+      "category": "Audio",
+      "bytes": 3572,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/human_step.wav",
+      "category": "Audio",
+      "bytes": 4012,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/impact.wav",
+      "category": "Audio",
+      "bytes": 4454,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/invalid.wav",
+      "category": "Audio",
+      "bytes": 7982,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/launch.wav",
+      "category": "Audio",
+      "bytes": 5336,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/mortar.wav",
+      "category": "Audio",
+      "bytes": 9746,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/music_combat.wav",
+      "category": "Audio",
+      "bytes": 705644,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/music_prepare.wav",
+      "category": "Audio",
+      "bytes": 705644,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/nuclear_blast.wav",
+      "category": "Audio",
+      "bytes": 307244,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/pig_oink.wav",
+      "category": "Audio",
+      "bytes": 13274,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/pig_step.wav",
+      "category": "Audio",
+      "bytes": 3130,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/queen_dash.wav",
+      "category": "Audio",
+      "bytes": 9164,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/queen_finish.wav",
+      "category": "Audio",
+      "bytes": 41324,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/queen_sting.wav",
+      "category": "Audio",
+      "bytes": 14924,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/solar_blast.wav",
+      "category": "Audio",
+      "bytes": 364844,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/sty_hit.wav",
+      "category": "Audio",
+      "bytes": 7540,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/upgrade.wav",
+      "category": "Audio",
+      "bytes": 18566,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/victory.wav",
+      "category": "Audio",
+      "bytes": 70604,
+      "type": ".wav"
+    },
+    {
+      "path": "Audio/wave.wav",
+      "category": "Audio",
+      "bytes": 28708,
+      "type": ".wav"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/Meshy_AI_Brave_Little_Blacksmith_20261205_part-segmentation_split.fbx",
+      "category": "Reference",
+      "bytes": 45967052,
+      "type": ".fbx"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/Meshy_AI_Brave_Little_Blacksmith_20261205_part-segmentation_split.png",
+      "category": "Reference",
+      "bytes": 4156828,
+      "type": ".png"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/Meshy_AI_Brave_Little_Blacksmith_20261205_part-segmentation_split_metallic.png",
+      "category": "Reference",
+      "bytes": 36609,
+      "type": ".png"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/Meshy_AI_Brave_Little_Blacksmith_20261205_part-segmentation_split_normal.png",
+      "category": "Reference",
+      "bytes": 2240504,
+      "type": ".png"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/Meshy_AI_Brave_Little_Blacksmith_20261205_part-segmentation_split_roughness.png",
+      "category": "Reference",
+      "bytes": 890038,
+      "type": ".png"
+    },
+    {
+      "path": "Reference/BlacksmithHigh/source.json",
+      "category": "Reference",
+      "bytes": 281,
+      "type": ".json"
+    },
+    {
+      "path": "Data/campaign_pressure.json",
+      "category": "Data",
+      "bytes": 44944,
+      "type": ".json"
+    },
+    {
+      "path": "Previews/Development/InspectGuard.png",
+      "category": "Previews",
+      "bytes": 1478995,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/InspectPriest.png",
+      "category": "Previews",
+      "bytes": 1439170,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/LotusWide.png",
+      "category": "Previews",
+      "bytes": 426561,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/Menu.png",
+      "category": "Previews",
+      "bytes": 1155116,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/Models.png",
+      "category": "Previews",
+      "bytes": 1523937,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/Prepare.png",
+      "category": "Previews",
+      "bytes": 1336070,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/Queen5_VerticalSting_Vulnerability.png",
+      "category": "Previews",
+      "bytes": 1517293,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/UpdateCharacterCatalog.png",
+      "category": "Previews",
+      "bytes": 369762,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/UpdateLevelSelect.png",
+      "category": "Previews",
+      "bytes": 198484,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/candidate-design-preview/expected-curves.png",
+      "category": "Previews",
+      "bytes": 178561,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/core-defense-preview-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1483234,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/growth-preview-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1472270,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/task-timed-preview-1280x720.png",
+      "category": "Previews",
+      "bytes": 785072,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/telemetry-preview-1280x720.png",
+      "category": "Previews",
+      "bytes": 825226,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/telemetry-preview-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1432273,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/telemetry-preview-1920x1080.png",
+      "category": "Previews",
+      "bytes": 1830026,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/map-strength/telemetry-preview-packaged-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1405382,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/saboteur_texture/after_heat_upperbody.png",
+      "category": "Previews",
+      "bytes": 657778,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/saboteur_texture/after_repair_upperbody.png",
+      "category": "Previews",
+      "bytes": 1233685,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/saboteur_texture/after_unlit_upperbody.png",
+      "category": "Previews",
+      "bytes": 562162,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Development/saboteur_texture/before_upperbody.png",
+      "category": "Previews",
+      "bytes": 1245898,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/CharacterCatalog.png",
+      "category": "Previews",
+      "bytes": 389271,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/DefenseCatalog.png",
+      "category": "Previews",
+      "bytes": 422060,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/GrowthBattle.png",
+      "category": "Previews",
+      "bytes": 1474793,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/Home.png",
+      "category": "Previews",
+      "bytes": 1919829,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/LevelSelect.png",
+      "category": "Previews",
+      "bytes": 198072,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/balance-audit/final/evolution-curves.png",
+      "category": "Previews",
+      "bytes": 164546,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/balance-audit/final/first-minute-curves.png",
+      "category": "Previews",
+      "bytes": 139108,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/balance-audit/final/investment-efficiency.png",
+      "category": "Previews",
+      "bytes": 165728,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/campaign-pressure/native/CampaignPressure.png",
+      "category": "Previews",
+      "bytes": 1352610,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/core-defense-narrow-1280x720.png",
+      "category": "Previews",
+      "bytes": 878051,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/core-defense-packaged.png",
+      "category": "Previews",
+      "bytes": 1484775,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/all-nine-maps-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 227869,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-01-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 33460,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-02-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 33693,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-03-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 36732,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-04-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 35462,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-05-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 34105,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-06-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 34260,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-07-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 36321,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-08-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 36465,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/maps/map-09-core-defense-1.png",
+      "category": "Previews",
+      "bytes": 35567,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/playtest-review/combat-timeline.png",
+      "category": "Previews",
+      "bytes": 120686,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/playtest-review/opening-map-legacy-0f3cc4886481f12d6.png",
+      "category": "Previews",
+      "bytes": 49282,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/playtest-review/tower-contributions.png",
+      "category": "Previews",
+      "bytes": 60963,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/core-defense/playtests/pressure-curves.svg",
+      "category": "Previews",
+      "bytes": 34838,
+      "type": ".svg"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/normal-hp-review/boss-health.png",
+      "category": "Previews",
+      "bytes": 236903,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/normal-hp-review/priest-mechanism.png",
+      "category": "Previews",
+      "bytes": 221826,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/split-target-review/boss-health.png",
+      "category": "Previews",
+      "bytes": 239416,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/split-target-review/priest-diagnostic.png",
+      "category": "Previews",
+      "bytes": 185222,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/split-target-review/priest-mechanism.png",
+      "category": "Previews",
+      "bytes": 164835,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/elite-bosses/visual-only-seeded-preview.png",
+      "category": "Previews",
+      "bytes": 1623884,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-fire-fix/before-ghost-visual/Guardian_FireBlocked_1280x800.png",
+      "category": "Previews",
+      "bytes": 923939,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-fire-fix/final/render-1600/Guardian_FireBlocked_1600x1000.png",
+      "category": "Previews",
+      "bytes": 1417310,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-fire-fix/final/render-1600/Guardian_ShieldThrow_1600x1000.png",
+      "category": "Previews",
+      "bytes": 1410494,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-fire-fix/ghost-first-review/Guardian_FireBlocked_1600x1000.png",
+      "category": "Previews",
+      "bytes": 1405753,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-fire-fix/ghost-first-review/Guardian_ShieldThrow_1600x1000.png",
+      "category": "Previews",
+      "bytes": 1424251,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-support/editor-first/GuardianSupport.png",
+      "category": "Previews",
+      "bytes": 1450229,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/guardian-support/final/GuardianSupport.png",
+      "category": "Previews",
+      "bytes": 1469411,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Briar.png",
+      "category": "Previews",
+      "bytes": 1467569,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Cluster.png",
+      "category": "Previews",
+      "bytes": 1457258,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Corn.png",
+      "category": "Previews",
+      "bytes": 1430400,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_GhostShield.png",
+      "category": "Previews",
+      "bytes": 1463160,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Heavy.png",
+      "category": "Previews",
+      "bytes": 1422547,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Props.png",
+      "category": "Previews",
+      "bytes": 1442241,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/handcrafted-kit/Kit_Shields.png",
+      "category": "Previews",
+      "bytes": 1469030,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/Models_before_face_fill.png",
+      "category": "Previews",
+      "bytes": 1498652,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/Models_personal_fill_rejected.png",
+      "category": "Previews",
+      "bytes": 1500058,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Farm.png",
+      "category": "Previews",
+      "bytes": 1513378,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Forecast.png",
+      "category": "Previews",
+      "bytes": 1374017,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Harvest.png",
+      "category": "Previews",
+      "bytes": 1360250,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Menu.png",
+      "category": "Previews",
+      "bytes": 1312462,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Models.png",
+      "category": "Previews",
+      "bytes": 1528475,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Prepare-1280x800.png",
+      "category": "Previews",
+      "bytes": 890217,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Prepare-1920x1080.png",
+      "category": "Previews",
+      "bytes": 1767409,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Prepare.png",
+      "category": "Previews",
+      "bytes": 1364604,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_campaign/Props.png",
+      "category": "Previews",
+      "bytes": 1535060,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_frontend_campaign/Specialties.png",
+      "category": "Previews",
+      "bytes": 1332871,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/history/pre_frontend_campaign/Supports.png",
+      "category": "Previews",
+      "bytes": 1542246,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material/healing-flight.png",
+      "category": "Previews",
+      "bytes": 1520743,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material/healing-impact.png",
+      "category": "Previews",
+      "bytes": 1508407,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material/hive-charges.png",
+      "category": "Previews",
+      "bytes": 1489168,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material/hive-detail.png",
+      "category": "Previews",
+      "bytes": 1535410,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v2/healing-flight.png",
+      "category": "Previews",
+      "bytes": 1591347,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v2/healing-impact.png",
+      "category": "Previews",
+      "bytes": 1575158,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v2/hive-charges.png",
+      "category": "Previews",
+      "bytes": 1562754,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v2/hive-detail.png",
+      "category": "Previews",
+      "bytes": 1602882,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v3/HealingFlight.png",
+      "category": "Previews",
+      "bytes": 1587841,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v3/HealingImpact.png",
+      "category": "Previews",
+      "bytes": 1572563,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v3/HealingStorage.png",
+      "category": "Previews",
+      "bytes": 1559371,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v3/LotusDetail.png",
+      "category": "Previews",
+      "bytes": 1600095,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/lotus-material-v3/LotusEmpty.png",
+      "category": "Previews",
+      "bytes": 1491957,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mac-three-slots/MacSaveSlots.png",
+      "category": "Previews",
+      "bytes": 1910086,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/maintenance/EarlierMaintenanceUI.png",
+      "category": "Previews",
+      "bytes": 1430126,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/map-strength/all-tower-scores.png",
+      "category": "Previews",
+      "bytes": 191890,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/map-strength/late-maps.png",
+      "category": "Previews",
+      "bytes": 84658,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/map-strength/late-wave-timing.png",
+      "category": "Previews",
+      "bytes": 172483,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearArmed.png",
+      "category": "Previews",
+      "bytes": 1399642,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearArmedDim.png",
+      "category": "Previews",
+      "bytes": 1406504,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearBlast.png",
+      "category": "Previews",
+      "bytes": 1401551,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearCloud.png",
+      "category": "Previews",
+      "bytes": 1417205,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearFlight.png",
+      "category": "Previews",
+      "bytes": 1363725,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/NuclearRadiation.png",
+      "category": "Previews",
+      "bytes": 1400029,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/QueenBlinkEmpowered.png",
+      "category": "Previews",
+      "bytes": 1485999,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/mortar-queen-audio/native/QueenBlinkNormal.png",
+      "category": "Previews",
+      "bytes": 1489281,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/CrowdAfterWall.png",
+      "category": "Previews",
+      "bytes": 1582931,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/CrowdWall.png",
+      "category": "Previews",
+      "bytes": 1484372,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/native/CrowdAfterWall.png",
+      "category": "Previews",
+      "bytes": 1567553,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/native/CrowdWall.png",
+      "category": "Previews",
+      "bytes": 1503460,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/rejected-two-column/CrowdAfterWall.png",
+      "category": "Previews",
+      "bytes": 1524367,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/rejected-two-column/CrowdWall.png",
+      "category": "Previews",
+      "bytes": 1484168,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/rejected-wide-contact/CrowdAfterWall.png",
+      "category": "Previews",
+      "bytes": 1518285,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/movement-fix/rejected-wide-contact/CrowdWall.png",
+      "category": "Previews",
+      "bytes": 1509648,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_Beam4Chain.png",
+      "category": "Previews",
+      "bytes": 1482483,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_Cluster.png",
+      "category": "Previews",
+      "bytes": 1475259,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_Fission.png",
+      "category": "Previews",
+      "bytes": 1505297,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_Fusion.png",
+      "category": "Previews",
+      "bytes": 1514750,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_FusionWarhead.png",
+      "category": "Previews",
+      "bytes": 1491270,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/final/Ordnance_Mixed20.png",
+      "category": "Previews",
+      "bytes": 1826136,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/first-review/Ordnance_Beam4Chain.png",
+      "category": "Previews",
+      "bytes": 1469291,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/first-review/Ordnance_Cluster.png",
+      "category": "Previews",
+      "bytes": 1471239,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/first-review/Ordnance_Fission.png",
+      "category": "Previews",
+      "bytes": 1448299,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/first-review/Ordnance_Fusion.png",
+      "category": "Previews",
+      "bytes": 1460655,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/first-review/Ordnance_Mixed20.png",
+      "category": "Previews",
+      "bytes": 1491572,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/material-review/Ordnance_Cluster.png",
+      "category": "Previews",
+      "bytes": 1475342,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/material-review/Ordnance_FusionWarhead.png",
+      "category": "Previews",
+      "bytes": 1503478,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ordnance/material-review/grey-cluster-before-final-binding.png",
+      "category": "Previews",
+      "bytes": 1471876,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/playtest-latest/combat-timeline.png",
+      "category": "Previews",
+      "bytes": 183500,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/playtest-latest/tower-contributions.png",
+      "category": "Previews",
+      "bytes": 160683,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/playtest-latest/wave-summary.png",
+      "category": "Previews",
+      "bytes": 52183,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-crowd/final/Priest15_PassedBend.png",
+      "category": "Previews",
+      "bytes": 1454322,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-crowd/final/Priest15_PortalMoving.png",
+      "category": "Previews",
+      "bytes": 1442637,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-cycle/final/priest-normal-cycle.png",
+      "category": "Previews",
+      "bytes": 379723,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-cycle/screenshots/Priest_Charged.png",
+      "category": "Previews",
+      "bytes": 1694623,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-cycle/screenshots/Priest_Revive_Target.png",
+      "category": "Previews",
+      "bytes": 1689690,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-cycle/screenshots/Priest_Weak.png",
+      "category": "Previews",
+      "bytes": 1704010,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/final/Priest_Charged.png",
+      "category": "Previews",
+      "bytes": 1679464,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/final/Priest_Revive_Target.png",
+      "category": "Previews",
+      "bytes": 1689051,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/final/Priest_Weak.png",
+      "category": "Previews",
+      "bytes": 1673508,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/iteration1/Priest_Charged.png",
+      "category": "Previews",
+      "bytes": 1686839,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/iteration1/Priest_Revive_Target.png",
+      "category": "Previews",
+      "bytes": 1698399,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/priest-presentation/iteration1/Priest_Weak.png",
+      "category": "Previews",
+      "bytes": 1685226,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-blink/QueenBlinkEmpowered.png",
+      "category": "Previews",
+      "bytes": 1485998,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-blink/QueenBlinkNormal.png",
+      "category": "Previews",
+      "bytes": 1487094,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/HealingFlight.png",
+      "category": "Previews",
+      "bytes": 1365329,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/HealingImpact.png",
+      "category": "Previews",
+      "bytes": 1375053,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/HealingStorage.png",
+      "category": "Previews",
+      "bytes": 1325770,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/NuclearArmed.png",
+      "category": "Previews",
+      "bytes": 1388851,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/NuclearBlast.png",
+      "category": "Previews",
+      "bytes": 1409786,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/NuclearFlight.png",
+      "category": "Previews",
+      "bytes": 1363059,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/queen-nuclear-update/native/NuclearRadiation.png",
+      "category": "Previews",
+      "bytes": 1400525,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigFarmhand1.png",
+      "category": "Previews",
+      "bytes": 367448,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigFarmhand2.png",
+      "category": "Previews",
+      "bytes": 366804,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigFarmhand3.png",
+      "category": "Previews",
+      "bytes": 367230,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigRunner1.png",
+      "category": "Previews",
+      "bytes": 368870,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigRunner2.png",
+      "category": "Previews",
+      "bytes": 367040,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/rig-binding/RigRunner3.png",
+      "category": "Previews",
+      "bytes": 369016,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/audit/evolution-curves.png",
+      "category": "Previews",
+      "bytes": 164510,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/audit/first-minute-curves.png",
+      "category": "Previews",
+      "bytes": 139203,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/audit/investment-efficiency.png",
+      "category": "Previews",
+      "bytes": 165593,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/candidate/expected-curves.png",
+      "category": "Previews",
+      "bytes": 185198,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/captures/statistics-detail-1280x720.png",
+      "category": "Previews",
+      "bytes": 80811,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/captures/statistics-side-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1413669,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/captures/statistics-side-1920x1080.png",
+      "category": "Previews",
+      "bytes": 1811652,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/density/density-curves.png",
+      "category": "Previews",
+      "bytes": 166888,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/statistics/final/playtest-example/pressure-curves.svg",
+      "category": "Previews",
+      "bytes": 473,
+      "type": ".svg"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/all-nine-maps.png",
+      "category": "Previews",
+      "bytes": 225608,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-01.png",
+      "category": "Previews",
+      "bytes": 33546,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-02.png",
+      "category": "Previews",
+      "bytes": 33779,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-03.png",
+      "category": "Previews",
+      "bytes": 36844,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-04.png",
+      "category": "Previews",
+      "bytes": 35546,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-05.png",
+      "category": "Previews",
+      "bytes": 34220,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-06.png",
+      "category": "Previews",
+      "bytes": 34295,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-07.png",
+      "category": "Previews",
+      "bytes": 36435,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-08.png",
+      "category": "Previews",
+      "bytes": 36574,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/map-09.png",
+      "category": "Previews",
+      "bytes": 35650,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/task-panel-1280x720.png",
+      "category": "Previews",
+      "bytes": 790335,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/task-panel-1600x1000.png",
+      "category": "Previews",
+      "bytes": 1365046,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/task-strategy/task-panel-1920x1080.png",
+      "category": "Previews",
+      "bytes": 1786056,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Queen4_vs_Queen5.png",
+      "category": "Previews",
+      "bytes": 1402031,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Queen5_EnchantedSlash_Vulnerability.png",
+      "category": "Previews",
+      "bytes": 1587477,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Queen5_Finisher_Impact.png",
+      "category": "Previews",
+      "bytes": 1570119,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Queen5_Finisher_Windup.png",
+      "category": "Previews",
+      "bytes": 1497728,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Queen5_King_Enchantment.png",
+      "category": "Previews",
+      "bytes": 1512497,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Threat_Blessing_Rescue.png",
+      "category": "Previews",
+      "bytes": 1413524,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/final/Threat_Portal_Blessing.png",
+      "category": "Previews",
+      "bytes": 1439191,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/first-review/Queen4_vs_Queen5.png",
+      "category": "Previews",
+      "bytes": 1346501,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/first-review/Queen5_VerticalSting_Vulnerability.png",
+      "category": "Previews",
+      "bytes": 1455451,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/first-review/Threat_Blessing_Rescue.png",
+      "category": "Previews",
+      "bytes": 1396910,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/threat-support/first-review/Threat_Portal_Blessing.png",
+      "category": "Previews",
+      "bytes": 1398260,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/three-maps-specialties/BeeEvolutionsBattle.png",
+      "category": "Previews",
+      "bytes": 1511605,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/three-maps-specialties/HealingApiary.png",
+      "category": "Previews",
+      "bytes": 420382,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/three-maps-specialties/RoyalHive.png",
+      "category": "Previews",
+      "bytes": 440911,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/three-maps-specialties/ThreeMapSelect.png",
+      "category": "Previews",
+      "bytes": 149645,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Briar.png",
+      "category": "Previews",
+      "bytes": 1589210,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Bulwark.png",
+      "category": "Previews",
+      "bytes": 1589746,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Corona.png",
+      "category": "Previews",
+      "bytes": 1529589,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Flower.png",
+      "category": "Previews",
+      "bytes": 1550583,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Harvest.png",
+      "category": "Previews",
+      "bytes": 1539181,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Sanctuary.png",
+      "category": "Previews",
+      "bytes": 1561695,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/Evolution_Solar.png",
+      "category": "Previews",
+      "bytes": 1555601,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/before-continuity/Evolution_Corona.png",
+      "category": "Previews",
+      "bytes": 1535467,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/before-continuity/Evolution_Flower.png",
+      "category": "Previews",
+      "bytes": 1559467,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/before-continuity/Evolution_Harvest.png",
+      "category": "Previews",
+      "bytes": 1554341,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/before-continuity/Evolution_Sanctuary.png",
+      "category": "Previews",
+      "bytes": 1545471,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/tier5-evolution/before-continuity/Evolution_Solar.png",
+      "category": "Previews",
+      "bytes": 1556436,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Book_Details.png",
+      "category": "Previews",
+      "bytes": 417678,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Book_Priest.png",
+      "category": "Previews",
+      "bytes": 339588,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Book_Queen.png",
+      "category": "Previews",
+      "bytes": 375791,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Combat_Queen-1280x800.png",
+      "category": "Previews",
+      "bytes": 1026193,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Combat_Queen-2560x1600.png",
+      "category": "Previews",
+      "bytes": 3738430,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Combat_Queen.png",
+      "category": "Previews",
+      "bytes": 1543416,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Details.png",
+      "category": "Previews",
+      "bytes": 1270123,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Home.png",
+      "category": "Previews",
+      "bytes": 1897103,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Layout_Details-1280x800.png",
+      "category": "Previews",
+      "bytes": 840429,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Layout_Details-2560x1600.png",
+      "category": "Previews",
+      "bytes": 3024471,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Levels.png",
+      "category": "Previews",
+      "bytes": 91350,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Locked.png",
+      "category": "Previews",
+      "bytes": 1564360,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_More.png",
+      "category": "Previews",
+      "bytes": 1550487,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Prepare-1280x800.png",
+      "category": "Previews",
+      "bytes": 1004137,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Prepare-2560x1600.png",
+      "category": "Previews",
+      "bytes": 3786232,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Prepare.png",
+      "category": "Previews",
+      "bytes": 1546761,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Priest_Details.png",
+      "category": "Previews",
+      "bytes": 1280643,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Scarecrow.png",
+      "category": "Previews",
+      "bytes": 1534221,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/final/UI_Unlock.png",
+      "category": "Previews",
+      "bytes": 1044078,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Book_Details.png",
+      "category": "Previews",
+      "bytes": 340961,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Book_Priest.png",
+      "category": "Previews",
+      "bytes": 339732,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Book_Queen.png",
+      "category": "Previews",
+      "bytes": 410906,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Combat_Queen.png",
+      "category": "Previews",
+      "bytes": 1527097,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Details.png",
+      "category": "Previews",
+      "bytes": 1271732,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Levels.png",
+      "category": "Previews",
+      "bytes": 91959,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Locked.png",
+      "category": "Previews",
+      "bytes": 1543449,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_More.png",
+      "category": "Previews",
+      "bytes": 1519660,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Prepare.png",
+      "category": "Previews",
+      "bytes": 1564401,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Priest_Details.png",
+      "category": "Previews",
+      "bytes": 1245964,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Scarecrow.png",
+      "category": "Previews",
+      "bytes": 1547181,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/ui-clarity/first-review/UI_Unlock.png",
+      "category": "Previews",
+      "bytes": 1042897,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/unlock-feedback/UnlockCatalog.png",
+      "category": "Previews",
+      "bytes": 399650,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/unlock-feedback/UnlockEffects.png",
+      "category": "Previews",
+      "bytes": 1524268,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/unlock-feedback/UnlockLevelRewards.png",
+      "category": "Previews",
+      "bytes": 155698,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/unlock-feedback/UnlockLockedUpgrade.png",
+      "category": "Previews",
+      "bytes": 1301438,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/unlock-feedback/UnlockPopup.png",
+      "category": "Previews",
+      "bytes": 913103,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/wall-growth/final/Wall5_Briar.png",
+      "category": "Previews",
+      "bytes": 1466123,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/wall-growth/final/Wall5_Rampart.png",
+      "category": "Previews",
+      "bytes": 1453580,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/weapon-and-crop/HealingFlowEarly.png",
+      "category": "Previews",
+      "bytes": 1413126,
+      "type": ".png"
+    },
+    {
+      "path": "Previews/Validation/weapon-and-crop/HealingFlowLate.png",
+      "category": "Previews",
+      "bytes": 1420760,
+      "type": ".png"
+    }
+  ],
+  "runtime_imports": "Content/Pigsty",
+  "image_aspect_ratio": "preserved"
+}

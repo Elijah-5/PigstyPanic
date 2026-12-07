@@ -1,0 +1,1 @@
+Game VFX sprite texture, one simple chunky low-poly corn leaf shard, white grayscale faceted surface, pointed ends, curved silhouette, no stem or extra objects, no outline, no text, fully isolated on transparent background. Used as tintable small falling leaf particle.

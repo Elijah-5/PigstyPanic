@@ -1,0 +1,42 @@
+{
+  "archived_at_utc": "2026-12-05T02:35:02.506500+00:00",
+  "source_snapshot_sha256": {
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/PigstyGameplay.Build.cs": "110e027c9b7b893450f86e26fd333852f86be8879e014aaba7bd0c52b8f4b16a",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyGameplay.cpp": "ab3e9a100d9e4db8af744877594cde2262fbc75e663f570415a7f2884949239d",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyIndicators.cpp": "84c2f993ecdeddd52e5c8e5f8da6b204fb00e2c82a884567676428b357b3b500",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyPlayer.cpp": "da7c2cbbd2e77c031a76fae6474140f4dd019449256c98a56446bf2fc885f7d4",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstySmoke.cpp": "900765fa5ec6c6d88438e6515454da28cf299229932b94e39880f4788b483b5e",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyTypes.cpp": "d3e82db7cbe5f1fc7911f4d06c7f8f3c4cf977ac2e53f6f33425a0165276faa5",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyUI.cpp": "1884629766625bd5a3162a9076de9e1586d5c60feabc63729c3a40ad427557a2",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyWorld.cpp": "0cd58e32dca3b8bfddeff83a77fde4db5c986650994a222ef49cb5c99f8aca7e",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyPlayer.h": "466e2396a6a332232b107296a67bbe92bb41851103b5119ee3660acb9d96e388",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyTypes.h": "6f10464f1e1f8fe3a3df84a218c1523f9ff904ca24d16ba37b1134819e261df2",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyWorld.h": "6076478c60088f142b34595e5f4e4eb7bb3d2fff94fe702ec666fc1292b9d2a5",
+    "Config/DefaultEngine.ini": "bd88abf4a8d48943ff6dc47c0da7835870e7a113884cc0c344e07d9b6605c715",
+    "Config/DefaultGame.ini": "ba5108fb39631460b4f1944ab5ae61af4a2522d6488b467f1dbe43b4903eded6",
+    "Config/DefaultInput.ini": "a5c10125e5e148d5fdc336504b2c7b075c105af1f65a61fc77c97a4fcfe430db",
+    "PigstyPanic.uproject": "dd3433709eb909d0ccd6acd409842339c2347664579744fc36e88417352053d5",
+    "Content/Pigsty/Data/DA_Balance.uasset": "f3cd2391f7d074c9cb99a87af16ce8ea6a09224c48be5970d6a532624ef6a074"
+  },
+  "report_modified_utc": {
+    "rules": "2026-12-05T02:27:47.706683+00:00",
+    "victory": "2026-12-05T02:28:03.295158+00:00",
+    "budget": "2026-12-05T02:28:17.151840+00:00",
+    "defeat": "2026-12-05T02:28:25.738074+00:00",
+    "input": "2026-12-05T02:32:53.995697+00:00",
+    "restart": "2026-12-05T02:28:40.894318+00:00",
+    "motion": "2026-12-05T02:33:03.948932+00:00",
+    "models": "2026-12-05T02:33:11.165652+00:00",
+    "props": "2026-12-05T02:28:19.510422+00:00",
+    "capture": "2026-12-05T02:29:55.627594+00:00",
+    "stress": "2026-12-05T02:34:55.513427+00:00",
+    "prepare": "2026-12-05T02:28:38.374749+00:00",
+    "forecast": "2026-12-05T02:28:58.005023+00:00",
+    "harvest": "2026-12-05T02:33:30.570761+00:00",
+    "menu": "2026-12-05T02:29:36.132994+00:00",
+    "prepare-1280x800": "2026-12-05T02:34:15.054251+00:00",
+    "prepare-1920x1080": "2026-12-05T02:33:05.390154+00:00"
+  },
+  "note": "Source hashes describe the archive-time snapshot. Reports retain their individual execution timestamps; this is not a packaged-app validation.",
+  "packaged_app_tested": false
+}

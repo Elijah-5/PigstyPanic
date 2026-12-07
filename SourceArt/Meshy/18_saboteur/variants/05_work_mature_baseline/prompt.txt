@@ -1,0 +1,17 @@
+Use case: precise-object-edit
+Asset type: Pigsty Panic low-poly character, work-shorts modeling reference.
+
+The input image is the EDIT TARGET and the authoritative template for ALL proportions, skin colors and neck dimensions.
+
+Edit ONLY the facial features to make this fictional male worker visibly a mature adult around 30 years old: slightly firmer adult brow, somewhat narrower upper eyelids, adult cheek and jaw surface planes, and neat subtle dark beard stubble around the mouth and chin. Preserve the original head outline, original head size, hairstyle, goggles and expression's friendly character. Keep facial changes INSIDE the existing face area. Do not extend the chin down or lengthen the face.
+
+Everything outside the face should remain visually unchanged:
+- Exactly the same compact cartoon head-to-body ratio and same silhouette.
+- Exactly the same SHORT SLENDER NECK. Keep the original neck width and neck-to-shoulder transition; do not enlarge neck or trapezius muscles.
+- Exactly the same light warm peach-pink skin palette throughout the entire image. Do not shift toward yellow, brown, grey or tan; preserve the original lighting and skin saturation.
+- Same shoulder width, torso length, arm and hand size, leg length, knee heights and chunky boot proportions.
+- Same ordinary opaque loose black work SHORTS and belt, same fingerless gloves, goggles and boots.
+- Same diagonal work strap, exactly three orange fire canisters in the same positions.
+- Keep the outfit practical and the presentation nonsexual, with no added accessories or jewelry.
+
+Same neutral A-pose, centered full-body composition, white background, full hair and boot soles visible, bright soft lighting and faint ground shadow. Same simple matte low-poly shading. No redesign of the body, no realism upgrade, no extra views, text or labels. The goal is the original game style with a mature face, not a different body.

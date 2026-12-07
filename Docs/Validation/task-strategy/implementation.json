@@ -1,0 +1,629 @@
+{
+  "version": "candidate-v3-task-strategy-1",
+  "scope": "Task interface and strategic map geometry; no combat balance changes",
+  "balance_stages_unchanged": 46,
+  "maps": [
+    {
+      "map": 1,
+      "levels": "1-3",
+      "name": "Meadow farm",
+      "length_change": [
+        -0.042,
+        0.174
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 7.072463768115939,
+          "cell": [
+            12,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 8,
+          "best_window_m": 10.333333333333332,
+          "cell": [
+            12,
+            11
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 8,
+          "best_window_m": 9.459770114942534,
+          "cell": [
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 2,
+      "levels": "4-6",
+      "name": "Orchard loop",
+      "length_change": [
+        -0.053,
+        0.174
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 7.072463768115939,
+          "cell": [
+            12,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 8,
+          "best_window_m": 10.333333333333334,
+          "cell": [
+            12,
+            10
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 8,
+          "best_window_m": 9.405797101449274,
+          "cell": [
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 3,
+      "levels": "7-9",
+      "name": "Three-way fields",
+      "length_change": [
+        -0.042,
+        -0.087,
+        0.19
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 11,
+          "best_window_m": 10.287356321839086,
+          "cell": [
+            8,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 9,
+          "best_window_m": 10.333333333333334,
+          "cell": [
+            15,
+            10
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 15,
+          "best_window_m": 11.405797101449277,
+          "cell": [
+            11,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 4,
+      "levels": "10",
+      "name": "Harvest crossroads",
+      "length_change": [
+        0.19,
+        0.2
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 7.126436781609199,
+          "cell": [
+            11,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 8,
+          "best_window_m": 10.333333333333334,
+          "cell": [
+            11,
+            10
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 8,
+          "best_window_m": 9.405797101449274,
+          "cell": [
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 5,
+      "levels": "11",
+      "name": "Haymill siege",
+      "length_change": [
+        0.167,
+        0.15
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 8.965517241379315,
+          "cell": [
+            11,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 4,
+          "best_window_m": 7.072463768115941,
+          "cell": [
+            12,
+            11
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 5,
+          "best_window_m": 9.405797101449274,
+          "cell": [
+            11,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 6,
+      "levels": "12",
+      "name": "Irrigation divide",
+      "length_change": [
+        0.19,
+        0.2
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 3,
+          "best_window_m": 7.072463768115939,
+          "cell": [
+            12,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 4,
+          "best_window_m": 7.0,
+          "cell": [
+            11,
+            10
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 3,
+          "best_window_m": 7.830917874396134,
+          "cell": [
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 7,
+      "levels": "13",
+      "name": "Orchard trifork",
+      "length_change": [
+        0.048,
+        0.0,
+        0.077
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 11,
+          "best_window_m": 10.287356321839086,
+          "cell": [
+            9,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 9,
+          "best_window_m": 9.275362318840576,
+          "cell": [
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 17,
+          "best_window_m": 13.287356321839086,
+          "cell": [
+            14,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 8,
+      "levels": "14",
+      "name": "Sanctuary fields",
+      "length_change": [
+        0.0,
+        -0.125,
+        0.0
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 8.965517241379315,
+          "cell": [
+            9,
+            15
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 4,
+          "best_window_m": 7.2692307692307665,
+          "cell": [
+            15,
+            11
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 11,
+          "best_window_m": 13.282051282051286,
+          "cell": [
+            14,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "map": 9,
+      "levels": "15",
+      "name": "Final harvest",
+      "length_change": [
+        0.143,
+        0.0,
+        0.2
+      ],
+      "overlapping_road_cells": 0,
+      "zones": [
+        {
+          "phase": "front",
+          "reference_sites": 6,
+          "best_window_m": 8.307692307692305,
+          "cell": [
+            10,
+            12
+          ]
+        },
+        {
+          "phase": "middle",
+          "reference_sites": 6,
+          "best_window_m": 7.304347826086953,
+          "cell": [
+            15,
+            9
+          ]
+        },
+        {
+          "phase": "rear",
+          "reference_sites": 6,
+          "best_window_m": 8.991304347826082,
+          "cell": [
+            11,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "task_ui": {
+    "compact_clickable_chip": true,
+    "expanded_fields": [
+      "action",
+      "progress",
+      "reward",
+      "availability",
+      "rules",
+      "locate"
+    ],
+    "appearance_banner_seconds": 3.5,
+    "locate_seconds": 5,
+    "does_not_pause": true,
+    "dismiss": [
+      "button",
+      "close",
+      "Escape",
+      "right click",
+      "outside click"
+    ]
+  },
+  "validation_scope": {
+    "opening_playthrough": false,
+    "wave_playthrough": false,
+    "full_campaign": false,
+    "developer_checks": [
+      "all nine maps grid audit",
+      "task state and click handling",
+      "three UI resolutions",
+      "packaged basic checks"
+    ]
+  },
+  "native_coverage": [
+    {
+      "map": 0,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 0,
+      "stage": "middle",
+      "shared_sites": 8,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 0,
+      "stage": "rear",
+      "shared_sites": 7,
+      "best_window_m": 9.333333015441895,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 1,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 1,
+      "stage": "middle",
+      "shared_sites": 8,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 1,
+      "stage": "rear",
+      "shared_sites": 7,
+      "best_window_m": 9.333333015441895,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 2,
+      "stage": "front",
+      "shared_sites": 11,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 2,
+      "stage": "middle",
+      "shared_sites": 9,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 2,
+      "stage": "rear",
+      "shared_sites": 10,
+      "best_window_m": 11.083334922790527,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 3,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 3,
+      "stage": "middle",
+      "shared_sites": 8,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 3,
+      "stage": "rear",
+      "shared_sites": 8,
+      "best_window_m": 9.449999809265137,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 4,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 8.808332443237305,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 4,
+      "stage": "middle",
+      "shared_sites": 4,
+      "best_window_m": 6.883332252502441,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 4,
+      "stage": "rear",
+      "shared_sites": 5,
+      "best_window_m": 9.333333015441895,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 5,
+      "stage": "front",
+      "shared_sites": 3,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 5,
+      "stage": "middle",
+      "shared_sites": 4,
+      "best_window_m": 7.116666793823242,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 5,
+      "stage": "rear",
+      "shared_sites": 3,
+      "best_window_m": 7.6999993324279785,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 6,
+      "stage": "front",
+      "shared_sites": 11,
+      "best_window_m": 10.383334159851074,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 6,
+      "stage": "middle",
+      "shared_sites": 8,
+      "best_window_m": 9.216666221618652,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 6,
+      "stage": "rear",
+      "shared_sites": 7,
+      "best_window_m": 12.950003623962402,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 7,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 8.5166654586792,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 7,
+      "stage": "middle",
+      "shared_sites": 4,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 7,
+      "stage": "rear",
+      "shared_sites": 6,
+      "best_window_m": 12.950003623962402,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 8,
+      "stage": "front",
+      "shared_sites": 6,
+      "best_window_m": 8.04999828338623,
+      "lane_a": 0,
+      "lane_b": 1
+    },
+    {
+      "map": 8,
+      "stage": "middle",
+      "shared_sites": 6,
+      "best_window_m": 6.999998569488525,
+      "lane_a": 1,
+      "lane_b": 2
+    },
+    {
+      "map": 8,
+      "stage": "rear",
+      "shared_sites": 3,
+      "best_window_m": 9.09999942779541,
+      "lane_a": 0,
+      "lane_b": 1
+    }
+  ],
+  "basic_checks": [
+    {
+      "report": "task-strategy-basic-packaged.json",
+      "passed": true,
+      "checks": 18
+    },
+    {
+      "report": "map-stats-basic-packaged.json",
+      "passed": true,
+      "checks": 15
+    },
+    {
+      "report": "task-timed-preview-packaged-1280x720.json",
+      "passed": true,
+      "checks": 1
+    }
+  ]
+}

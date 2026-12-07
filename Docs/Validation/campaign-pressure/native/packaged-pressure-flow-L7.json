@@ -1,0 +1,27 @@
+{
+	"scenario": "pressure-flow",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 100.03215026855469,
+	"level": 7,
+	"wave": 3,
+	"corn": 9970,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		}
+	],
+	"defeated": 0,
+	"sty_health": 9997280,
+	"checks": [
+		"pressure fixture places a legal wall at the actual lane-zero combat reference",
+		"the real scheduler deploys every third-wave formation without entrance deadlock",
+		"all three authored entrances actually deploy their teams",
+		"the guard escort threatens one legal wall with multiple attackers, peak 9",
+		"real outer-road combat arrivals overlap: 36.4 / 37.4 seconds"
+	],
+	"failures": []
+}

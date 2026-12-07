@@ -1,0 +1,81 @@
+{
+  "BaseColor": {
+    "source_sha256": "a1b71a32cb600fd734b6d750f518479356f8afb3bfdafc4c751fafab25bfc088",
+    "fixed_sha256": "e475a8a4df56281f0a0d3bb97a087ed08ec85f87d4cf33f6e0570f879f0172b2",
+    "width": 2048,
+    "height": 2048,
+    "outside_region_changed_pixels": 0,
+    "before_sample": [
+      235,
+      172,
+      122
+    ],
+    "after_sample": [
+      253,
+      179,
+      134
+    ]
+  },
+  "Normal": {
+    "source_sha256": "f289090d6bf2534b1beb0c3a4182f86f6d0ba9269463159fb45885846baef7c9",
+    "fixed_sha256": "6643740c7b2604b9c7a4095d9e1631764080991b6d54ebbdab59a58c2fffda03",
+    "width": 2048,
+    "height": 2048,
+    "outside_region_changed_pixels": 0,
+    "before_sample": [
+      125,
+      162,
+      250
+    ],
+    "after_sample": [
+      127,
+      128,
+      255
+    ]
+  },
+  "Roughness": {
+    "source_sha256": "0a45c2cfc05f68dde2ccc41c65bcb0a99d6ee45d121df0db406b1b2bc2d02e39",
+    "fixed_sha256": "f113a3c9356464d8a3aa092d60272eea30b9c1ffb0f26480a0686a7f23417cfa",
+    "width": 2048,
+    "height": 2048,
+    "outside_region_changed_pixels": 0,
+    "before_sample": [
+      216,
+      216,
+      216
+    ],
+    "after_sample": [
+      219,
+      219,
+      219
+    ]
+  },
+  "geometry": {
+    "original_triangles": 6264,
+    "prepared_triangles": 6264,
+    "added_sweat_triangles": 0,
+    "material_slots": 1,
+    "original_vertices_unchanged": true,
+    "original_uvs_unchanged": true,
+    "original_uv_sha256": "c88329e72f2ce27a447dab9e192392f7e58bfdfa9e5f1f805e8c29bafda7cc87",
+    "heat_colored_loops": 377,
+    "vertex_color_layers": 1,
+    "sweat": [],
+    "blush_tint": {
+      "green_reduction": 0.26,
+      "blue_reduction": 0.1
+    },
+    "source_rigged": false,
+    "repair_uv_pixel_bounds_top_left": [
+      966,
+      482,
+      1086,
+      586
+    ],
+    "repair_feather_pixels": 4,
+    "ai_repair_is_local_only": true,
+    "original_source_retained": true
+  },
+  "glb_vertex_colors": true,
+  "glb_triangles": 6264
+}

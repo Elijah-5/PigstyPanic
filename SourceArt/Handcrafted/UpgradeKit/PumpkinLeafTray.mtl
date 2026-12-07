@@ -1,0 +1,9 @@
+newmtl LeafEdge
+Kd 0.2 0.43 0.05
+illum 2
+Ns 30
+
+newmtl LeafGreen
+Kd 0.1 0.29 0.025
+illum 2
+Ns 30

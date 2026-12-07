@@ -1,0 +1,149 @@
+{
+  "scenario": "telemetry-stress",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 8.30401611328125,
+  "level": 15,
+  "wave": 1,
+  "corn": 90100,
+  "loadout": [
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 455
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 2,
+      "invested": 605
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 450
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 435
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 450
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 435
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 1,
+      "invested": 605
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 2,
+      "invested": 530
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 455
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 2,
+      "invested": 530
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 455
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 2,
+      "invested": 605
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 450
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 435
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 450
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 435
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 1,
+      "invested": 605
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 2,
+      "invested": 530
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 455
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 2,
+      "invested": 530
+    }
+  ],
+  "defeated": 0,
+  "sty_health": 400,
+  "average_fps": 119.99329466057715,
+  "p95_frame_ms": 9.244207292795181,
+  "sampled_frames": 840,
+  "cpu": "Apple M1 Max",
+  "resolution": "1600x1000",
+  "checks": [
+    "statistics stress uses twenty normally purchased mixed defenses",
+    "stress observes independent hits while floating display stays bounded",
+    "statistics, damage numbers and twenty towers maintain thirty average rendered FPS in the short frozen-crowd fixture"
+  ],
+  "failures": [],
+  "tested_executable": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app/Contents/MacOS/PigstyPanic",
+  "tested_executable_sha256": "30206f4e56445bbf618a82f0409680ba080bdcd455fa2b26fba2cc0f25b04119",
+  "process_exit_code": 0,
+  "rendered": true,
+  "viewport": "1600x1000"
+}

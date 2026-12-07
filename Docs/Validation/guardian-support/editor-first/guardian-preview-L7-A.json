@@ -1,0 +1,43 @@
+{
+	"scenario": "guardian-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 9.004084587097168,
+	"level": 7,
+	"wave": 0,
+	"corn": 18780,
+	"loadout": [
+		{
+			"kind": 6,
+			"tier": 4,
+			"branch": 2,
+			"invested": 460
+		},
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 1,
+			"invested": 250
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 1,
+			"tier": 1,
+			"branch": 0,
+			"invested": 60
+		}
+	],
+	"defeated": 4,
+	"sty_health": 400,
+	"checks": [
+		"seven-defense serialized roster validates: ",
+		"the supplied reduced guardian model is bound",
+		"rendered guardian, mud jet, seven-card toolbar and healing support"
+	],
+	"failures": []
+}

@@ -1,0 +1,91 @@
+{
+  "A": [
+    {
+      "case": 0,
+      "kind": 0,
+      "t": 28.666568756103516,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 20000,
+      "sty_hp": 400,
+      "revivals": 0
+    },
+    {
+      "case": 1,
+      "kind": 2,
+      "t": 102.19915771484375,
+      "result": "sty_lost",
+      "hp_remaining": 9284.26171875,
+      "hp_max": 60000,
+      "sty_hp": 0,
+      "revivals": 0
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 43.50929260253906,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 20000,
+      "sty_hp": 400,
+      "revivals": 0
+    },
+    {
+      "case": 3,
+      "kind": 6,
+      "t": 29.839706420898438,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 22000,
+      "sty_hp": 400,
+      "revivals": 0
+    }
+  ],
+  "B": [
+    {
+      "case": 0,
+      "kind": 0,
+      "t": 38.0330924987793,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 20000,
+      "sty_hp": 274,
+      "revivals": 0
+    },
+    {
+      "case": 1,
+      "kind": 2,
+      "t": 95.1998062133789,
+      "result": "sty_lost",
+      "hp_remaining": 26586.09375,
+      "hp_max": 60000,
+      "sty_hp": 0,
+      "revivals": 0
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 57.57896423339844,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 20000,
+      "sty_hp": 400,
+      "revivals": 0
+    },
+    {
+      "case": 3,
+      "kind": 6,
+      "t": 41.70890808105469,
+      "result": "defeated",
+      "hp_remaining": 0,
+      "hp_max": 22000,
+      "sty_hp": 400,
+      "revivals": 0
+    }
+  ],
+  "scope": "paid local encounter; normal tower and sty HP; full-health escorts; no initial priest seals; no manual repair; budget resets between bosses",
+  "priest_charged": true,
+  "priest_revived": false,
+  "priest_weakness_entered": false,
+  "both_guard_tests_failed": true
+}

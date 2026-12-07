@@ -1,0 +1,14 @@
+newmtl LeafGreen
+Kd 0.1 0.29 0.025
+illum 2
+Ns 30
+
+newmtl PumpkinOrange
+Kd 0.9 0.23 0.015
+illum 2
+Ns 30
+
+newmtl PumpkinShade
+Kd 0.72 0.155 0.009
+illum 2
+Ns 30

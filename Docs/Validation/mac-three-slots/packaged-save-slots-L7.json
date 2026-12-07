@@ -1,0 +1,24 @@
+{
+	"scenario": "save-slots",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 320,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"bundled current-progress seed deserializes in this build",
+		"slot one saves existing campaign progress",
+		"slot two starts a separate fresh campaign",
+		"testing slot unlocks all ten levels and all character ranks",
+		"testing slot unlocks every defense and specialty without changing combat budgets",
+		"switching back preserves all original campaign progress",
+		"second campaign persists independently across slot switches",
+		"campaign reload reads the selected slot from disk",
+		"home save buttons switch to the fully unlocked testing slot"
+	],
+	"failures": []
+}

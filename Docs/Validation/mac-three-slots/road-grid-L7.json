@@ -1,0 +1,31 @@
+{
+	"scenario": "road-grid",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 4970,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"visible road tiles are exactly one construction cell wide",
+		"map 1: every free off-road cell accepts a tower, without hidden shoulders",
+		"map 1: each road cell accepts one hay wall and rejects ordinary towers",
+		"map 2: every free off-road cell accepts a tower, without hidden shoulders",
+		"map 2: each road cell accepts one hay wall and rejects ordinary towers",
+		"map 3: every free off-road cell accepts a tower, without hidden shoulders",
+		"map 3: each road cell accepts one hay wall and rejects ordinary towers",
+		"staggered column centers and largest body radius fit inside one road cell",
+		"one placed hay wall blocks the complete route for every column"
+	],
+	"failures": []
+}

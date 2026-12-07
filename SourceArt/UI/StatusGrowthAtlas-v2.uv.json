@@ -1,0 +1,128 @@
+{
+  "NectarReady": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 0,
+    "uv_min": [
+      0.0,
+      0.0
+    ],
+    "uv_max": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "NectarEmpty": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 1,
+    "uv_min": [
+      0.3333333333333333,
+      0.0
+    ],
+    "uv_max": [
+      0.6666666666666666,
+      0.3333333333333333
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "BeamCharge": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 2,
+    "uv_min": [
+      0.6666666666666666,
+      0.0
+    ],
+    "uv_max": [
+      1.0,
+      0.3333333333333333
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "Fatigue": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 3,
+    "uv_min": [
+      0.0,
+      0.3333333333333333
+    ],
+    "uv_max": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "BriarVulnerability": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 4,
+    "uv_min": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "uv_max": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "ApiaryHaste": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 5,
+    "uv_min": [
+      0.6666666666666666,
+      0.3333333333333333
+    ],
+    "uv_max": [
+      1.0,
+      0.6666666666666666
+    ],
+    "aspect": 1,
+    "reserved": false
+  },
+  "CriticalChance": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 6,
+    "uv_min": [
+      0.0,
+      0.6666666666666666
+    ],
+    "uv_max": [
+      0.3333333333333333,
+      1.0
+    ],
+    "aspect": 1,
+    "reserved": true
+  },
+  "CriticalDamage": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 7,
+    "uv_min": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "uv_max": [
+      0.6666666666666666,
+      1.0
+    ],
+    "aspect": 1,
+    "reserved": true
+  },
+  "Repel": {
+    "atlas": "StatusGrowthAtlasV2",
+    "index": 8,
+    "uv_min": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "uv_max": [
+      1.0,
+      1.0
+    ],
+    "aspect": 1,
+    "reserved": false
+  }
+}

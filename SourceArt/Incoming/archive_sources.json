@@ -1,0 +1,450 @@
+[
+  {
+    "slot": "01_pig",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.zip",
+    "sha256": "e61513e5b4020877d684567497abb7705b6df87897c796a4a3d78905a2acf7ef",
+    "file": "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+      "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.png",
+      "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_metallic.png",
+      "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_normal.png",
+      "Meshy_AI_Daisy_the_Happy_Pig_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 1445
+        },
+        {
+          "polygons": 2894,
+          "triangles": 2894
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "02_farmhand",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.zip",
+    "sha256": "0102cf5c646ac43db9bb02a0729b72966645d9ac1c1e9282fccf89d2f5d0cb00",
+    "file": "Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+      "Meshy_AI_Sunlit_Apron_Boy_20261205_texture.png",
+      "Meshy_AI_Sunlit_Apron_Boy_20261205_texture_metallic.png",
+      "Meshy_AI_Sunlit_Apron_Boy_20261205_texture_normal.png",
+      "Meshy_AI_Sunlit_Apron_Boy_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/02_farmhand/Meshy_AI_Sunlit_Apron_Boy_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2783
+        },
+        {
+          "polygons": 5606,
+          "triangles": 5606
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "03_runner",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Orange_Headband_Hero_20261205_texture.zip",
+    "sha256": "01dccd1603170a30bad4f65cb1e48c801c13764859857f39b43942c033e77c6a",
+    "file": "Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+      "Meshy_AI_Orange_Headband_Hero_20261205_texture.png",
+      "Meshy_AI_Orange_Headband_Hero_20261205_texture_metallic.png",
+      "Meshy_AI_Orange_Headband_Hero_20261205_texture_normal.png",
+      "Meshy_AI_Orange_Headband_Hero_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/03_runner/Meshy_AI_Orange_Headband_Hero_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2357
+        },
+        {
+          "polygons": 4730,
+          "triangles": 4730
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "04_heavy",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.zip",
+    "sha256": "3698a3425289f91494ebc6ec3cbb3368e05fa82a0243b62619812059d6b2f26c",
+    "file": "Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+      "Meshy_AI_Brave_Little_Blacksmith_20261205_texture.png",
+      "Meshy_AI_Brave_Little_Blacksmith_20261205_texture_metallic.png",
+      "Meshy_AI_Brave_Little_Blacksmith_20261205_texture_normal.png",
+      "Meshy_AI_Brave_Little_Blacksmith_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/04_heavy/Meshy_AI_Brave_Little_Blacksmith_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2827
+        },
+        {
+          "polygons": 5690,
+          "triangles": 5690
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "05_captain",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunstone_Squire_20261205_texture.zip",
+    "sha256": "bbc1f40dc2bccb736804e879c5ff8d6bcc8cfc84abcfb494a461e32cbf68a88a",
+    "file": "Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+      "Meshy_AI_Sunstone_Squire_20261205_texture.png",
+      "Meshy_AI_Sunstone_Squire_20261205_texture_metallic.png",
+      "Meshy_AI_Sunstone_Squire_20261205_texture_normal.png",
+      "Meshy_AI_Sunstone_Squire_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/05_captain/Meshy_AI_Sunstone_Squire_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2819
+        },
+        {
+          "polygons": 5682,
+          "triangles": 5682
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "06_pigsty",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Little_Pig_Barn_20261205_texture.zip",
+    "sha256": "8581c8458adb809169005191d5b5ff9100a887d662294f3f88fb1a498dac7382",
+    "file": "Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+      "Meshy_AI_Little_Pig_Barn_20261205_texture.png",
+      "Meshy_AI_Little_Pig_Barn_20261205_texture_metallic.png",
+      "Meshy_AI_Little_Pig_Barn_20261205_texture_normal.png",
+      "Meshy_AI_Little_Pig_Barn_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 1796
+        },
+        {
+          "polygons": 3588,
+          "triangles": 3588
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "07_corn_launcher",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Cob_Cannon_20261205_texture.zip",
+    "sha256": "c8e46c64e9719b9c12678e2b7d15a8416011c95f2c179c1ee8b0c5a4ac268c54",
+    "file": "Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+      "Meshy_AI_Cob_Cannon_20261205_texture.png",
+      "Meshy_AI_Cob_Cannon_20261205_texture_metallic.png",
+      "Meshy_AI_Cob_Cannon_20261205_texture_normal.png",
+      "Meshy_AI_Cob_Cannon_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2048
+        },
+        {
+          "polygons": 4112,
+          "triangles": 4112
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "08_pumpkin_mortar",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Pumpkin_Cannon_20261205_texture.zip",
+    "sha256": "09d1b032a535dc1982be462c6a38a6ed40735db64c1f749ed942fcc44f9ae608",
+    "file": "Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+      "Meshy_AI_Pumpkin_Cannon_20261205_texture.png",
+      "Meshy_AI_Pumpkin_Cannon_20261205_texture_metallic.png",
+      "Meshy_AI_Pumpkin_Cannon_20261205_texture_normal.png",
+      "Meshy_AI_Pumpkin_Cannon_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 1421
+        },
+        {
+          "polygons": 2846,
+          "triangles": 2846
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "09_corn_patch",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Corn_Patch_Diorama_20261205_texture.zip",
+    "sha256": "1fc770414a83833c22d6f889a34fe39e5a8a6c5fb8425e0bd98ba9f0fe09d920",
+    "file": "Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+      "Meshy_AI_Corn_Patch_Diorama_20261205_texture.png",
+      "Meshy_AI_Corn_Patch_Diorama_20261205_texture_metallic.png",
+      "Meshy_AI_Corn_Patch_Diorama_20261205_texture_normal.png",
+      "Meshy_AI_Corn_Patch_Diorama_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 3824
+        },
+        {
+          "polygons": 7676,
+          "triangles": 7676
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "10_priest",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Solar_Champion_20261205_texture.zip",
+    "sha256": "e1d891e7d91238185669be618945ba5b4950c4a322658248fdbc71587af48f94",
+    "file": "Meshy_AI_Solar_Champion_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Solar_Champion_20261205_texture.fbx",
+      "Meshy_AI_Solar_Champion_20261205_texture.png",
+      "Meshy_AI_Solar_Champion_20261205_texture_metallic.png",
+      "Meshy_AI_Solar_Champion_20261205_texture_normal.png",
+      "Meshy_AI_Solar_Champion_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/10_priest/Meshy_AI_Solar_Champion_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2941
+        },
+        {
+          "polygons": 5954,
+          "triangles": 5954
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "11_slinger",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Brave_Village_Adventurer_20261205_texture.zip",
+    "sha256": "d4fed92588963fe63639449014c74754485ccd06c2dde46164e9726b35b1fda5",
+    "file": "Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx",
+      "Meshy_AI_Brave_Village_Adventurer_20261205_texture.png",
+      "Meshy_AI_Brave_Village_Adventurer_20261205_texture_metallic.png",
+      "Meshy_AI_Brave_Village_Adventurer_20261205_texture_normal.png",
+      "Meshy_AI_Brave_Village_Adventurer_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/11_slinger/Meshy_AI_Brave_Village_Adventurer_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2886
+        },
+        {
+          "polygons": 5780,
+          "triangles": 5780
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "12_mud_sprinkler",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.zip",
+    "sha256": "d1b1c8682a8024263930b9e0d3863a394a46755173c47986b8dbe0a63a564595",
+    "file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+      "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.png",
+      "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_metallic.png",
+      "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_normal.png",
+      "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 2076
+        },
+        {
+          "polygons": 4160,
+          "triangles": 4160
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "13_beehive",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Golden_Honey_Hive_20261205_texture.zip",
+    "sha256": "8827c32d83d80e7d3500f35500a4c12b0bda6badf6de5ebbf6aff06e1c0f6e24",
+    "file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+      "Meshy_AI_Golden_Honey_Hive_20261205_texture.png",
+      "Meshy_AI_Golden_Honey_Hive_20261205_texture_metallic.png",
+      "Meshy_AI_Golden_Honey_Hive_20261205_texture_normal.png",
+      "Meshy_AI_Golden_Honey_Hive_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 1865
+        },
+        {
+          "polygons": 3774,
+          "triangles": 3774
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  },
+  {
+    "slot": "14_bee",
+    "archive": "/Users/linjingyang/Downloads/Meshy_AI_Sunny_Bumblejoy_20261205_texture.zip",
+    "sha256": "5c50c43d7ad98b89372a84ab38c63cbdbb8abb61fca5cba70c24f4cf63b4c6cf",
+    "file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+    "files": [
+      "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+      "Meshy_AI_Sunny_Bumblejoy_20261205_texture.png",
+      "Meshy_AI_Sunny_Bumblejoy_20261205_texture_metallic.png",
+      "Meshy_AI_Sunny_Bumblejoy_20261205_texture_normal.png",
+      "Meshy_AI_Sunny_Bumblejoy_20261205_texture_roughness.png"
+    ],
+    "metrics": {
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/Incoming/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+      "binary": true,
+      "version": 7400,
+      "geometry": [
+        {
+          "vertices": 1418
+        },
+        {
+          "polygons": 2832,
+          "triangles": 2832
+        }
+      ],
+      "mesh_count": 1,
+      "animation_stacks": 0,
+      "deformers": 0,
+      "skeleton_markers": [],
+      "has_skin": false
+    }
+  }
+]

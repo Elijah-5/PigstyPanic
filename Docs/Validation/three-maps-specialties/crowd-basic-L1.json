@@ -1,0 +1,26 @@
+{
+	"scenario": "crowd-basic",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 25.033294677734375,
+	"level": 1,
+	"wave": 1,
+	"corn": 19970,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"crowd fixture builds a wall on the active map",
+		"crowd produces at least eight real melee attackers instead of a two-person queue; peak 9",
+		"wall melee capacity never exceeds ten actual attackers",
+		"wall receives real attacks and prevents route bypass"
+	],
+	"failures": []
+}

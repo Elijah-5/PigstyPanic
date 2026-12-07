@@ -1,0 +1,1 @@
+{"source":"Codex-authored vector paths","runtime":"UPigstySymbol native Slate vectors; no raster textures","cells":["Repel","Briar","Fatigue"],"cell_size":[64,64],"aspect_ratio":"1:1 for every individual icon","notes":"Uses existing UI ink and line style. No image generation or new models."}

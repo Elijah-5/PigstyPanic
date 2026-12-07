@@ -1,0 +1,26 @@
+{
+	"scenario": "input",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 1.6333330869674683,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"native UMG tree is attached to viewport",
+		"D key moves the pig through Enhanced Input",
+		"pig lands and moves in Walking mode",
+		"UMG card click selects a building without spending corn",
+		"world pointer leaves the toolbar before placing",
+		"controller building path places and charges once",
+		"single placement exits building and locks the new defense selection",
+		"selected defense remains upgradeable after pointer leaves it",
+		"cancel clears build selection",
+		"controller starts the next wave",
+		"pause stops the game world",
+		"resume clears world pause"
+	],
+	"failures": []
+}

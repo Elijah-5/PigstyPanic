@@ -1,0 +1,15 @@
+{
+  "source": "Original Codex-authored vector paths",
+  "runtime": "Matching native Slate symbols",
+  "cells": [
+    "Beam",
+    "Cluster",
+    "Solar"
+  ],
+  "cell_size": [
+    64,
+    64
+  ],
+  "aspect_ratio": "1:1 for each icon",
+  "bitmap_generation": false
+}

@@ -1,0 +1,18 @@
+{
+	"scenario": "progress",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.20000000298023224,
+	"wave": 0,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"fresh campaign starts with only the initial blueprints",
+		"first victory unlocks the second level and mortar",
+		"second victory unlocks launcher specialties",
+		"local SaveGame roundtrip preserves completed levels and unlocks"
+	],
+	"failures": []
+}

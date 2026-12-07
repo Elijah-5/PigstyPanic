@@ -1,0 +1,23 @@
+{
+	"scenario": "wall-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 4.3099398612976074,
+	"level": 15,
+	"wave": 0,
+	"corn": 9970,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 5,
+			"branch": 2,
+			"invested": 30
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"native fifth-tier thorn wall and compact vulnerability badges render"
+	],
+	"failures": []
+}

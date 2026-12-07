@@ -1,0 +1,16 @@
+{
+  "identical_positions_and_uv0": true,
+  "geometry_uv0_hash": "38b7ee69464a094f8e930c909db9ad35823b881c271f1d9f79ed81cbd22f0062",
+  "source_triangles": 1800,
+  "derived_triangles": 1800,
+  "material_sections": 7,
+  "true_translucent_glass": [
+    "M_LotusGlassEmpty",
+    "M_LotusGlassFilled"
+  ],
+  "opaque_caps": [
+    "M_LotusPetalDormant",
+    "M_LotusPetalCharged"
+  ],
+  "original_frame_material": "M_LotusHealing"
+}

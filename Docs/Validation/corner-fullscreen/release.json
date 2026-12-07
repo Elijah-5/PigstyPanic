@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-05T12:43:05.031901+00:00",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app",
+  "binary_sha256": "8e5d4f7f381bebdd8c932cf99afbd3057c07150a731517fa154cf6a73b22ace8",
+  "native_checks": {
+    "packaged-corner-regression-L7": 14,
+    "packaged-crowd-motion-L6": 20,
+    "packaged-queen-blink-rules-L7": 10,
+    "packaged-frontend-fullscreen-input": 17
+  },
+  "total_native_checks": 61,
+  "legacy_save_unchanged": true,
+  "save_slots": [
+    "existing campaign",
+    "new campaign",
+    "all-unlocked testing"
+  ],
+  "retina_capable": true,
+  "fullscreen_verified": "macOS native WindowedFullscreen at DPI 2, 3456x2168; Cocoa origin (0,66) matches Slate",
+  "wave_design_only": true,
+  "new_enchanted_impacts": [
+    30,
+    20,
+    15,
+    8
+  ],
+  "poison_dps_unchanged": true,
+  "codesign_deep_strict_verified": true,
+  "archive": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic-Mac-CornerFullscreenFix.zip",
+  "archive_size_bytes": 186110834,
+  "archive_sha256": "db5338163e2eb703564c572b7e52da666744fb9724e84fdd381ce94e75869220"
+}

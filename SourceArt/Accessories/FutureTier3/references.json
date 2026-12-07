@@ -1,0 +1,72 @@
+[
+  {
+    "name": "01_crop_healing",
+    "file": "SourceArt/Accessories/FutureTier3/01_crop_healing/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/01_crop_healing/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "02_crop_collector",
+    "file": "SourceArt/Accessories/FutureTier3/02_crop_collector/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/02_crop_collector/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "03_cannon_piercer",
+    "file": "SourceArt/Accessories/FutureTier3/03_cannon_piercer/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/03_cannon_piercer/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "04_cannon_rapid",
+    "file": "SourceArt/Accessories/FutureTier3/04_cannon_rapid/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/04_cannon_rapid/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "05_hay_fortified",
+    "file": "SourceArt/Accessories/FutureTier3/05_hay_fortified/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/05_hay_fortified/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "06_hay_thorns",
+    "file": "SourceArt/Accessories/FutureTier3/06_hay_thorns/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/06_hay_thorns/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "07_mortar_heavy",
+    "file": "SourceArt/Accessories/FutureTier3/07_mortar_heavy/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/07_mortar_heavy/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "08_mortar_scatter",
+    "file": "SourceArt/Accessories/FutureTier3/08_mortar_scatter/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/08_mortar_scatter/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "09_mud_deep",
+    "file": "SourceArt/Accessories/FutureTier3/09_mud_deep/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/09_mud_deep/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  },
+  {
+    "name": "10_mud_wide",
+    "file": "SourceArt/Accessories/FutureTier3/10_mud_wide/main.png",
+    "prompt": "SourceArt/Accessories/FutureTier3/10_mud_wide/main.prompt.txt",
+    "model_imported": false,
+    "target_triangles": "300–600 (reference target, Meshy output requires reduction)"
+  }
+]

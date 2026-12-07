@@ -1,0 +1,71 @@
+{
+  "shared_materials": [
+    "BriarHook",
+    "BriarStraw",
+    "BriarWood",
+    "BulwarkStraw",
+    "BulwarkWood",
+    "Calyx",
+    "Copper",
+    "CoronaBase",
+    "CoronaBody",
+    "DarkWood",
+    "FlowerBase",
+    "FlowerBody",
+    "FocusSolar",
+    "GoldCrystal",
+    "HarvestBase",
+    "HarvestBody",
+    "HoneyAmber",
+    "HoneyCell",
+    "HoneyGold",
+    "IVBriarStraw",
+    "IVBulwarkStraw",
+    "IVCoronaBody",
+    "IVFlowerBody",
+    "IVHalo",
+    "IVSanctuaryBody",
+    "IVSolarBase",
+    "IVSolarBody",
+    "IVWallWood",
+    "JadeLeaf",
+    "PumpkinAmber",
+    "RepeatHarvest",
+    "RootStone",
+    "SanctuaryAura",
+    "SanctuaryBody",
+    "SanctuaryWood",
+    "SolarBase",
+    "SolarBody",
+    "SolarHalo",
+    "VentEnergy"
+  ],
+  "meshes": [
+    {
+      "mesh": "EvolutionLeaf",
+      "triangles": 22
+    },
+    {
+      "mesh": "CalyxLeaf",
+      "triangles": 68
+    },
+    {
+      "mesh": "RootStone",
+      "triangles": 52
+    },
+    {
+      "mesh": "SolarHalo",
+      "triangles": 72
+    },
+    {
+      "mesh": "HoneyRiver",
+      "triangles": 28
+    }
+  ],
+  "new_lights": 0,
+  "gameplay_data_modified": false,
+  "imagegen_masks_max_size": 512,
+  "weapon_line_policy": "single actor-wide continuous level-set; independent of local mesh pivots and face normals",
+  "hive_placement": "radial intersections with the supplied original mesh; per-cell outward normals and flattened inlay depth",
+  "coordinate_policy": "Weapon level-set lines are continuous in actor coordinates; face normals and component pivots do not reset the pattern. Walls and hive keep their accepted source-mask themes."
+}

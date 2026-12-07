@@ -1,0 +1,36 @@
+{
+  "schema": "pigsty.strength-profile.v2",
+  "version": 2,
+  "scenario_weights": {
+    "normal": 0.2,
+    "fast": 0.15,
+    "dense": 0.2,
+    "armor": 0.15,
+    "holy": 0.15,
+    "fire": 0.1,
+    "economy": 0.05
+  },
+  "outcome_weights": {
+    "threat": 0.6,
+    "assets": 0.3,
+    "economy": 0.1
+  },
+  "minimum_reference_gain": 0.01,
+  "minimum_coverage": 0.75,
+  "review_band": 0.25,
+  "note": "Freeze weights before comparisons; range uses observed exposure. V1 samples are not valid V2 scores. Auxiliary efficacy comes from paired team outcomes, not HP-to-DPS conversion.",
+  "review_min": 80,
+  "review_max": 125,
+  "horizon_weights": {
+    "60": 0.3,
+    "240": 0.7
+  },
+  "background_weights": {
+    "corn-wall": 0.25,
+    "mortar-wall": 0.25,
+    "no-wall": 0.25,
+    "projectile-cover": 0.25
+  },
+  "marginal_review_min": 0.75,
+  "marginal_review_max": 1.35
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "slot": "09_corn_patch",
+    "moving": "/Game/Pigsty/Models/09_corn_patch/Parts/Crops.Crops",
+    "base": "/Game/Pigsty/Models/09_corn_patch/Parts/Soil.Soil",
+    "height_cm": 140,
+    "scale": 0.7355100836389562,
+    "pivot": "<Struct 'Vector' (0x35d038c90) {x: 0.000000, y: 0.000000, z: 0.000000}>",
+    "origin_z": 0.0
+  },
+  {
+    "slot": "07_corn_launcher",
+    "moving": "/Game/Pigsty/Models/07_corn_launcher/Parts/Barrel.Barrel",
+    "base": "/Game/Pigsty/Models/07_corn_launcher/Parts/Base.Base",
+    "height_cm": 150,
+    "scale": 0.7881990160822138,
+    "pivot": "<Struct 'Vector' (0x3330f7100) {x: 0.072017, y: 0.004273, z: 69.000000}>",
+    "origin_z": 0.0
+  },
+  {
+    "slot": "08_pumpkin_mortar",
+    "moving": "/Game/Pigsty/Models/08_pumpkin_mortar/Parts/Barrel.Barrel",
+    "base": "/Game/Pigsty/Models/08_pumpkin_mortar/Parts/Base.Base",
+    "height_cm": 150,
+    "scale": 0.7871283882276328,
+    "pivot": "<Struct 'Vector' (0x35d038a60) {x: 1.759320, y: 1.060418, z: 69.000000}>",
+    "origin_z": 0.0
+  },
+  {
+    "slot": "12_mud_sprinkler",
+    "moving": "/Game/Pigsty/Models/12_mud_sprinkler/Parts/Head.Head",
+    "base": "/Game/Pigsty/Models/12_mud_sprinkler/Parts/Base.Base",
+    "height_cm": 150,
+    "scale": 0.7885297730670767,
+    "pivot": "<Struct 'Vector' (0x35d038bf0) {x: -0.004098, y: 4.208530, z: 118.500000}>",
+    "origin_z": 0.0
+  },
+  {
+    "slot": "13_beehive",
+    "moving": "/Game/Pigsty/Models/13_beehive/Parts/Hive.Hive",
+    "base": "/Game/Pigsty/Models/13_beehive/Parts/Base.Base",
+    "height_cm": 150,
+    "scale": 0.7875097228058543,
+    "pivot": "<Struct 'Vector' (0x35d038ce0) {x: -0.062483, y: 0.029458, z: 40.500000}>",
+    "origin_z": 0.0
+  },
+  {
+    "slot": "14_bee",
+    "parts": [
+      "Body",
+      "WingLeft",
+      "WingRight"
+    ],
+    "height_cm": 32,
+    "scale": 0.19514532783411412
+  }
+]

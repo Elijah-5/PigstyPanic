@@ -1,0 +1,351 @@
+{
+  "parts": {
+    "09_corn_patch": {
+      "Soil": {
+        "file": "SourceArt/Derived/09_corn_patch/Soil.fbx",
+        "vertices": 653,
+        "polygons": 1079,
+        "bounds": [
+          [
+            -0.7413941025733948,
+            -0.7225802540779114,
+            -0.9516487121582031
+          ],
+          [
+            0.743608295917511,
+            0.7064061760902405,
+            -0.562519371509552
+          ]
+        ]
+      },
+      "Crops": {
+        "file": "SourceArt/Derived/09_corn_patch/Crops.fbx",
+        "vertices": 3397,
+        "polygons": 6619,
+        "bounds": [
+          [
+            -0.8488099575042725,
+            -0.8659111261367798,
+            -0.6503145694732666
+          ],
+          [
+            0.8502832055091858,
+            0.8686719536781311,
+            0.9517920613288879
+          ]
+        ]
+      },
+      "CornCob": {
+        "file": "SourceArt/Derived/09_corn_patch/CornCob.fbx",
+        "vertices": 376,
+        "polygons": 674,
+        "color_region_polygons": 672,
+        "regions": [
+          672,
+          650,
+          614,
+          13,
+          4,
+          4,
+          2,
+          2
+        ]
+      }
+    },
+    "07_corn_launcher": {
+      "Base": {
+        "file": "SourceArt/Derived/07_corn_launcher/Base.fbx",
+        "vertices": 724,
+        "polygons": 1407,
+        "bounds": [
+          [
+            -0.5804994702339172,
+            -0.6490302681922913,
+            -0.9527873396873474
+          ],
+          [
+            0.7047188878059387,
+            0.6494380831718445,
+            0.06195729970932007
+          ]
+        ]
+      },
+      "Barrel": {
+        "file": "SourceArt/Derived/07_corn_launcher/Barrel.fbx",
+        "vertices": 1364,
+        "polygons": 2710,
+        "bounds": [
+          [
+            -0.9179615378379822,
+            -0.4499993622303009,
+            -0.17714446783065796
+          ],
+          [
+            0.9161341190338135,
+            0.4501076936721802,
+            0.9502853155136108
+          ]
+        ]
+      }
+    },
+    "08_pumpkin_mortar": {
+      "Base": {
+        "file": "SourceArt/Derived/08_pumpkin_mortar/Base.fbx",
+        "vertices": 584,
+        "polygons": 1127,
+        "bounds": [
+          [
+            -0.7787049412727356,
+            -0.6574493050575256,
+            -0.9517712593078613
+          ],
+          [
+            0.7782981991767883,
+            0.7811386585235596,
+            -0.2245803028345108
+          ]
+        ]
+      },
+      "Barrel": {
+        "file": "SourceArt/Derived/08_pumpkin_mortar/Barrel.fbx",
+        "vertices": 883,
+        "polygons": 1724,
+        "bounds": [
+          [
+            -0.7131742238998413,
+            -0.7794557213783264,
+            -0.4057830572128296
+          ],
+          [
+            0.6862302422523499,
+            0.734753429889679,
+            0.9538899064064026
+          ]
+        ]
+      }
+    },
+    "12_mud_sprinkler": {
+      "Base": {
+        "file": "SourceArt/Derived/12_mud_sprinkler/Base.fbx",
+        "vertices": 1772,
+        "polygons": 3536,
+        "bounds": [
+          [
+            -0.6253376007080078,
+            -0.6553245782852173,
+            -0.9510255455970764
+          ],
+          [
+            0.6249804496765137,
+            0.6550796031951904,
+            0.6925795674324036
+          ]
+        ],
+        "source_file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+        "source_polygons": 4160,
+        "original_faces": 3536,
+        "uv_preserved": true
+      },
+      "Head": {
+        "file": "SourceArt/Derived/12_mud_sprinkler/Head.fbx",
+        "vertices": 322,
+        "polygons": 624,
+        "bounds": [
+          [
+            -0.598786473274231,
+            -0.2265612632036209,
+            0.4284539520740509
+          ],
+          [
+            0.5986825227737427,
+            0.11981728672981262,
+            0.9512487649917603
+          ]
+        ],
+        "source_file": "Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.fbx",
+        "source_polygons": 4160,
+        "original_faces": 624,
+        "uv_preserved": true
+      }
+    },
+    "13_beehive": {
+      "Base": {
+        "file": "SourceArt/Derived/13_beehive/Base.fbx",
+        "vertices": 886,
+        "polygons": 1743,
+        "bounds": [
+          [
+            -0.6591315269470215,
+            -0.6633967161178589,
+            -0.952710747718811
+          ],
+          [
+            0.6550049781799316,
+            0.6649836897850037,
+            -0.3345196545124054
+          ]
+        ],
+        "source_file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+        "source_polygons": 3774,
+        "original_faces": 1742,
+        "uv_preserved": true
+      },
+      "Hive": {
+        "file": "SourceArt/Derived/13_beehive/Hive.fbx",
+        "vertices": 1056,
+        "polygons": 2033,
+        "bounds": [
+          [
+            -0.6591315269470215,
+            -0.6633967161178589,
+            -0.5061367750167847
+          ],
+          [
+            0.6583834290504456,
+            0.6649836897850037,
+            0.9520276188850403
+          ]
+        ],
+        "source_file": "Meshy_AI_Golden_Honey_Hive_20261205_texture.fbx",
+        "source_polygons": 3774,
+        "original_faces": 2032,
+        "uv_preserved": true
+      }
+    },
+    "14_bee": {
+      "Body": {
+        "file": "SourceArt/Derived/14_bee/Body.fbx",
+        "vertices": 1152,
+        "polygons": 2266,
+        "bounds": [
+          [
+            -0.507350742816925,
+            -0.8192071914672852,
+            -0.8199889659881592
+          ],
+          [
+            0.5070773363113403,
+            0.8422273993492126,
+            0.6999043226242065
+          ]
+        ],
+        "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+        "source_polygons": 2832,
+        "original_faces": 2264,
+        "uv_preserved": true
+      },
+      "WingLeft": {
+        "file": "SourceArt/Derived/14_bee/WingLeft.fbx",
+        "vertices": 157,
+        "polygons": 291,
+        "bounds": [
+          [
+            -0.9563934803009033,
+            -0.22658532857894897,
+            0.10474614799022675
+          ],
+          [
+            -0.2089068740606308,
+            0.3197941780090332,
+            0.8198146224021912
+          ]
+        ],
+        "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+        "source_polygons": 2832,
+        "original_faces": 290,
+        "uv_preserved": true
+      },
+      "WingRight": {
+        "file": "SourceArt/Derived/14_bee/WingRight.fbx",
+        "vertices": 149,
+        "polygons": 279,
+        "bounds": [
+          [
+            0.2081596553325653,
+            -0.2255631685256958,
+            0.10154443979263306
+          ],
+          [
+            0.9526333212852478,
+            0.3189024031162262,
+            0.8194053769111633
+          ]
+        ],
+        "source_file": "Meshy_AI_Sunny_Bumblejoy_20261205_texture.fbx",
+        "source_polygons": 2832,
+        "original_faces": 278,
+        "uv_preserved": true
+      }
+    }
+  },
+  "rigs": {
+    "02_farmhand": {
+      "mesh": "SourceArt/Derived/02_farmhand/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/02_farmhand/Idle.fbx",
+        "walk": "SourceArt/Derived/02_farmhand/Walk.fbx",
+        "attack": "SourceArt/Derived/02_farmhand/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2783,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    },
+    "03_runner": {
+      "mesh": "SourceArt/Derived/03_runner/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/03_runner/Idle.fbx",
+        "walk": "SourceArt/Derived/03_runner/Walk.fbx",
+        "attack": "SourceArt/Derived/03_runner/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2357,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    },
+    "04_heavy": {
+      "mesh": "SourceArt/Derived/04_heavy/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/04_heavy/Idle.fbx",
+        "walk": "SourceArt/Derived/04_heavy/Walk.fbx",
+        "attack": "SourceArt/Derived/04_heavy/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2827,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    },
+    "05_captain": {
+      "mesh": "SourceArt/Derived/05_captain/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/05_captain/Idle.fbx",
+        "walk": "SourceArt/Derived/05_captain/Walk.fbx",
+        "attack": "SourceArt/Derived/05_captain/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2819,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    },
+    "10_priest": {
+      "mesh": "SourceArt/Derived/10_priest/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/10_priest/Idle.fbx",
+        "walk": "SourceArt/Derived/10_priest/Walk.fbx",
+        "attack": "SourceArt/Derived/10_priest/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2941,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    },
+    "11_slinger": {
+      "mesh": "SourceArt/Derived/11_slinger/Humanoid.fbx",
+      "clips": {
+        "idle": "SourceArt/Derived/11_slinger/Idle.fbx",
+        "walk": "SourceArt/Derived/11_slinger/Walk.fbx",
+        "attack": "SourceArt/Derived/11_slinger/Attack.fbx"
+      },
+      "bones": 14,
+      "vertices": 2886,
+      "note": "Shared procedural gait and spatial skin weights; inspect animated clothing and foot contact."
+    }
+  },
+  "segmentation_reference": "SourceArt/Reference/BlacksmithHigh/source.json",
+  "reference_use": "Normalized part boundaries guide shoulder, elbow, wrist and neck proportions. Runtime meshes remain the original low-poly topology."
+}

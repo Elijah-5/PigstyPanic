@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Asset type: technical game-model ALBEDO UV texture repair. The input is a flat 2048 by 2048 UV atlas, not a character illustration.
+
+Edit ONLY the small anomalous yellow-tan quadrilateral on a peach skin island near pixel coordinates x=980..1075 and y=490..575, measured from the TOP LEFT of the square image. This small area sits just below a small silver-grey circular detail. The tan patch has an unnaturally straight rectangular edge and should be the same warm light peach skin color as the adjacent skin at x=1080,y=540 and x=1040,y=580. Remove the rectangular yellow discoloration and blend naturally into the existing adjacent skin color. Keep the small silver-grey circular detail intact.
+
+ABSOLUTE INVARIANTS: same square canvas and pixel dimensions; preserve the exact UV island placement, shapes and edges. Do not rearrange, rotate, redraw or simplify the atlas. Preserve all other texture regions: face and eyes at the lower-right area, blue-grey hair, brown straps, black leather, orange canisters and flame markings. Do not add lighting, shadows, new features, labels, UV outlines or graphics. No new character or 3D view. This is a tiny local diffuse-color restoration for an existing mesh, not a redesign.
+Return the complete UV atlas with only that small color artifact repaired.

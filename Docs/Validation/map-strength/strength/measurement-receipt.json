@@ -1,0 +1,10 @@
+{
+  "native_cases": 10472,
+  "unique_fixtures": 7906,
+  "stages": 46,
+  "complete": true,
+  "seeds": 5,
+  "hz": 60,
+  "wall_seconds": 1020.9330412499985,
+  "source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/map-strength/final-shards/strength.audit.json"
+}

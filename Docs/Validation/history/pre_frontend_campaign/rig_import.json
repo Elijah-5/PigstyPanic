@@ -1,0 +1,34 @@
+[
+  {
+    "slot": "02_farmhand",
+    "height_cm": 160.0,
+    "floor_z": 3.756905329055371e-07,
+    "scale": 0.8000000018784527,
+    "offset": "<Struct 'Vector' (0x35b611a48) {x: 0.000000, y: 0.000000, z: -0.000000}>",
+    "skeletal_usage": true
+  },
+  {
+    "slot": "03_runner",
+    "height_cm": 155.0,
+    "floor_z": 1.4831399681725088e-06,
+    "scale": 0.7750000074156999,
+    "offset": "<Struct 'Vector' (0x35b611c08) {x: 0.000000, y: 0.000000, z: -0.000001}>",
+    "skeletal_usage": true
+  },
+  {
+    "slot": "04_heavy",
+    "height_cm": 175.0,
+    "floor_z": 1.3258265596505225e-06,
+    "scale": 0.8750000066291328,
+    "offset": "<Struct 'Vector' (0x35b611888) {x: 0.000000, y: 0.000000, z: -0.000001}>",
+    "skeletal_usage": true
+  },
+  {
+    "slot": "05_captain",
+    "height_cm": 165.0,
+    "floor_z": -1.5726720477005074e-06,
+    "scale": 0.8249999921366398,
+    "offset": "<Struct 'Vector' (0x35b6116c8) {x: 0.000000, y: 0.000000, z: 0.000002}>",
+    "skeletal_usage": true
+  }
+]

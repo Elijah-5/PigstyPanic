@@ -1,0 +1,41 @@
+{
+	"meshes": [
+		{
+			"name": "FarmShield",
+			"triangles": 176,
+			"materials": 4
+		},
+		{
+			"name": "PumpkinPod",
+			"triangles": 264,
+			"materials": 4
+		},
+		{
+			"name": "PumpkinReactor",
+			"triangles": 320,
+			"materials": 4
+		},
+		{
+			"name": "PumpkinFruit",
+			"triangles": 184,
+			"materials": 3
+		},
+		{
+			"name": "FarmShieldGhost",
+			"triangles": 176,
+			"materials": 1
+		},
+		{
+			"name": "LeafFocus",
+			"triangles": 832
+		},
+		{
+			"name": "RepeatBarrel",
+			"triangles": 699
+		},
+		{
+			"name": "BriarRail",
+			"triangles": 800
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+  "mini_pumpkin_triangles": 48,
+  "models": "Procedural accessory/projectile, no Meshy quota used",
+  "audio": [
+    {
+      "name": "beam_loop",
+      "seconds": 1.0,
+      "peak": 0.82,
+      "loop": true,
+      "source": "Original procedural synthesis; no samples"
+    },
+    {
+      "name": "beam_charge",
+      "seconds": 0.3,
+      "peak": 0.799809197549481,
+      "loop": false,
+      "source": "Original procedural synthesis; no samples"
+    },
+    {
+      "name": "solar_blast",
+      "seconds": 3.8,
+      "peak": 0.82,
+      "loop": false,
+      "source": "Original procedural synthesis; no samples"
+    }
+  ]
+}

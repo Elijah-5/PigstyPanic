@@ -1,0 +1,19 @@
+{
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "old_app_backup": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-tier5-evolution-20261207-114833.app",
+  "exact_verified_bundle": true,
+  "signature_verified": true,
+  "saves_unchanged": true,
+  "save_hashes": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "fa40b006f9a4e0b10aa564923cf683a63376bc39ae6a9aed5f63bee24beb22b5",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "6a8ea56721a88ea1c4bb495a75294d8fd3f1f6e98435c406e315e267107e0e33"
+  },
+  "configured_save_slots": 3,
+  "tests": [
+    "evolution-rules-packaged",
+    "evolution-preview-packaged-1600x1000",
+    "healing-storage-rules-packaged"
+  ],
+  "zip_created": false,
+  "time": "2026-12-07 11:48:33 -0600"
+}

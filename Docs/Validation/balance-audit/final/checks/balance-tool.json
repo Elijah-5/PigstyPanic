@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "identical snapshots produce no false changes",
+    "price-only loss of efficiency is flagged even when DPS is unchanged",
+    "different timesteps are rejected",
+    "different scenario protocols are rejected",
+    "partial snapshots are rejected",
+    "resume rejects changed source, module, balance asset, runner or timestep"
+  ]
+}

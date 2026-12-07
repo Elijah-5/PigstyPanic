@@ -1,0 +1,31 @@
+{
+	"scenario": "capture",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 11.001062393188477,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"fixture defense 0 builds",
+		"fixture defense 1 builds",
+		"fixture defense 2 builds",
+		"fixture defense 3 builds",
+		"fixture defense 4 builds",
+		"fixture defense 5 builds",
+		"fixture defense 6 builds",
+		"fixture defense 7 builds",
+		"fixture defense 8 builds",
+		"fixture defense 9 builds",
+		"fixture defense 10 builds",
+		"fixture defense 11 builds",
+		"fixture defense 12 builds",
+		"fixture defense 13 builds",
+		"fixture defense 14 builds",
+		"fixture defense 15 builds",
+		"rendered farm capture requested"
+	],
+	"failures": []
+}

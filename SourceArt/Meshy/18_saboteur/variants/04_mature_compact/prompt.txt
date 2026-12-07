@@ -1,0 +1,13 @@
+Use case: precise-object-edit
+Asset type: single full-body low-poly game character reference for Meshy.
+
+Input image 1 is the EDIT TARGET: the visibly mature adult man with beard stubble, black leather briefs, nipple rings and three orange fire canisters.
+Input image 2 is ONLY a reference for the game's compact cartoon head-to-height ratio, overall silhouette scale, short neck and broad simple polygon shading. Do NOT copy image 2's facial features, eye size, expression, or facial age.
+
+Requested edits:
+1. Bring image 1 into the same compact approximately FOUR-HEAD-TALL cartoon proportions as image 2. Shorten the torso and limbs proportionally and enlarge the mature head to the same relative size as the style reference. Match the second image's compact overall character proportions and chunky game-asset silhouette. The face must remain EXACTLY the mature adult design from image 1: angular adult jaw, smaller almond-shaped adult eyes, clear beard stubble around jaw and chin, developed adult facial structure, approximately age 32. Adult stylized body with developed shoulders and athletic limbs. Do not turn the face youthful, round or baby-faced. A compact cartoon adult rather than a tall realistic adult.
+2. Make the black leather front panel noticeably SMALLER and NARROWER than in image 1. Replace the broad triangular brief shape with one small, flat, simple opaque central leather pouch panel on slender hip straps, maintaining complete genital coverage, no anatomical outlining, no visible genitals. Minimal economical geometry, no transparency. Keep the rest of the outfit and accessories unchanged.
+Keep the two small silver nipple rings, bare adult torso, diagonal chest strap with one canister and two hip canisters, slate-blue hair, bronze goggles, dark gloves and brown boots. Exactly THREE canisters total, matching image 1's simple design and flame emblem. Keep natural smooth muscles without exaggerated striations.
+
+Presentation: one character only, neutral relaxed A-pose, hands and feet clearly separated, plain WHITE background, full hair and boot soles visible with margins. Even bright ambient studio lighting, faint contact shadow, matte low-poly broad planes. Match the same game's style, not a different realistic render. No text, no collage, no closeups or erotic posing.
+Important invariants: retain image 1's clearly mature adult facial identity and accessories; change the body proportions to match image 2 and reduce the garment front panel.

@@ -1,0 +1,12 @@
+{
+  "materials": [
+    "M_FX",
+    "M_Ring",
+    "M_Beam",
+    "M_HealCross"
+  ],
+  "procedural_cross": true,
+  "depth_test": true,
+  "local_lights_added": false,
+  "authored_image_ratios_preserved": true
+}

@@ -1,0 +1,21 @@
+{
+  "source": "/Game/Pigsty/Accessories/LotusHealing/LotusHealing_Low.LotusHealing_Low",
+  "derived": "/Game/Pigsty/Accessories/LotusHealing/LotusHealing_Sectioned.LotusHealing_Sectioned",
+  "triangles_before": 1800,
+  "triangles_after": 1800,
+  "vertices_before": 870,
+  "vertices_after": 870,
+  "material_regions": {
+    "Frame": 1281,
+    "Glass0": 69,
+    "Glass2": 73,
+    "Glass1": 60,
+    "Lotus0": 111,
+    "Lotus1": 102,
+    "Lotus2": 104
+  },
+  "original_uvs_retained": true,
+  "new_geometry_generated": false,
+  "dither_used": false,
+  "glass_backface_culling": true
+}

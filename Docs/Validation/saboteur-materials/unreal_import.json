@@ -1,0 +1,17 @@
+{
+  "mesh": "/Game/Pigsty/Models/18_saboteur/SM_Saboteur_HeatReady.SM_Saboteur_HeatReady",
+  "material": "/Game/Pigsty/Models/18_saboteur/M_Saboteur_HeatReady.M_Saboteur_HeatReady",
+  "textures": {
+    "Base": "/Game/Pigsty/Models/18_saboteur/Saboteur_BaseColor_Fixed.Saboteur_BaseColor_Fixed",
+    "Normal": "/Game/Pigsty/Models/18_saboteur/Saboteur_Normal_Fixed.Saboteur_Normal_Fixed",
+    "Roughness": "/Game/Pigsty/Models/18_saboteur/Saboteur_Roughness_Fixed.Saboteur_Roughness_Fixed",
+    "Metallic": "/Game/Pigsty/Models/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_metallic.Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_metallic"
+  },
+  "vertex_colors_imported": true,
+  "source_has_skeleton": false,
+  "runtime_enemy_binding_changed": false,
+  "material_slots": 1,
+  "triangles": 6264,
+  "new_dynamic_lights": 0,
+  "extra_translucent_materials": 0
+}

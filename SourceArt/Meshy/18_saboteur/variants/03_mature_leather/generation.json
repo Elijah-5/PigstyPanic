@@ -1,0 +1,14 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "mode": "new adult redesign",
+  "source_image": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-c6bc8c46-01b8-4444-9067-1dbbc3d6f776.png",
+  "image": "main.png",
+  "prompt": "prompt.txt",
+  "width": 1024,
+  "height": 1536,
+  "sha256": "9f8b117139ff5c86e67e9047b111a37b6ed0f7a060cda602e93524707ae8a59d",
+  "prompt_sha256": "d29c6b70419ddbbadcd42ba555c27b0f63dfa673a6ae38bc6964411ca9fa8d78",
+  "aspect_ratio_preserved": true,
+  "runtime_imported": false
+}

@@ -1,0 +1,23 @@
+{
+	"scenario": "input",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 1.3000000715255737,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"native UMG tree is attached to viewport",
+		"controller building path places and charges once",
+		"controller upgrade path works",
+		"cancel clears build selection",
+		"controller starts the next wave",
+		"pause stops the game world",
+		"resume clears world pause"
+	],
+	"failures": [
+		"D key moves the pig through Enhanced Input"
+	]
+}

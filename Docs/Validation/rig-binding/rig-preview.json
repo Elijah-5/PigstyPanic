@@ -1,0 +1,16 @@
+{
+	"scenario": "rig-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 4.7082810401916504,
+	"level": 1,
+	"wave": 0,
+	"corn": 260,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"supplied full rigs render in the character catalog"
+	],
+	"failures": []
+}

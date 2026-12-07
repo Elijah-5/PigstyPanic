@@ -1,0 +1,25 @@
+{
+  "before": [
+    50.0,
+    60.0,
+    100.0,
+    45.0,
+    150.0
+  ],
+  "after": [
+    50.0,
+    60.0,
+    100.0,
+    45.0,
+    150.0
+  ],
+  "order": [
+    "level1",
+    "level2",
+    "heavy3",
+    "scatter3",
+    "heavy4"
+  ],
+  "nuclear_damage": 600.0,
+  "only_mortar_damage_updated": true
+}

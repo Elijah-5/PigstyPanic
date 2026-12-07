@@ -1,0 +1,42 @@
+from pathlib import Path
+import unreal
+root=Path(unreal.Paths.project_dir()).resolve();lib=unreal.EditorAssetLibrary;assets=unreal.AssetToolsHelpers.get_asset_tools();mel=unreal.MaterialEditingLibrary;dest='/Game/Pigsty/FX'
+def material(name):
+ p=dest+'/'+name;m=lib.load_asset(p) if lib.does_asset_exist(p) else assets.create_asset(name,dest,unreal.Material,unreal.MaterialFactoryNew());mel.delete_all_material_expressions(m);return m
+def node(m,kind,**props):
+ n=mel.create_material_expression(m,getattr(unreal,kind))
+ for k,v in props.items():n.set_editor_property(k,v)
+ return n
+def connect(a,b,pin='',output=''):assert mel.connect_material_expressions(a,output,b,pin)
+def binary(m,kind,a,b=None,value=None):
+ n=node(m,kind,**({'const_b':value} if value is not None else {}));connect(a,n,'A')
+ if b is not None:connect(b,n,'B')
+ return n
+m=material('M_CornBeam');m.set_editor_property('shading_model',unreal.MaterialShadingModel.MSM_UNLIT);m.set_editor_property('blend_mode',unreal.BlendMode.BLEND_TRANSLUCENT);m.set_editor_property('two_sided',True)
+uv=node(m,'MaterialExpressionTextureCoordinate');g=node(m,'MaterialExpressionComponentMask',r=False,g=True,b=False);connect(uv,g)
+y=binary(m,'MaterialExpressionSubtract',g,value=.5);ab=node(m,'MaterialExpressionAbs');connect(y,ab);edge=binary(m,'MaterialExpressionMultiply',ab,value=2);inv=node(m,'MaterialExpressionOneMinus');connect(edge,inv);shape=node(m,'MaterialExpressionSaturate');connect(inv,shape)
+core=node(m,'MaterialExpressionPower',const_exponent=5);connect(shape,core,'Base');tint=node(m,'MaterialExpressionConstant3Vector',constant=unreal.LinearColor(.4,.85,.035,1));white=node(m,'MaterialExpressionConstant3Vector',constant=unreal.LinearColor(1.8,1.65,.8,1));lerp=node(m,'MaterialExpressionLinearInterpolate');connect(tint,lerp,'A');connect(white,lerp,'B');connect(core,lerp,'Alpha');power=node(m,'MaterialExpressionScalarParameter',parameter_name='Power',default_value=1);energy=binary(m,'MaterialExpressionAdd',binary(m,'MaterialExpressionMultiply',power,value=.07),value=1);color=binary(m,'MaterialExpressionMultiply',lerp,energy);mel.connect_material_property(color,'',unreal.MaterialProperty.MP_EMISSIVE_COLOR)
+alpha=binary(m,'MaterialExpressionMultiply',shape,value=.68);mel.connect_material_property(alpha,'',unreal.MaterialProperty.MP_OPACITY);mel.recompile_material(m);lib.save_loaded_asset(m,False)
+# Rebuild the supplied bomb's existing UV-crack graph with a solar color; the original stays untouched.
+solar=material('M_SolarWarhead');solar.set_editor_property('shading_model',unreal.MaterialShadingModel.MSM_DEFAULT_LIT)
+script=(root/'Scripts/import_nuclear_pumpkin.py').read_text();segment=script[script.index('def node(kind'):script.index('mel.recompile_material(mat)')];segment=segment.replace('unreal.LinearColor(.045,1,.12,1)','unreal.LinearColor(1,.86,.42,1)').replace('fissures,value=24','fissures,value=8').replace('gate,value=1.8','gate,value=.22')
+ctx={'unreal':unreal,'mel':mel,'mat':solar,'base':lib.load_asset('/Game/Pigsty/Accessories/NuclearPumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture'),'mask':lib.load_asset('/Game/Pigsty/Accessories/NuclearPumpkin/NuclearCracks')};assert ctx['base'] and ctx['mask'];exec(segment,ctx);mel.recompile_material(solar);lib.save_loaded_asset(solar,False)
+# A tiny opaque shell with analytic vertical fissures, no extra texture or light.
+m=material('M_SolarReactor');uv=node(m,'MaterialExpressionTextureCoordinate');x=node(m,'MaterialExpressionComponentMask',r=True,g=False,b=False);connect(uv,x);y=node(m,'MaterialExpressionComponentMask',r=False,g=True,b=False);connect(uv,y);wobble=node(m,'MaterialExpressionSine');connect(binary(m,'MaterialExpressionMultiply',y,value=3),wobble);coord=binary(m,'MaterialExpressionAdd',binary(m,'MaterialExpressionMultiply',x,value=4),binary(m,'MaterialExpressionMultiply',wobble,value=.12));fract=node(m,'MaterialExpressionFrac');connect(coord,fract);offset=binary(m,'MaterialExpressionSubtract',fract,value=.5);ab=node(m,'MaterialExpressionAbs');connect(offset,ab);edge=binary(m,'MaterialExpressionDivide',ab,value=.035);inv=node(m,'MaterialExpressionOneMinus');connect(edge,inv);crack=node(m,'MaterialExpressionSaturate');connect(inv,crack);gold=node(m,'MaterialExpressionConstant3Vector',constant=unreal.LinearColor(2.5,1.6,.35,1));color=binary(m,'MaterialExpressionMultiply',gold,crack);mel.connect_material_property(color,'',unreal.MaterialProperty.MP_EMISSIVE_COLOR);base=node(m,'MaterialExpressionConstant3Vector',constant=unreal.LinearColor(.035,.06,.04,1));mel.connect_material_property(base,'',unreal.MaterialProperty.MP_BASE_COLOR);rough=node(m,'MaterialExpressionConstant',r=.75);mel.connect_material_property(rough,'',unreal.MaterialProperty.MP_ROUGHNESS);mel.recompile_material(m);lib.save_loaded_asset(m,False)
+# One 48-triangle shared fruit mesh, with two simple farm materials.
+t=unreal.AssetImportTask();t.filename=str(root/'SourceArt/Derived/Ordnance/MiniPumpkin.obj');t.destination_path=dest;t.destination_name='MiniPumpkin';t.automated=True;t.replace_existing=True;t.save=False
+ui=unreal.FbxImportUI();ui.automated_import_should_detect_type=False;ui.import_as_skeletal=False;ui.mesh_type_to_import=unreal.FBXImportType.FBXIT_STATIC_MESH;ui.import_materials=False;ui.import_textures=False;ui.static_mesh_import_data.combine_meshes=True;ui.static_mesh_import_data.auto_generate_collision=False;t.options=ui;assets.import_asset_tasks([t]);mesh=lib.load_asset(dest+'/MiniPumpkin');assert mesh
+for i,slot in enumerate(mesh.static_materials):
+ name='MI_MiniStem' if 'stem' in str(slot.material_slot_name).lower() else 'MI_MiniShell';path=dest+'/'+name;mi=lib.load_asset(path) if lib.does_asset_exist(path) else assets.create_asset(name,dest,unreal.MaterialInstanceConstant,unreal.MaterialInstanceConstantFactoryNew());mi.set_editor_property('parent',lib.load_asset('/Game/Pigsty/Materials/M_Farm'));mel.set_material_instance_vector_parameter_value(mi,'Tint',unreal.LinearColor(.12,.42,.08,1) if 'Stem' in name else unreal.LinearColor(1,.45,.025,1));mel.set_material_instance_vector_parameter_value(mi,'Color',unreal.LinearColor(.12,.42,.08,1) if 'Stem' in name else unreal.LinearColor(1,.45,.025,1));lib.save_loaded_asset(mi,False);mesh.set_material(i,mi)
+# A dedicated instancing-enabled material avoids the farm material's non-instanced fallback.
+m=material('M_MiniPumpkinSurface');m.set_editor_property('used_with_instanced_static_meshes',True)
+color=node(m,'MaterialExpressionConstant3Vector',constant=unreal.LinearColor(1,.36,.015,1));mel.connect_material_property(color,'',unreal.MaterialProperty.MP_BASE_COLOR);ambient=binary(m,'MaterialExpressionMultiply',color,value=.22);mel.connect_material_property(ambient,'',unreal.MaterialProperty.MP_EMISSIVE_COLOR);rough=node(m,'MaterialExpressionConstant',r=1);mel.connect_material_property(rough,'',unreal.MaterialProperty.MP_ROUGHNESS);mel.recompile_material(m);lib.save_loaded_asset(m,False)
+for i in range(max(1,len(mesh.static_materials))):mesh.set_material(i,m)
+# Interchange can leave a reimported package partially loaded. Finish assignment
+# in a fresh process with Scripts/finalize_ordnance_mesh.py before cooking.
+if not lib.save_loaded_asset(mesh,False):
+ unreal.log_warning('Run Scripts/finalize_ordnance_mesh.py in a fresh editor process before cooking')
+for name,limit,loop in [('beam_loop',4,True),('beam_charge',4,False),('solar_blast',1,False)]:
+ t=unreal.AssetImportTask();t.filename=str(root/'SourceArt/Audio'/(name+'.wav'));t.destination_path='/Game/Pigsty/Audio';t.automated=True;t.replace_existing=True;t.save=True;assets.import_asset_tasks([t]);sound=lib.load_asset(t.imported_object_paths[0]);sound.set_editor_property('looping',loop);sound.set_editor_property('compression_quality',85)
+ p='/Game/Pigsty/Audio/SC_'+name;con=lib.load_asset(p) if lib.does_asset_exist(p) else assets.create_asset('SC_'+name,'/Game/Pigsty/Audio',unreal.SoundConcurrency,unreal.SoundConcurrencyFactory());settings=con.get_editor_property('concurrency');settings.set_editor_property('max_count',limit);settings.set_editor_property('resolution_rule',unreal.MaxConcurrentResolutionRule.STOP_QUIETEST);settings.set_editor_property('voice_steal_release_time',.04);con.set_editor_property('concurrency',settings);lib.save_loaded_asset(con,False);sound.set_editor_property('concurrency_set',[con]);lib.save_loaded_asset(sound,False)
+unreal.log('PIGSTY_ORDNANCE_ART_READY')

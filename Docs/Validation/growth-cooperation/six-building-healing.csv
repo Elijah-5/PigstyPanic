@@ -1,0 +1,9 @@
+﻿mode,stage,receivers,actual_healing,requested_healing,duration
+healing_ceiling,baseline,6,0,0,60
+healing_ceiling,5-3-1,6,18267.634033203125,18267.223833614262,60
+healing_ceiling,5-4-1,6,31817.43914794922,31816.641980116023,60
+healing_ceiling,5-5-1,6,50946.184509277344,50945.75917146797,60
+healing_low_load,baseline,6,0,0,60
+healing_low_load,5-3-1,6,1543.01513671875,14067.22045160504,60
+healing_low_load,5-4-1,6,1462.37109375,21772.842255141586,60
+healing_low_load,5-5-1,6,1749.9208984375,32027.673984160647,60

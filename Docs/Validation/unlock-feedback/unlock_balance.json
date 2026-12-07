@@ -1,0 +1,86 @@
+{
+  "rewards": [
+    {
+      "clear_level": 1,
+      "defenses": [
+        "Pumpkin Mortar"
+      ],
+      "specialties": []
+    },
+    {
+      "clear_level": 2,
+      "defenses": [],
+      "specialties": [
+        "Corn Launcher",
+        "Hay Barricade"
+      ]
+    },
+    {
+      "clear_level": 3,
+      "defenses": [
+        "Mud Sprinkler"
+      ],
+      "specialties": [
+        "Corn Patch"
+      ]
+    },
+    {
+      "clear_level": 4,
+      "defenses": [],
+      "specialties": [
+        "Pumpkin Mortar"
+      ]
+    },
+    {
+      "clear_level": 5,
+      "defenses": [
+        "Beehive"
+      ],
+      "specialties": []
+    },
+    {
+      "clear_level": 6,
+      "defenses": [],
+      "specialties": [
+        "Mud Sprinkler"
+      ]
+    },
+    {
+      "clear_level": 7,
+      "defenses": [],
+      "specialties": [
+        "Beehive"
+      ]
+    },
+    {
+      "clear_level": 8,
+      "defenses": [],
+      "specialties": []
+    },
+    {
+      "clear_level": 9,
+      "defenses": [],
+      "specialties": []
+    },
+    {
+      "clear_level": 10,
+      "defenses": [],
+      "specialties": []
+    }
+  ],
+  "corn_yield_per_10s": [
+    5,
+    7.5,
+    12.5
+  ],
+  "collector_yield_per_10s": 7.5,
+  "repair_cooldown": 12,
+  "repair_rates": [
+    0.9,
+    0.85,
+    0.75
+  ],
+  "max_hay_self_repair": 3,
+  "upgrade_full_health_and_cooldown_reset": true,
+  "specialty_gates_preserved": true
+}

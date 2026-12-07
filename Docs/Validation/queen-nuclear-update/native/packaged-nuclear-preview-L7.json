@@ -1,0 +1,26 @@
+{
+	"scenario": "nuclear-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 4.0073232650756836,
+	"level": 7,
+	"wave": 1,
+	"corn": 9395,
+	"loadout": [
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"only the Heavy specialty evolves through the real interface for 280 corn",
+		"25-percent nuclear shells retain normal Heavy damage and interval; Scatter has no fourth tier",
+		"the tower rolls nuclear ammunition per shot rather than firing every shell as nuclear",
+		"the preview renders a delayed central blast and expanding radiation within the bounded effect pool"
+	],
+	"failures": []
+}

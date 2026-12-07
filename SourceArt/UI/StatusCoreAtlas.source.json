@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-57a838c1-643a-4f9f-a54a-ceab41b9aed3.png",
+  "sha256": "f944e62d83deba3825b3cd5709de899d6abffaabe985ab35cf213c06eab6e457",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 6,
+  "prompt": "StatusCoreAtlas.prompt.txt",
+  "layout": "3 x 3 equal square cells",
+  "runtime_max_size": 128
+}

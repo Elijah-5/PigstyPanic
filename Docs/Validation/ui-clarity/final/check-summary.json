@@ -1,0 +1,21 @@
+{
+  "ui": {
+    "interaction_checks": 32,
+    "main_page_checks": 16,
+    "viewport_checks": {
+      "1280x800": 10,
+      "2560x1600": 10
+    },
+    "retina_fullscreen_checks": 17,
+    "all_active_status_icons_preserved": true,
+    "catalog_flavor_by_tier_and_branch": true,
+    "read_panel_pauses_and_keeps_camera": true
+  },
+  "queen5": {
+    "targeting_m": 16,
+    "finisher_radius_m": 1.8,
+    "damage_and_interval_preserved": true,
+    "mechanic_checks": 46
+  },
+  "validation_scope": "Targeted UI/interaction/range fixtures and native captures; no full campaign or broad balance acceptance."
+}

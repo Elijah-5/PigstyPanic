@@ -1,0 +1,23 @@
+{
+	"scenario": "rig-binding",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30376860499382019,
+	"level": 1,
+	"wave": 0,
+	"corn": 260,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"full-hierarchy unit 0 runs with moving feet and no abrupt flips",
+		"full-hierarchy unit 1 runs with moving feet and no abrupt flips",
+		"full-hierarchy unit 2 runs with moving feet and no abrupt flips",
+		"full-hierarchy unit 3 runs with moving feet and no abrupt flips",
+		"full-hierarchy unit 4 runs with moving feet and no abrupt flips",
+		"full-hierarchy unit 5 runs with moving feet and no abrupt flips",
+		"all six models use the supplied full 72-bone hierarchy",
+		"all 36 full-amplitude clips match their model skeleton"
+	],
+	"failures": []
+}

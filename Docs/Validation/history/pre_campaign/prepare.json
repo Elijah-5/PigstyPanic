@@ -1,0 +1,16 @@
+{
+	"scenario": "prepare",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 11.007541656494141,
+	"wave": 0,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"all eleven illustrated UI textures load",
+		"rendered farm capture requested"
+	],
+	"failures": []
+}

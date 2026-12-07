@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="64" viewBox="0 0 192 64" fill="none" stroke="#315e4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<title>Repel / Briar vulnerability / Fatigue — individual 64px square cells</title>
+<g transform="translate(0 0)"><path d="M10 10V54 M23 32H55L42 18 M55 32L42 46"/></g>
+<g transform="translate(64 0)"><path d="M32 8L52 32L32 56L12 32Z M8 10L22 22L6 24 M56 54L42 42L58 40"/></g>
+<g transform="translate(128 0)"><path d="M10 10L51 52V32 M51 52H31"/></g>
+</svg>

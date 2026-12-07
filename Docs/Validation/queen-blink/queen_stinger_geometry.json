@@ -1,0 +1,10 @@
+{
+  "triangles": 32,
+  "vertices": 18,
+  "length_cm": 38,
+  "maximum_radius_cm": 9.5,
+  "materials": 1,
+  "origin": "Original procedural geometry",
+  "additional_meshy_budget": 0,
+  "uv": "Height gradient, preserves flat facets"
+}

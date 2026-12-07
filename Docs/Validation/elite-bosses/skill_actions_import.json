@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "<InvaderKind.PRIEST: 4>",
+    "clip": "/Game/Pigsty/Models/10_priest/SkillActions/Cast.Cast",
+    "duration": 2.2666666507720947,
+    "full_amplitude": true,
+    "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton"
+  },
+  {
+    "kind": "<InvaderKind.SABOTEUR: 6>",
+    "clip": "/Game/Pigsty/Models/18_saboteur/SkillActions/Throw.Throw",
+    "duration": 7.666666507720947,
+    "full_amplitude": true,
+    "skeleton": "/Game/Pigsty/Models/18_saboteur/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton"
+  }
+]

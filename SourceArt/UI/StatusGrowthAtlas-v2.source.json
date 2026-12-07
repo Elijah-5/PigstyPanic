@@ -1,0 +1,28 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-17fd234e-371c-4ca8-913d-e9b4650f6baf.png",
+  "sha256": "af2ad396d9acbf2435a6c1e20c884024323505c980dd98976bbf4f1b1b28b075",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 6,
+  "layout": "3 x 3 equal square cells; preserve each cell at 1:1",
+  "prompt": "StatusGrowthAtlas-v2.prompt.txt",
+  "runtime_max_size": 512,
+  "cells": [
+    "NectarReady",
+    "NectarEmpty",
+    "BeamCharge",
+    "Fatigue",
+    "BriarVulnerability",
+    "ApiaryHaste",
+    "CriticalChance",
+    "CriticalDamage",
+    "Repel"
+  ],
+  "usage": "Revised art asset only; no gameplay numerical change or app replacement.",
+  "runtime_asset_name": "StatusGrowthAtlasV2",
+  "changed_cell": "row 2, column 1: attack-fatigue glove and hourglass; no boot or downward movement arrow",
+  "previous_version": "StatusGrowthAtlas.png"
+}

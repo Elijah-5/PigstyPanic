@@ -1,0 +1,100 @@
+{
+	"scenario": "priest-balance",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 201.24736022949219,
+	"level": 7,
+	"wave": 1,
+	"corn": 65,
+	"loadout": [
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 1,
+			"invested": 250
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 1,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 1,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 1,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 1,
+			"invested": 215
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 5,
+			"tier": 3,
+			"branch": 2,
+			"invested": 290
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 2,
+			"tier": 3,
+			"branch": 1,
+			"invested": 130
+		}
+	],
+	"defeated": 34,
+	"sty_health": 400,
+	"checks": [
+		"normal-HP fixture buys all towers, upgrades and specialties within 3800 corn",
+		"normal-HP case 2: defeated at 200.9s, boss HP 0, sty 400",
+		"normal towers and active antiheal: priest naturally earns seals",
+		"normal towers and active antiheal: priest completes an actual revival",
+		"normal towers and active antiheal: all five seals break and weakness starts",
+		"priest survives the full eight-second weakness and returns to charging"
+	],
+	"failures": []
+}

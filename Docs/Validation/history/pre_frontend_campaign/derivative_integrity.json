@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "12_mud_sprinkler: every part uses this exact source mesh",
+    "12_mud_sprinkler: face partition contains every original face once",
+    "12_mud_sprinkler: original per-face UV coordinates match",
+    "12_mud_sprinkler: exported FBXs exist",
+    "13_beehive: every part uses this exact source mesh",
+    "13_beehive: face partition contains every original face once",
+    "13_beehive: original per-face UV coordinates match",
+    "13_beehive: exported FBXs exist",
+    "14_bee: every part uses this exact source mesh",
+    "14_bee: face partition contains every original face once",
+    "14_bee: original per-face UV coordinates match",
+    "14_bee: exported FBXs exist"
+  ],
+  "failures": [],
+  "note": "Blender verifies UV values before export; source polygon counts independently cross-check the received FBX manifest."
+}

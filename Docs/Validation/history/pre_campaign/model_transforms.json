@@ -1,0 +1,66 @@
+[
+  {
+    "slot": "02_farmhand",
+    "old_rotation": "<Struct 'Rotator' (0x35b421fa0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x356259fb0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 160.0,
+    "floor_z": 0.0,
+    "scale": 0.840539559229275
+  },
+  {
+    "slot": "05_captain",
+    "old_rotation": "<Struct 'Rotator' (0x35b420fe0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x3562641f0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 165.0,
+    "floor_z": 0.0,
+    "scale": 0.8685879782451381
+  },
+  {
+    "slot": "04_heavy",
+    "old_rotation": "<Struct 'Rotator' (0x35b4211a0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x3562641a0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 175.0,
+    "floor_z": 1.4210854715202004e-14,
+    "scale": 0.919715548006737
+  },
+  {
+    "slot": "08_pumpkin_mortar",
+    "old_rotation": "<Struct 'Rotator' (0x35cde79c8) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x356264060) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 150.0,
+    "floor_z": 0.0,
+    "scale": 0.7871283882276328
+  },
+  {
+    "slot": "06_pigsty",
+    "old_rotation": "static",
+    "new_rotation": "<Struct 'Rotator' (0x356264240) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "height_cm": 300.0,
+    "floor_z": -2.842170943040401e-14,
+    "scale": 1.964948877178852
+  },
+  {
+    "slot": "01_pig",
+    "old_rotation": "<Struct 'Rotator' (0x35b425f08) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x3391a7bf0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 65.0,
+    "floor_z": 0.0,
+    "scale": 0.48024230374347154
+  },
+  {
+    "slot": "07_corn_launcher",
+    "old_rotation": "<Struct 'Rotator' (0x35cde7b88) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x356259fb0) {pitch: 0.000000, yaw: 180.000000, roll: 0.000000}>",
+    "height_cm": 150.0,
+    "floor_z": 0.0,
+    "scale": 0.7881990160822138
+  },
+  {
+    "slot": "03_runner",
+    "old_rotation": "<Struct 'Rotator' (0x35b421360) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "new_rotation": "<Struct 'Rotator' (0x356264060) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "height_cm": 155.0,
+    "floor_z": 0.0,
+    "scale": 0.8137463572259895
+  }
+]

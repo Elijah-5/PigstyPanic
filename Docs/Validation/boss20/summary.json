@@ -1,0 +1,395 @@
+{
+  "version": "candidate-v5-boss20-1",
+  "stage_changes": [
+    {
+      "kind": 0,
+      "tier": 3,
+      "branch": 1,
+      "field": "HealFlat",
+      "old": 0,
+      "new": 30
+    },
+    {
+      "kind": 0,
+      "tier": 3,
+      "branch": 1,
+      "field": "HealFraction",
+      "old": 0.06,
+      "new": 0.08
+    },
+    {
+      "kind": 5,
+      "tier": 3,
+      "branch": 1,
+      "field": "HealFlat",
+      "old": 0,
+      "new": 60
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "field": "HealFlat",
+      "old": 0,
+      "new": 100
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "field": "NectarFlat",
+      "old": 0,
+      "new": 70
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 1,
+      "field": "HealFlat",
+      "old": 0,
+      "new": 160
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 1,
+      "field": "NectarFlat",
+      "old": 0,
+      "new": 120
+    }
+  ],
+  "ordinary_prices_and_output_unchanged": true,
+  "tests": {
+    "boss20-basic-packaged": {
+      "passed": true,
+      "checks": [
+        "dome scales 6000/9000/12000/15000; entry never refills; twelve-second lifetime expires",
+        "five simultaneous 100 hits spend 200 dome durability",
+        "heavy payload spends three times the aggregate dome cost",
+        "broken heavy dome spills proportional original damage and interrupts without tripling life damage",
+        "one nuclear impact retains its maximum across separate expansion bands",
+        "pause freezes boss skill and dome clocks",
+        "mechanism fixtures buy legal paid stages",
+        "mechanism fixtures buy legal paid stages",
+        "mechanism fixtures buy legal paid stages",
+        "holy paralysis and suppression have sixty/ninety-second sourced durations",
+        "caster death removes only that caster's control immediately",
+        "full-health emergency nectar consumes a charge, dispels and grants immunity",
+        "healing swarm is immune while queen remains controllable",
+        "normal healing bottle can cleanse a full-health tower",
+        "flat plus percent nectar rescues lethal damage with the full negative-health debt",
+        "unrescuable overkill does not waste a nectar charge",
+        "all three healing-swarm tiers use the specified flat plus maximum-health formula",
+        "escort ward is one sixty-hit layer; poison strips three without repeated granting",
+        "long holy control naturally expires in game time",
+        "mechanism fixtures buy legal paid stages",
+        "uninterrupted contact charge applies fixed plus maximum-wall-life damage",
+        "version-five progress migrates to twenty levels preserving completion and best health",
+        "holy immunity does not make healing hives immune to fire-volley targeting",
+        "boss dousing expires in game time instead of permanently disabling fire attacks",
+        "banner rally affects at most six allies and ends immediately when its flag bearer dies",
+        "twenty distinct whole-cell layouts have three shared-fire zones and all travel columns remain on roads",
+        "twenty-level campaign preserves fire-free openings and exact new middle-wave body/rank budgets"
+      ],
+      "failures": []
+    },
+    "core-defense-basic-packaged": {
+      "passed": true,
+      "checks": [
+        "all twenty maps reserve exactly the whole cells touched by the actual pigsty mesh",
+        "every other interior tile is usable ground or road, including the former protected front rows",
+        "every lane and wide-road band accepts a wall at its last road cell",
+        "last-cell walls are real blockers before humans can enter the core fight",
+        "all sampled core melee goals stay in the front 120-degree sector",
+        "every sampled core melee goal has at least two legal seven-metre cannon sites",
+        "ordinary towers on newly opened ground cannot permanently trap the core attackers",
+        "each run retains its own immutable map geometry and fingerprint",
+        "pigsty hits identify their lane, enemy and actual damage",
+        "repeated identical failed actions are logged once per second",
+        "unfinished sessions are labelled quit, not lost"
+      ],
+      "failures": []
+    },
+    "boss20-budget-a-packaged": {
+      "passed": true,
+      "checks": [
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+        "paid short encounter advances normally without an immediate setup failure"
+      ],
+      "failures": []
+    },
+    "boss20-budget-b-packaged": {
+      "passed": true,
+      "checks": [
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+        "paid short encounter advances normally without an immediate setup failure"
+      ],
+      "failures": []
+    },
+    "boss20-preview-dome-packaged-1600x1000": {
+      "passed": true,
+      "checks": [
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments"
+      ],
+      "failures": []
+    },
+    "boss20-preview-holy-packaged-1600x1000": {
+      "passed": true,
+      "checks": [
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+        "rendered holy preview has a real active paralysis state"
+      ],
+      "failures": []
+    },
+    "boss20-preview-cleanse-packaged-1600x1000": {
+      "passed": true,
+      "checks": [
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "short encounter purchases valid paid upgrades",
+        "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+        "rendered holy preview has a real active paralysis state",
+        "rendered cleanse preview shows actual removal and six-second immunity"
+      ],
+      "failures": []
+    }
+  },
+  "encounters": {
+    "boss20-budget-a-packaged": {
+      "seconds": 82.61983489990234,
+      "sty_health": 0,
+      "defeated": 14,
+      "remaining_enemies": [
+        {
+          "kind": 2,
+          "hp": 12543.779296875,
+          "tier": 5,
+          "shield": 0,
+          "progress": 4316.59033203125
+        },
+        {
+          "kind": 4,
+          "hp": 35423.375,
+          "tier": 5,
+          "shield": 0,
+          "progress": 3854
+        },
+        {
+          "kind": 2,
+          "hp": 145.44952392578125,
+          "tier": 4,
+          "shield": 840,
+          "progress": 4256.57666015625
+        },
+        {
+          "kind": 2,
+          "hp": 2699.73046875,
+          "tier": 4,
+          "shield": 125.24523162841797,
+          "progress": 3854
+        },
+        {
+          "kind": 5,
+          "hp": 265.3785400390625,
+          "tier": 3,
+          "shield": 0,
+          "progress": 3750.8095703125
+        },
+        {
+          "kind": 2,
+          "hp": 863.0814208984375,
+          "tier": 4,
+          "shield": 0,
+          "progress": 3854
+        },
+        {
+          "kind": 2,
+          "hp": 3120,
+          "tier": 4,
+          "shield": 52.96561813354492,
+          "progress": 3810
+        },
+        {
+          "kind": 2,
+          "hp": 3120,
+          "tier": 4,
+          "shield": 418.1694641113281,
+          "progress": 3756.095458984375
+        },
+        {
+          "kind": 0,
+          "hp": 900,
+          "tier": 4,
+          "shield": 0,
+          "progress": 3751.885498046875
+        },
+        {
+          "kind": 5,
+          "hp": 418.1667785644531,
+          "tier": 3,
+          "shield": 0,
+          "progress": 3751.367919921875
+        }
+      ],
+      "invested": 4235,
+      "surviving_loadout": [
+        {
+          "kind": 1,
+          "tier": 4,
+          "branch": 2,
+          "invested": 405
+        },
+        {
+          "kind": 1,
+          "tier": 4,
+          "branch": 2,
+          "invested": 405
+        },
+        {
+          "kind": 1,
+          "tier": 4,
+          "branch": 1,
+          "invested": 415
+        },
+        {
+          "kind": 3,
+          "tier": 4,
+          "branch": 1,
+          "invested": 580
+        },
+        {
+          "kind": 3,
+          "tier": 4,
+          "branch": 2,
+          "invested": 570
+        },
+        {
+          "kind": 5,
+          "tier": 4,
+          "branch": 1,
+          "invested": 580
+        },
+        {
+          "kind": 4,
+          "tier": 3,
+          "branch": 2,
+          "invested": 240
+        }
+      ]
+    },
+    "boss20-budget-b-packaged": {
+      "seconds": 44.482826232910156,
+      "sty_health": 400,
+      "defeated": 12,
+      "remaining_enemies": [],
+      "invested": 4460,
+      "surviving_loadout": [
+        {
+          "kind": 2,
+          "tier": 4,
+          "branch": 1,
+          "invested": 290
+        },
+        {
+          "kind": 2,
+          "tier": 4,
+          "branch": 1,
+          "invested": 290
+        },
+        {
+          "kind": 1,
+          "tier": 5,
+          "branch": 1,
+          "invested": 915
+        },
+        {
+          "kind": 1,
+          "tier": 4,
+          "branch": 2,
+          "invested": 405
+        },
+        {
+          "kind": 3,
+          "tier": 5,
+          "branch": 2,
+          "invested": 1220
+        },
+        {
+          "kind": 5,
+          "tier": 4,
+          "branch": 1,
+          "invested": 580
+        },
+        {
+          "kind": 4,
+          "tier": 3,
+          "branch": 1,
+          "invested": 300
+        },
+        {
+          "kind": 6,
+          "tier": 4,
+          "branch": 2,
+          "invested": 460
+        }
+      ]
+    }
+  },
+  "unverified": [
+    "Full 20-level pacing and difficulty",
+    "Long-play balance and multiple viable openings",
+    "Retina/full-screen interaction on the player display",
+    "Sustained GPU performance under mass effects"
+  ],
+  "counter_definitions": {
+    "dome_durability_spent": "Actual finite pool expenditure, including direct, poison and grouped splash",
+    "dome_damage_prevented": "Covered incoming damage before personal resistance and armor",
+    "dome_breaker_bonus": "Additional durability spent by heavy multiplier; not added to life damage"
+  },
+  "screenshots": "Native rendered, deliberately staged mechanism previews; not full-level playthroughs"
+}

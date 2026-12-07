@@ -1,0 +1,1 @@
+Iteration 1, normal-HP local encounter. A failed the blacksmith before defeating it; priest never reached its initial 1600 healing threshold. The B invocation in this iteration mistakenly used the A fixture because strategy parsing was absent; it is retained as a diagnostic duplicate, not a B result. Later traces explicitly parse strategy before building.

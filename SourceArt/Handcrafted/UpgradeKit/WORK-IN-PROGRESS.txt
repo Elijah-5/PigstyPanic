@@ -1,0 +1,2 @@
+基础配件已接入；Tier5Evolution-v1七分支主题已实现，四级有克制的同系微光。
+原生验证与实机截图：Docs/Validation/tier5-evolution。

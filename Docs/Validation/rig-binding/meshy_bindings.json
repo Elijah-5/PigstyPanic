@@ -1,0 +1,69 @@
+{
+  "source": "SourceArt/AnimationSource/Walking/Meshy_AI_Sunlit_Apron_Boy_20261205_animated_mixamo_Walking.fbx",
+  "source_bones": 72,
+  "source_normalization_scale": 1.176470683051873,
+  "source_vertices": 5227,
+  "source_triangles": 5606,
+  "models": {
+    "02_farmhand": {
+      "mesh": "SourceArt/Derived/02_farmhand/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 5227,
+      "triangles": 5606,
+      "uv_preserved": true,
+      "method": "Exact supplied Meshy weights and supplied animated mesh; normalized uniformly only.",
+      "lateral_fit": 1,
+      "unweighted_vertices": 0
+    },
+    "03_runner": {
+      "mesh": "SourceArt/Derived/03_runner/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 2357,
+      "triangles": 4730,
+      "uv_preserved": true,
+      "method": "Known-good supplied source skin, registered lateral fit, barycentric transfer with four normalized influences; original target geometry and UV unchanged.",
+      "lateral_fit": 1.0030700509171642,
+      "unweighted_vertices": 0
+    },
+    "04_heavy": {
+      "mesh": "SourceArt/Derived/04_heavy/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 2827,
+      "triangles": 5690,
+      "uv_preserved": true,
+      "method": "Known-good supplied source skin, registered lateral fit, barycentric transfer with four normalized influences; original target geometry and UV unchanged.",
+      "lateral_fit": 0.9842908377335656,
+      "unweighted_vertices": 0
+    },
+    "05_captain": {
+      "mesh": "SourceArt/Derived/05_captain/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 2819,
+      "triangles": 5682,
+      "uv_preserved": true,
+      "method": "Known-good supplied source skin, registered lateral fit, barycentric transfer with four normalized influences; original target geometry and UV unchanged.",
+      "lateral_fit": 0.9719698321528655,
+      "unweighted_vertices": 0
+    },
+    "10_priest": {
+      "mesh": "SourceArt/Derived/10_priest/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 2941,
+      "triangles": 5954,
+      "uv_preserved": true,
+      "method": "Known-good supplied source skin, registered lateral fit, barycentric transfer with four normalized influences; original target geometry and UV unchanged.",
+      "lateral_fit": 1.02796912477768,
+      "unweighted_vertices": 0
+    },
+    "11_slinger": {
+      "mesh": "SourceArt/Derived/11_slinger/MeshyHumanoid.fbx",
+      "bones": 72,
+      "vertices": 2886,
+      "triangles": 5780,
+      "uv_preserved": true,
+      "method": "Known-good supplied source skin, registered lateral fit, barycentric transfer with four normalized influences; original target geometry and UV unchanged.",
+      "lateral_fit": 0.9978054324070518,
+      "unweighted_vertices": 0
+    }
+  }
+}

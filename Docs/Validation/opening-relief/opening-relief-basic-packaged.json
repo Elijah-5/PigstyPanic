@@ -1,0 +1,25 @@
+{
+  "scenario": "opening-relief-basic",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 0.5000001788139343,
+  "level": 15,
+  "wave": 4,
+  "corn": 240,
+  "loadout": [],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "all fifteen levels have no fire saboteur in their first four waves",
+    "late openings retain two-front pressure with bounded bodies, ranks and support combinations",
+    "sixth wave onwards, boss payloads and boss escorts remain byte-for-field unchanged",
+    "levels one through nine only substitute early fire throwers; budgets and timing are unchanged",
+    "spawn order, lanes, squad indices and displayed formation counts agree",
+    "starting budgets are unchanged; fixed early bridge bonuses total eighty corn",
+    "normal clear settlement pays 60/70/40/70 once each, without any economic towers"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "d3db6afe85bdedbc0502717e365e43ff10689d2c92b566adaa6ebe08073c56f5",
+  "process_exit_code": 0
+}

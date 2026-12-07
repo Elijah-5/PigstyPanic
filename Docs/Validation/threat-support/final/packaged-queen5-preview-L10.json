@@ -1,0 +1,34 @@
+{
+	"scenario": "queen5-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 4.6646194458007812,
+	"level": 10,
+	"wave": 1,
+	"corn": 3340,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		},
+		{
+			"kind": 5,
+			"tier": 5,
+			"branch": 2,
+			"invested": 1130
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"comparison uses the actual paid fourth and fifth Queen with the same original hive mesh",
+		"eighteen generated status icons use two square atlases limited to 128 pixels",
+		"fifth hive has a seated black-violet crown plus a smaller floating copy",
+		"lower crown touches the hive and upper crown has only a ten-centimeter floating gap",
+		"fifth tier has a distinct darker wax material retaining the original UV texture",
+		"all Emperor haze, strikes and new impacts remain inside the shared 64-slot pool"
+	],
+	"failures": []
+}

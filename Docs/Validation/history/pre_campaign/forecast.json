@@ -1,0 +1,17 @@
+{
+	"scenario": "forecast",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 11.002046585083008,
+	"wave": 1,
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"all eleven illustrated UI textures load",
+		"visible crop forecast preserves current and upgraded next-wave yields",
+		"rendered farm capture requested"
+	],
+	"failures": []
+}

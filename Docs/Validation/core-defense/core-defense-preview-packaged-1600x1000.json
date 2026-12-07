@@ -1,0 +1,44 @@
+{
+  "scenario": "core-defense-preview",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 3.5166640281677246,
+  "level": 15,
+  "wave": 0,
+  "corn": 96890,
+  "loadout": [
+    {
+      "kind": 2,
+      "tier": 1,
+      "branch": 0,
+      "invested": 30
+    },
+    {
+      "kind": 1,
+      "tier": 1,
+      "branch": 0,
+      "invested": 60
+    },
+    {
+      "kind": 1,
+      "tier": 1,
+      "branch": 0,
+      "invested": 60
+    }
+  ],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "all nine maps reserve exactly the whole cells touched by the actual pigsty mesh",
+    "every other interior tile is usable ground or road, including the former protected front rows",
+    "every lane and wide-road band accepts a wall at its last road cell",
+    "last-cell walls are real blockers before humans can enter the core fight",
+    "all sampled core melee goals stay in the front 120-degree sector",
+    "every sampled core melee goal has at least two legal seven-metre cannon sites",
+    "ordinary towers on newly opened ground cannot permanently trap the core attackers"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "8298bfa0d86c74e45e2a11e381038d318f4f6d94a124597a4ee3a06845733183",
+  "process_exit_code": 0
+}

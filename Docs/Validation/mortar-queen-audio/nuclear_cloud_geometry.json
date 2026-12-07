@@ -1,0 +1,7 @@
+{
+  "triangles": 680,
+  "components_per_explosion": 1,
+  "textures": 0,
+  "new_lights": 0,
+  "generated_by": "Scripts/create_nuclear_cloud_blender.py"
+}

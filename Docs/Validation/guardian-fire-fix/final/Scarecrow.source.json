@@ -1,0 +1,17 @@
+{
+  "tool": "built-in imagegen",
+  "use_case": "style-transfer",
+  "generated_file": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-e9ecdefa-f862-4a1c-a458-24997c87a1cc.png",
+  "references": [
+    "SourceArt/UI/Hive.png",
+    "SourceArt/Derived/19_tin_scarecrow/Scarecrow.png"
+  ],
+  "prompt": "SourceArt/UI/Scarecrow.prompt.txt",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "alpha": true,
+  "sha256": "a81f06421e289d74f013fc37ceedd5b65819c52fcf07afadca61edeced8e650e",
+  "aspect_preserved": true
+}

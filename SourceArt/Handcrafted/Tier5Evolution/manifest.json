@@ -1,0 +1,43 @@
+{
+  "new_meshy_models": 0,
+  "unit": "cm",
+  "meshes": [
+    {
+      "name": "EvolutionLeaf",
+      "triangles": 22,
+      "material_slots": [
+        "Edge",
+        "Leaf"
+      ]
+    },
+    {
+      "name": "CalyxLeaf",
+      "triangles": 68,
+      "material_slots": [
+        "Edge",
+        "Leaf"
+      ]
+    },
+    {
+      "name": "RootStone",
+      "triangles": 52,
+      "material_slots": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "SolarHalo",
+      "triangles": 72,
+      "material_slots": [
+        "Energy"
+      ]
+    },
+    {
+      "name": "HoneyRiver",
+      "triangles": 28,
+      "material_slots": [
+        "Honey"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+	"scenario": "healing-storage-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 8590,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		},
+		{
+			"kind": 1,
+			"tier": 1,
+			"branch": 0,
+			"invested": 60
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"healing apiaries build through the actual upgrade and evolution interfaces",
+		"zero through three stored charges show exactly that many green vials; the remaining vials use shared translucent grey",
+		"sixty combat seconds fill three visually distinct stored charges",
+		"automatic healing consumes one green vial immediately and launches its bottle",
+		"healing flight freezes on pause and restores thirty-six percent maximum health on contact",
+		"a wasted full-health delivery refunds both the charge and green-vial visual"
+	],
+	"failures": []
+}

@@ -1,0 +1,24 @@
+{
+  "suites": [
+    {
+      "suite": "core",
+      "cases": 16,
+      "passed": true,
+      "wall_seconds": 7.89,
+      "native_log": "/private/tmp/pigsty-panic-ue52/balance-audit-core-limit16-30hz.log",
+      "report": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/balance-audit-30hz/core-limit16-30hz.audit.json",
+      "hz": 30
+    }
+  ],
+  "protected_hashes": {
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/Pigsty/Data/DA_Balance.uasset": "db3f7786e9557739f3f3b83ad0938c5f09994c79c22d01ee8a69de5d47ca4fc9",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app/Contents/MacOS/PigstyPanic": "c478b29e8f77cc4154365f7667df91911a8a8634f53ae00d5fd9a9d91744ae8f",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "84b76e33b16223ad0ee1f63797bf0c9690e2f6372de1244840e11c272e5f0ccf",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "28a2af5e5cc0e8b92ad35476fa50bd58aa8ee94c3871466f3b941bbdd69ec933"
+  },
+  "protected_files_unchanged": true,
+  "production_balance_changed": false,
+  "app_replaced": false,
+  "scope": "Controlled native fixtures, not campaign difficulty acceptance."
+}

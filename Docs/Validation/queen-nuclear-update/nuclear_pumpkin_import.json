@@ -1,0 +1,47 @@
+{
+  "source": "SourceArt/Incoming/17_nuclear_pumpkin/Meshy_AI_Radioactive_Pumpkin_Bomb_20261205_texture.fbx",
+  "derived": "SourceArt/Derived/17_nuclear_pumpkin/NuclearPumpkin_Low.fbx",
+  "original_triangles": 2312,
+  "runtime_triangles": 1800,
+  "reduction_percent": 22.15,
+  "bounds_before": [
+    [
+      -0.4649042785167694,
+      -0.9523874521255493,
+      -0.586134672164917
+    ],
+    [
+      0.4687739610671997,
+      0.9502418041229248,
+      0.5857065916061401
+    ]
+  ],
+  "bounds_after": [
+    [
+      -0.4649042785167694,
+      -0.9523874521255493,
+      -0.586134672164917
+    ],
+    [
+      0.4687739610671997,
+      0.9502418041229248,
+      0.5857065916061401
+    ]
+  ],
+  "maximum_size_change": 0.0,
+  "symbol_baked_to_positive_x": true,
+  "symbol_rotation_radians": 3.140553709740794,
+  "original_uv_layer_retained": true,
+  "original_source_retained": true,
+  "asset": "/Game/Pigsty/Accessories/NuclearPumpkin/NuclearPumpkin_Low.NuclearPumpkin_Low",
+  "base_texture_max_size": 1024,
+  "crack_mask_size": 256,
+  "cracks_only_on_orange_preserving_black_trefoil": true,
+  "model_max_dimension_cm": 84,
+  "evolution_cost": 280,
+  "chance": 0.25,
+  "damage": 480.0,
+  "radius": 700.0,
+  "delay": 2.5,
+  "source_textures_unchanged": true
+}

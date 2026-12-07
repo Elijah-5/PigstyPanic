@@ -1,0 +1,20 @@
+{
+  "slot": "18_saboteur",
+  "name": "火罐破坏者",
+  "origin": "User-supplied Meshy export; built-in imagegen local albedo repair; native Blender surface correction and vertex blush",
+  "source": "SourceArt/Incoming/18_saboteur/source.json",
+  "prepared_triangles": 6264,
+  "runtime_bound": true,
+  "rigged": true,
+  "material_slots": 1,
+  "sweat_geometry": false,
+  "prompt": "SourceArt/Derived/18_saboteur/albedo_repair.prompt.txt",
+  "files": {
+    "Saboteur_HeatReady.glb": "82aac237590a33a00ce757c2c66d239721190ff347046b8dcf9e67767941a34e",
+    "Saboteur_HeatReady.blend": "6b4967cdf123e521b9cb43cea5d9aba50bc0c36d0bf680ddf985de6cf745d0b0",
+    "Saboteur_HeatReady.fbx": "398492185a4b2c8fc261ec40afd09a08a6d883fb8511d6ece169beac3ac20fd2"
+  },
+  "ue_asset": "/Game/Pigsty/Models/18_saboteur/SM_Saboteur_HeatReady",
+  "skeleton_bones": 72,
+  "skill_animation": "Throw"
+}

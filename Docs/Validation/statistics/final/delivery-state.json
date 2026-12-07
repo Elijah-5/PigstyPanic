@@ -1,0 +1,26 @@
+{
+  "status": "review proposal before deployment",
+  "original_app_replaced": false,
+  "production_balance_changed": false,
+  "zip_created": false,
+  "save_files_unchanged": true,
+  "all_original_protected_hashes_match": true,
+  "protected_checks": {
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/Pigsty/Data/DA_Balance.uasset": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app/Contents/MacOS/PigstyPanic": true,
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app/Contents/UE/PigstyPanic/Content/Paks/PigstyPanic-Mac.pak": true,
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": true,
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": true
+  },
+  "tested_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app",
+  "tested_executable_sha256": "30206f4e56445bbf618a82f0409680ba080bdcd455fa2b26fba2cc0f25b04119",
+  "targeted_native_assertions": 172,
+  "main_valid_cases": 7035,
+  "compact_cases": 996,
+  "rated_stages": 38,
+  "total_stages": 45,
+  "conditional_scoring_not_intrinsic_power": true,
+  "candidate_native_validated": false,
+  "user_requested_no_replacement": true
+}

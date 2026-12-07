@@ -1,0 +1,13 @@
+{
+  "version": "opening-relief-1",
+  "first_adjusted_level": 10,
+  "fire_free_waves": 4,
+  "unit_caps": [10, 11, 14, 24, 28],
+  "extra_clear_corn": [20, 30, 0, 30, 0],
+  "rank_two_caps": [2, 3, 5, 5, 14],
+  "elite_caps": [0, 0, 1, 2, 2],
+  "support_caps": [0, 1, 2, 2, 4],
+  "arrival_gap_seconds": [9, 10, 7, 10, 12],
+  "recovery_spawn_gap_seconds": 2.5,
+  "notes": "Applied after final layouts and wave swaps. Starting budgets, towers, bosses and waves 6+ remain unchanged. Early fire substitutions do not add enemies; later waves do not inherit removed bodies. Wave 5 is limited to one rank-one saboteur and two rank-three elites."
+}

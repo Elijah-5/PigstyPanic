@@ -1,0 +1,94 @@
+{
+	"scenario": "elite-balance",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 150.76991271972656,
+	"level": 7,
+	"wave": 1,
+	"corn": 135,
+	"loadout": [
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 1,
+			"tier": 3,
+			"branch": 2,
+			"invested": 215
+		},
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 3,
+			"tier": 3,
+			"branch": 1,
+			"invested": 325
+		},
+		{
+			"kind": 4,
+			"tier": 3,
+			"branch": 1,
+			"invested": 250
+		},
+		{
+			"kind": 5,
+			"tier": 3,
+			"branch": 2,
+			"invested": 290
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		}
+	],
+	"defeated": 25,
+	"sty_health": 400,
+	"checks": [
+		"normal-HP fixture buys all towers, upgrades and specialties within 3800 corn",
+		"normal-HP case 0: defeated at 27.9s, boss HP 0, sty 400",
+		"normal-HP case 2: defeated at 27.5s, boss HP 0, sty 400",
+		"normal-HP case 3: defeated at 29.6s, boss HP 0, sty 400"
+	],
+	"failures": [
+		"normal-HP case 1: sty lost at 65.5s, boss HP 27592, sty 0"
+	]
+}

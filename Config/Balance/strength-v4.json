@@ -1,0 +1,41 @@
+{
+  "schema": "pigsty.strength-profile.v4",
+  "version": 4,
+  "scenario_weights": {
+    "normal": 0.2,
+    "fast": 0.15,
+    "dense": 0.2,
+    "armor": 0.15,
+    "holy": 0.15,
+    "fire": 0.1,
+    "economy": 0.05
+  },
+  "outcome_weights": {
+    "threat": 0.6,
+    "assets": 0.3,
+    "economy": 0.1
+  },
+  "minimum_reference_gain": 0.01,
+  "minimum_coverage": 0.75,
+  "review_band": 0.25,
+  "note": "Fixed planned threat denominator; net enemy life removed = actual life damage minus enemy healing. Defeat makes leftover wealth worthless. Prices are not normalized twice. Missing pairs stay unscored.",
+  "review_min": 80,
+  "review_max": 125,
+  "horizon_weights": {
+    "60": 0.3,
+    "240": 0.7
+  },
+  "background_weights": {
+    "corn-wall": 0.25,
+    "mortar-wall": 0.25,
+    "no-wall": 0.25,
+    "projectile-cover": 0.25
+  },
+  "marginal_review_min": 0.75,
+  "marginal_review_max": 1.35,
+  "threat_denominator": "full planned horizon, shared across all variants",
+  "wealth_on_defeat": 0,
+  "enemy_health_file": "Config/Balance/audit-enemies.json",
+  "minimum_reference_tier": 2,
+  "reference_note": "Native corn II is reused as a minimum unlocked technology alternative for 110-corn tier-I stages, at the same enemy/background tier, geometry and horizon, adding the five unspent corn."
+}

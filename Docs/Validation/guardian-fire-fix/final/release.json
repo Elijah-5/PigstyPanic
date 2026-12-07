@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-05",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "previous_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-guardian-fire-fix-20261205-235713.app",
+  "checks": {
+    "packaged-guardian-fire-live-L7-A-logic": 7,
+    "packaged-guardian-rules-L7-A-logic": 27,
+    "packaged-ghost-render-1600x1000": 5
+  },
+  "actual_fire_sequence": {
+    "throws": 8,
+    "blocked": 4,
+    "normal_block_probability": 0.45,
+    "victim_distance_cm": 632.456,
+    "all_blocked_hits_preserved_life_and_prevented_burn": true
+  },
+  "cooldowns_seconds": [
+    2,
+    1.2,
+    0.8,
+    0
+  ],
+  "ranged_projectiles_only": true,
+  "cover_cm": {
+    "level1": 600,
+    "level2": 700,
+    "level3_range": 850,
+    "level3_mirror": 700,
+    "level4_range": 1000,
+    "level4_mirror": 800
+  },
+  "ghost_shield": {
+    "triangles": 130,
+    "pooled": true,
+    "new_textures": 0,
+    "new_lights": 0,
+    "new_meshy_models": 0,
+    "beam_removed": true
+  },
+  "bundle_entries_match_tested_app": 454,
+  "signature_verified": true,
+  "save_hashes_unchanged": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "84b76e33b16223ad0ee1f63797bf0c9690e2f6372de1244840e11c272e5f0ccf",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "1cff76cbafcb79cd9e97d131e97e322338230247d7064604389d82ee9e614840",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/SaveGames/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72"
+  },
+  "screenshots_sha256": {
+    "Guardian_FireBlocked_1600x1000.png": "0cce9ccd5e6c65381a13a881076b16311720f6f36fd8907b2be069d06dc2db98",
+    "Guardian_ShieldThrow_1600x1000.png": "4044937458018faf90954152a7237a3700918d2b85e08b758fecfc26677d8812"
+  },
+  "ui_layout_1280_checked_before_visual_only_changes": true,
+  "test_scope": "targeted real-fire and guardian rules, actual ghost rendering and UI bounds; no full-campaign/FPS acceptance",
+  "zip_created": false
+}

@@ -1,0 +1,16 @@
+{
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/Mac/PigstyPanic.app",
+  "architecture": "arm64 / Apple Silicon",
+  "binary_sha256": "20bd19ed4ee3221e263c3aa0cfee58cafdcb8d1ec0ebc17325c7f882cee7bc39",
+  "original_save_sha256": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+  "bundled_seed_sha256": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+  "original_save_unchanged": true,
+  "slots": {
+    "1": "Existing campaign progress",
+    "2": "New campaign",
+    "3": "Testing - all unlocked"
+  },
+  "single_cell_roads": true,
+  "packaged_checks": 18,
+  "code_signature_verification": "codesign --verify --deep --strict passed"
+}

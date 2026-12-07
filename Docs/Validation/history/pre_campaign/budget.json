@@ -1,0 +1,28 @@
+{
+	"scenario": "budget",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 166.33990478515625,
+	"wave": 3,
+	"defeated": 60,
+	"sty_health": 400,
+	"checks": [
+		"balance asset is valid",
+		"two complete fixed routes",
+		"opening purchase fits the initial 200 corn",
+		"opening purchase fits the initial 200 corn",
+		"opening purchase fits the initial 200 corn",
+		"opening purchase fits the initial 200 corn",
+		"opening uses the actual starting budget",
+		"between-wave purchase uses only earned corn",
+		"between-wave purchase uses only earned corn",
+		"between-wave purchase uses only earned corn",
+		"between-wave purchase uses only earned corn",
+		"launcher upgrade is affordable from earned corn",
+		"launcher upgrade is affordable from earned corn",
+		"launcher upgrade is affordable from earned corn",
+		"launcher upgrade is affordable from earned corn",
+		"starting 200 corn and earned rewards can clear all three waves"
+	],
+	"failures": []
+}

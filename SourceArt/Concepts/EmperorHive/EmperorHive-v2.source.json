@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "kind": "user accepted concept reference, not an in-game screenshot",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-9ffdff4d-1570-47b9-b9ea-98c2e548c033.png",
+  "sha256": "926578c396b33736a91bf4ffa414a91eed0e917e60a38907b7b692015cbbf665",
+  "prompt": "EmperorHive-v2.prompt.txt",
+  "references": [
+    "SourceArt/Accessories/RoyalCrownAccessory/BeeRoyal-v2.png",
+    "Saved/Validation/Queen4_vs_Queen5.png"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"scenario": "maintenance",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 1,
+	"wave": 1,
+	"corn": 887,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 3,
+			"branch": 1,
+			"invested": 130
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"hay repair fixture builds on a legal path",
+		"paid repair charges by missing health and fully restores the wall",
+		"repair does not increase sale investment or charge a full-health wall",
+		"unaffordable repair does not restore health",
+		"repair requires the pig to be in build range",
+		"paused and close-up states cannot purchase repairs",
+		"lower-tier hay has no passive regeneration",
+		"max-tier hay regenerates four HP per game second without corn cost",
+		"passive regeneration freezes while paused",
+		"paid repair also works during active combat",
+		"both specialties regenerate without overhealing",
+		"first three levels grant an extra cannon budget and delay fast or shielded pressure",
+		"all six imported running clips avoid abrupt left or right foot flips"
+	],
+	"failures": []
+}

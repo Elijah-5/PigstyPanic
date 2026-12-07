@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "previous_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-priest-presentation-20261205-192644.app",
+  "checks": {
+    "packaged-elite-rules-L7-A": 29,
+    "packaged-priest-visuals-L7-A": 2
+  },
+  "bundle_entries_match_tested_app": 454,
+  "signature_verified": true,
+  "save_hashes_unchanged": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "5a233684de2e8d0615cf6fc7380e5752fd2e3ecf684e9d4afb080fc9599ef3b3",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "1cff76cbafcb79cd9e97d131e97e322338230247d7064604389d82ee9e614840",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/SaveGames/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72"
+  },
+  "screenshots_sha256": {
+    "Priest_Charged.png": "c544ae844ba7e5912aa821e3cdc761828200283f7695d2ca5441c69933c646df",
+    "Priest_Revive_Target.png": "19dd352a27e906747622b7d1194f0d6571a329c9a48e3baaef34442d3dfb1579",
+    "Priest_Weak.png": "8a31187d7183c4a35babdd040a902a4ee9a5a10d9aaf42856240ce62c764cbfc"
+  },
+  "source": "native packaged Mac Metal renderer; original PNGs",
+  "normal_loadout_unchanged": true,
+  "no_gameplay_balance_changes": true,
+  "shield_display": "single active layer durability plus remaining/total layers",
+  "captures": [
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 31.581809997558594,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Charged.png",
+      "phase": "sealed",
+      "hp": 28406.009765625,
+      "layers": 5,
+      "seal": 986,
+      "revive_windup": 0,
+      "revive_soul": -1,
+      "weak_seconds": 0
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 40.2901496887207,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Revive_Target.png",
+      "phase": "sealed",
+      "hp": 26877.03125,
+      "layers": 4,
+      "seal": 646,
+      "revive_windup": 1.3499584197998047,
+      "revive_soul": 7,
+      "weak_seconds": 0,
+      "target_kind": 4,
+      "target_tier": 3
+    },
+    {
+      "case": 2,
+      "kind": 4,
+      "t": 57.26585006713867,
+      "file": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/Validation/Priest_Weak.png",
+      "phase": "weak",
+      "hp": 19167.54296875,
+      "layers": 0,
+      "seal": 0,
+      "revive_windup": 0,
+      "revive_soul": -1,
+      "weak_seconds": 7.59254789352417
+    }
+  ],
+  "zip_created": false
+}

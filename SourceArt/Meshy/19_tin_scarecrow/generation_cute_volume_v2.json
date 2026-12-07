@@ -1,0 +1,13 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "edit_target": "main.png",
+  "source_image": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-0d558b80-5890-489e-b0af-67294dbe3914.png",
+  "image": "cute_volume_v2.png",
+  "prompt": "prompt_cute_volume_v2.txt",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "c36ee7701b4c9b95315d5663bc456e24ec56b58e021453e97b29bc0c495b14bb",
+  "aspect_ratio_preserved": true,
+  "runtime_imported": false
+}

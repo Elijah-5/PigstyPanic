@@ -1,0 +1,29 @@
+{
+	"scenario": "frontend-healing-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 2.400984525680542,
+	"level": 1,
+	"wave": 1,
+	"corn": 4795,
+	"loadout": [
+		{
+			"kind": 0,
+			"tier": 3,
+			"branch": 1,
+			"invested": 175
+		},
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"directional translucent healing renders inside bounded pool"
+	],
+	"failures": []
+}

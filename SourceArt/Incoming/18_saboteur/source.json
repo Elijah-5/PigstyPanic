@@ -1,0 +1,33 @@
+{
+  "slot": "18_saboteur",
+  "archive": "/Users/linjingyang/Downloads/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.zip",
+  "sha256": "ebdcedcc45cb4bfb98698c50bcef4b1a4617b5e467bec3192f18279dd18e1408",
+  "files": [
+    "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.fbx",
+    "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.png",
+    "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_metallic.png",
+    "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_normal.png",
+    "Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture_roughness.png"
+  ],
+  "metrics": {
+    "file": "SourceArt/Incoming/18_saboteur/Meshy_AI_Goggleclad_Fire_Adventurer_20261205_texture.fbx",
+    "binary": true,
+    "version": 7400,
+    "geometry": [
+      {
+        "vertices": 3094
+      },
+      {
+        "polygons": 6264,
+        "triangles": 6264
+      }
+    ],
+    "mesh_count": 1,
+    "animation_stacks": 0,
+    "deformers": 0,
+    "skeleton_markers": [],
+    "has_skin": false
+  },
+  "status": "repaired and imported as staged art; no skeleton or runtime enemy binding",
+  "origin": "User-supplied Meshy export"
+}

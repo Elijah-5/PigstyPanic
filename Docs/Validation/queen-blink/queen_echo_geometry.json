@@ -1,0 +1,15 @@
+{
+  "source": "SourceArt/Derived/14_bee/Body.fbx",
+  "source_triangles": 2300,
+  "body_proxy_triangles": 240,
+  "stinger_triangles": 32,
+  "shared_slots": 18,
+  "maximum_echo_triangles": 4896,
+  "instanced_components": 2,
+  "per_echo_actors": 0,
+  "per_echo_materials": 0,
+  "lights": 0,
+  "fade_seconds": 0.34,
+  "additional_meshy_budget": 0,
+  "original_coordinate_frame_retained": true
+}

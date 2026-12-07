@@ -1,0 +1,37 @@
+{
+  "total_checks": 181,
+  "reports": [
+    {
+      "scenario": "packaged-wall-rules-L1",
+      "checks": 46,
+      "passed": true
+    },
+    {
+      "scenario": "packaged-wall-rules-L7",
+      "checks": 46,
+      "passed": true
+    },
+    {
+      "scenario": "packaged-wall-rules-L15",
+      "checks": 46,
+      "passed": true
+    },
+    {
+      "scenario": "packaged-crowd-motion-L7",
+      "checks": 20,
+      "passed": true
+    },
+    {
+      "scenario": "packaged-escort-crowd-L15",
+      "checks": 22,
+      "passed": true
+    },
+    {
+      "scenario": "packaged-wall-preview-L15",
+      "checks": 1,
+      "passed": true
+    }
+  ],
+  "full_campaign_playtesting": "left to user",
+  "screenshots": "Staged wave-0 fixture with high wallet for native appearance review; not an actual campaign wave."
+}

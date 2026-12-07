@@ -1,0 +1,19 @@
+{
+  "scenario": "task-timed-preview",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 4.500003337860107,
+  "level": 11,
+  "wave": 2,
+  "corn": 400,
+  "loadout": [],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "click-expanded task stays readable without pausing combat"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "aef7c5d5769c6691ddb6cc477f5399002c11d182f741535cb535bc8974599670",
+  "process_exit_code": 0
+}

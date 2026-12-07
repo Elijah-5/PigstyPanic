@@ -1,0 +1,20 @@
+{
+  "source_atlases": "SourceArt/UI/StatusCoreAtlas.png; SourceArt/UI/StatusSupportAtlas.png",
+  "source_dimensions": [
+    1254,
+    1254
+  ],
+  "max_runtime_dimension_setting": 128,
+  "verified_packaged_dimensions": [
+    78,
+    78
+  ],
+  "icons_per_atlas": 9,
+  "runtime_pixels_per_icon": 26,
+  "total_icons": 18,
+  "number_backgrounds": false,
+  "icon_tile_backgrounds": false,
+  "health_height_ui_pixels": 10,
+  "shield_height_ui_pixels": 3,
+  "status_countdowns": false
+}

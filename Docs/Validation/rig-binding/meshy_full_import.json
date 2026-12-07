@@ -1,0 +1,385 @@
+{
+  "models": [
+    {
+      "slot": "02_farmhand",
+      "mesh": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/02_farmhand/M_02_farmhand.M_02_farmhand"
+    },
+    {
+      "slot": "03_runner",
+      "mesh": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/03_runner/M_03_runner.M_03_runner"
+    },
+    {
+      "slot": "04_heavy",
+      "mesh": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/04_heavy/M_04_heavy.M_04_heavy"
+    },
+    {
+      "slot": "05_captain",
+      "mesh": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/05_captain/M_05_captain.M_05_captain"
+    },
+    {
+      "slot": "10_priest",
+      "mesh": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/10_priest/M_10_priest.M_10_priest"
+    },
+    {
+      "slot": "11_slinger",
+      "mesh": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid.MeshyHumanoid",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "bones": 73,
+      "source_bones": 72,
+      "container_root": "PigstyMeshyRig",
+      "material": "/Game/Pigsty/Models/11_slinger/M_11_slinger.M_11_slinger"
+    }
+  ],
+  "actions": [
+    {
+      "slot": "02_farmhand",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "02_farmhand",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "02_farmhand",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "02_farmhand",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "02_farmhand",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "02_farmhand",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/02_farmhand/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/02_farmhand/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "03_runner",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/03_runner/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/03_runner/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "04_heavy",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/04_heavy/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/04_heavy/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "05_captain",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/05_captain/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/05_captain/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "10_priest",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/10_priest/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/10_priest/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Walking",
+      "property": "walk",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Walk.Walk",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.0333333015441895,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Running",
+      "property": "run",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Run.Run",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Attack",
+      "property": "attack",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Attack.Attack",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 2.799999952316284,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Block8",
+      "property": "block",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Block.Block",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 1.6333333253860474,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Block10",
+      "property": "block_alt",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/BlockAlt.BlockAlt",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 0.5333333611488342,
+      "limb_motion_gain": 1.0
+    },
+    {
+      "slot": "11_slinger",
+      "source_action": "Stand_and_Chat",
+      "property": "idle",
+      "clip": "/Game/Pigsty/Models/11_slinger/BoundRig/Actions/Idle.Idle",
+      "skeleton": "/Game/Pigsty/Models/11_slinger/BoundRig/MeshyHumanoid_Skeleton.MeshyHumanoid_Skeleton",
+      "seconds": 5.166666507720947,
+      "limb_motion_gain": 1.0
+    }
+  ],
+  "limb_motion_gain": 1.0
+}

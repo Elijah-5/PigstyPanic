@@ -1,0 +1,33 @@
+{
+	"scenario": "guardian-fire-live",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 13.537777900695801,
+	"level": 7,
+	"wave": 0,
+	"corn": 19235,
+	"loadout": [
+		{
+			"kind": 6,
+			"tier": 2,
+			"branch": 0,
+			"invested": 160
+		},
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"a real unchanged thrower targets the ally from outside the guardian's taunt and throw range",
+		"the live victim is beyond level-one cover and inside the upgraded seven-meter circle",
+		"an actual thrown fire can is blocked: ally loses no life, gains no burn, guardian spends twelve durability",
+		"all seven button hit areas fit inside the toolbar without overlap",
+		"every actual incoming fire can inside cover gets one probability roll; unchanged probabilities produce real blocks"
+	],
+	"failures": []
+}

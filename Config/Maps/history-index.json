@@ -1,0 +1,14 @@
+{
+  "versions": [
+    {
+      "balance_version": "candidate-v3-growth-cooperation-1",
+      "stats_sha1": "9EAEF582BDA461E7B99E6736E9FD6D58EA19EF6E",
+      "layout": "history/growth-cooperation-1.json"
+    },
+    {
+      "balance_version": "candidate-v3-task-strategy-1",
+      "build_sha1": "B213EE345CBF84DA1611D0818216796E38C02569",
+      "layout": "history/task-strategy-1.json"
+    }
+  ]
+}

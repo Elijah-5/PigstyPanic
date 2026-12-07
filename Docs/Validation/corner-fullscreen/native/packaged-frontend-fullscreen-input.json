@@ -1,0 +1,32 @@
+{
+	"scenario": "frontend-fullscreen-input",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 12.006908416748047,
+	"level": 1,
+	"wave": 0,
+	"corn": 260,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"Retina rendering and input share high-DPI mode",
+		"Mac does not apply a second primary-display pointer scale",
+		"native Mac fullscreen transition actually completed",
+		"fullscreen Slate origin matches the actual Cocoa content view",
+		"fullscreen Slate dimensions match the actual Cocoa content view",
+		"fullscreen home navigation visible center matches its Slate hit target",
+		"fullscreen center click opens level selection",
+		"fullscreen catalog back visible center matches its Slate hit target",
+		"fullscreen center click returns home",
+		"fullscreen pause visible center matches its Slate hit target",
+		"fullscreen top-right pause click pauses gameplay",
+		"fullscreen resume visible center matches its Slate hit target",
+		"fullscreen pause menu center click resumes gameplay",
+		"windowed home navigation visible center matches its Slate hit target",
+		"windowed center click opens defense catalog",
+		"windowed catalog back visible center matches its Slate hit target",
+		"windowed center click returns home"
+	],
+	"failures": []
+}

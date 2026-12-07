@@ -1,0 +1,29 @@
+{
+	"scenario": "corner-regression",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 320,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"map 1: all columns of farmers, guards and runners complete every bend on every route",
+		"map 1 route 1: mixed crowds pass all interior bends without a frozen tail",
+		"map 1 route 2: mixed crowds pass all interior bends without a frozen tail",
+		"map 2: all columns of farmers, guards and runners complete every bend on every route",
+		"map 2 route 1: mixed crowds pass all interior bends without a frozen tail",
+		"map 2 route 2: mixed crowds pass all interior bends without a frozen tail",
+		"map 3: all columns of farmers, guards and runners complete every bend on every route",
+		"map 3 route 1: mixed crowds pass all interior bends without a frozen tail",
+		"map 3 route 2: mixed crowds pass all interior bends without a frozen tail",
+		"map 3 route 3: mixed crowds pass all interior bends without a frozen tail",
+		"level seven left route: 135 three-person guard formations clear the bends without mutual avoidance deadlock",
+		"level seven left route: 27 guard trios finish the last turn and reach attack range at the real pigsty",
+		"level seven left route: 240 tightly packed offset trios pass at 30, 60 and 120 FPS",
+		"level seven left route: 54 full-route guard trios arrive without a three-second noncombat stall"
+	],
+	"failures": []
+}

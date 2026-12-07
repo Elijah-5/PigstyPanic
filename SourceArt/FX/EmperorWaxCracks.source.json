@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-1108743d-b50e-43fa-89fb-59edb79f3d4c.png",
+  "sha256": "c00609f6cd871f04380ed89691546cb61ee0562827a028f14f26cb499c23a63c",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 2,
+  "png_bit_depth": 8,
+  "prompt": "EmperorWaxCracks.prompt.txt"
+}

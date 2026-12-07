@@ -1,0 +1,11 @@
+{
+  "version": "candidate-v3-growth-cooperation-1",
+  "stages": 46,
+  "changed_output_cases": 192,
+  "moving_cases": 96,
+  "direct_upgrade_cases": 207,
+  "six_building_cases": 8,
+  "full_new_composite_scores": false,
+  "opening_testing": "User-owned; automatic opening tests terminated on request. No wave edits were made.",
+  "campaign_counts_and_ranks": "preserved; no additional wave changes made from opening probes"
+}

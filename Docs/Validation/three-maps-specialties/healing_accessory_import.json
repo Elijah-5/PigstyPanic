@@ -1,0 +1,39 @@
+{
+  "source": "SourceArt/Incoming/16_mud_healing/Meshy_AI_Lotus_Alchemy_Crown_20261205_texture.fbx",
+  "derived": "SourceArt/Derived/16_mud_healing/LotusHealing_Low.fbx",
+  "original_triangles": 6712,
+  "runtime_triangles": 1800,
+  "reduction_percent": 73.18,
+  "bounds_before": [
+    [
+      -0.9252546429634094,
+      -0.8864645957946777,
+      -0.7165119647979736
+    ],
+    [
+      0.9286289215087891,
+      0.8858721852302551,
+      0.7168427109718323
+    ]
+  ],
+  "bounds_after": [
+    [
+      -0.9237248301506042,
+      -0.8857518434524536,
+      -0.709668755531311
+    ],
+    [
+      0.9305427074432373,
+      0.8721777200698853,
+      0.7238735556602478
+    ]
+  ],
+  "maximum_size_change": 0.008128938956095233,
+  "original_uv_layer_retained": true,
+  "original_source_retained": true,
+  "asset": "/Game/Pigsty/Accessories/LotusHealing/LotusHealing_Low.LotusHealing_Low",
+  "texture_max_size": 512,
+  "material_slots": 1,
+  "accessory_height_cm": 70,
+  "bound_to_healing_beehive_base": true
+}

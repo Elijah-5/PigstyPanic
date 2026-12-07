@@ -1,0 +1,9 @@
+newmtl ReactorRim
+Kd 0.16 0.115 0.065
+illum 2
+Ns 30
+
+newmtl ReactorShell
+Kd 0.075 0.052 0.035
+illum 2
+Ns 30

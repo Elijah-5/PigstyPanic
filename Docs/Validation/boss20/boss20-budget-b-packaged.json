@@ -1,0 +1,77 @@
+{
+  "scenario": "boss20-budget-b",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 44.482826232910156,
+  "level": 16,
+  "wave": 8,
+  "corn": 80,
+  "loadout": [
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 1,
+      "invested": 290
+    },
+    {
+      "kind": 2,
+      "tier": 4,
+      "branch": 1,
+      "invested": 290
+    },
+    {
+      "kind": 1,
+      "tier": 5,
+      "branch": 1,
+      "invested": 915
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 405
+    },
+    {
+      "kind": 3,
+      "tier": 5,
+      "branch": 2,
+      "invested": 1220
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 4,
+      "tier": 3,
+      "branch": 1,
+      "invested": 300
+    },
+    {
+      "kind": 6,
+      "tier": 4,
+      "branch": 2,
+      "invested": 460
+    }
+  ],
+  "defeated": 12,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+    "paid short encounter advances normally without an immediate setup failure"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "6459ddbd227fce6d7efbd0960c4100f24ae7c8a74e7ee8abf08d02226043acc2",
+  "process_exit_code": 0
+}

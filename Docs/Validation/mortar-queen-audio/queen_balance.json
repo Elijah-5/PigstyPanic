@@ -1,0 +1,44 @@
+{
+  "baseline_poison_dps": 22,
+  "previous_stored_poison_dps": 10.780000686645508,
+  "after_poison_dps": 10.780000686645508,
+  "before_attack_intervals": [
+    2.0999999046325684,
+    1.9500000476837158
+  ],
+  "after_attack_intervals": [
+    3.0,
+    2.200000047683716
+  ],
+  "before_queen_three_dps": 10.5,
+  "after_queen_three_dps": 10.5,
+  "instant_poison_ticks": {
+    "worker": 1,
+    "queen_first": 2,
+    "queen_later": 1
+  },
+  "poison_duration_seconds": {
+    "first": 4,
+    "later": 2
+  },
+  "extra_hits_before_modifiers": [
+    217.8,
+    72.6,
+    54.45,
+    29.04
+  ],
+  "additional_poison_reduction": 0.3,
+  "previous_extra_hit_reduction": 0.45,
+  "secondary_target_reduction": 0.5,
+  "final_attack_intervals_seconds": [
+    3,
+    2.2
+  ],
+  "reductions_independent": true,
+  "changed_asset_fields": [
+    "Beehive.TierFour.StingDPS",
+    "Beehive.BranchB.StingDPS",
+    "Beehive.BranchB.Interval",
+    "Beehive.TierFour.Interval"
+  ]
+}

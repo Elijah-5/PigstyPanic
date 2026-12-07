@@ -1,0 +1,145 @@
+{
+	"scenario": "ordnance-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 21.384681701660156,
+	"level": 15,
+	"wave": 8,
+	"corn": 98150,
+	"loadout": [
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 1,
+			"invested": 60
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 2,
+			"invested": 60
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 1,
+			"invested": 125
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 2,
+			"invested": 125
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 1,
+			"invested": 60
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 2,
+			"invested": 60
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 1,
+			"invested": 125
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 2,
+			"invested": 125
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 1,
+			"invested": 60
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 2,
+			"invested": 60
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 1,
+			"invested": 125
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 2,
+			"invested": 125
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 1,
+			"invested": 60
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 2,
+			"invested": 60
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 1,
+			"invested": 125
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 2,
+			"invested": 125
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 1,
+			"invested": 60
+		},
+		{
+			"kind": 1,
+			"tier": 5,
+			"branch": 2,
+			"invested": 60
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 1,
+			"invested": 125
+		},
+		{
+			"kind": 3,
+			"tier": 5,
+			"branch": 2,
+			"invested": 125
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"average_fps": 117.08593309018988,
+	"p95_frame_ms": 9.0488307178020477,
+	"sampled_frames": 797,
+	"cpu": "Apple M1 Max",
+	"resolution": "1600x1000",
+	"checks": [
+		"the native stress scene builds twenty legal mixed high-tier defenses",
+		"twenty mixed towers and thirty-two humans maintain at least thirty average rendered FPS in the short native scene",
+		"cluster visuals reuse the fixed 128-instance pool",
+		"native full-charge conduction, cluster fruit, fission and fusion are captured"
+	],
+	"failures": []
+}

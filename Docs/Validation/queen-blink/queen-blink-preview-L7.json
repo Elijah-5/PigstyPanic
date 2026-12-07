@@ -1,0 +1,29 @@
+{
+	"scenario": "queen-blink-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 2.9650282859802246,
+	"level": 7,
+	"wave": 1,
+	"corn": 470,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"royal queen uses the actual purchase / specialty / evolution interfaces",
+		"purple tail tip faces and contacts the victim while the body stays beside it",
+		"empowered body, both wings, crown and stinger are all purple",
+		"the original large stinger uses only thirty-two triangles",
+		"blink traces share the bounded effect pool",
+		"the queen wears its original crown with no extra face mask",
+		"all queen echoes share two shadowless instanced meshes, eighteen slots and at most 4896 triangles"
+	],
+	"failures": []
+}

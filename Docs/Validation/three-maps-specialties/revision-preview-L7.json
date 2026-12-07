@@ -1,0 +1,38 @@
+{
+	"scenario": "revision-preview",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 12.000009536743164,
+	"level": 7,
+	"wave": 1,
+	"corn": 18994,
+	"loadout": [
+		{
+			"kind": 2,
+			"tier": 1,
+			"branch": 0,
+			"invested": 30
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		},
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 1,
+			"invested": 450
+		}
+	],
+	"defeated": 5,
+	"sty_health": 400,
+	"checks": [
+		"crowd fixture builds a wall on the active map",
+		"reduced bee accessory is bound to the flying queen",
+		"reduced lotus accessory is bound to healing apiary tier four",
+		"specialty effects remain within their bounded translucent pool"
+	],
+	"failures": []
+}

@@ -1,0 +1,56 @@
+{
+	"scenario": "elite-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 0,
+	"corn": 3475,
+	"loadout": [
+		{
+			"kind": 0,
+			"tier": 1,
+			"branch": 0,
+			"invested": 40
+		},
+		{
+			"kind": 4,
+			"tier": 1,
+			"branch": 0,
+			"invested": 85
+		}
+	],
+	"defeated": 2,
+	"sty_health": 1000000,
+	"checks": [
+		"serialized fifteen-level balance is valid: ",
+		"fifteen stages and a four-boss relay are serialized",
+		"high and negative resistance use the agreed curve",
+		"elite priest enters without a seal",
+		"actual healing threshold cannot trigger early",
+		"rank three earns one forty-five-point seal and faster healing",
+		"direct hit strips one and one compound venom impact strips exactly three",
+		"one real poison second strips three regardless of frame subdivisions",
+		"ordinary elite cannot recharge its one-use seal",
+		"rank four earns three forty-five-point layers",
+		"resistance falls only when a complete layer shatters",
+		"boss earns one thousand seal durability and sealed healing fills only revival",
+		"eligible elite corpse starts a two-second marked revival",
+		"revival preserves soul/rank/one-use state, grants half life and no loot",
+		"a revived soul cannot yield another corpse or corn drop",
+		"all seals broken gives eight seconds helplessness and minus-ten resistance with no recharge",
+		"boss may earn seals again only after weakness recovers",
+		"pause freezes elite timers",
+		"escort damage consumes one finite shared pool rather than team life",
+		"guard keeps the full twelve-second coverage gap",
+		"boss furnace needs full douse accumulation",
+		"mud douses and interrupts the boss with an exposed window",
+		"rallies grant movement/contact haste without stacking or accelerating bosses",
+		"anti-heal produces zero actual healing and zero seal charge",
+		"production healing callback charges only restored life",
+		"version-two progress migrates to fifteen stages and unlocks eleven without losing results",
+		"ignited oil inflicts real building burn damage",
+		"mud wash priority removes a live oil hazard"
+	],
+	"failures": []
+}

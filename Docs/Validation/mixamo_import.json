@@ -1,0 +1,290 @@
+[
+  {
+    "slot": "02_farmhand",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/02_farmhand/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "02_farmhand",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/02_farmhand/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "02_farmhand",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/02_farmhand/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "02_farmhand",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/02_farmhand/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "02_farmhand",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/02_farmhand/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/03_runner/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/03_runner/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/03_runner/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/03_runner/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/03_runner/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/04_heavy/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/04_heavy/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/04_heavy/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/04_heavy/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/04_heavy/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/05_captain/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/05_captain/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/05_captain/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/05_captain/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/05_captain/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/10_priest/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/10_priest/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/10_priest/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/10_priest/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/10_priest/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Walking",
+    "property": "walk",
+    "clip": "/Game/Pigsty/Models/11_slinger/MixamoWalk.MixamoWalk",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.0333333015441895
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Running",
+    "property": "run",
+    "clip": "/Game/Pigsty/Models/11_slinger/MixamoRun.MixamoRun",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.6333333253860474
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Attack",
+    "property": "attack",
+    "clip": "/Game/Pigsty/Models/11_slinger/MixamoAttack.MixamoAttack",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 2.799999952316284
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Block8",
+    "property": "block",
+    "clip": "/Game/Pigsty/Models/11_slinger/Block.Block",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 1.6333333253860474
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Block10",
+    "property": "block_alt",
+    "clip": "/Game/Pigsty/Models/11_slinger/BlockAlt.BlockAlt",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 0.5333333611488342
+  },
+  {
+    "slot": "02_farmhand",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/02_farmhand/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/02_farmhand/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  },
+  {
+    "slot": "03_runner",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/03_runner/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/03_runner/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  },
+  {
+    "slot": "04_heavy",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/04_heavy/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/04_heavy/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  },
+  {
+    "slot": "05_captain",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/05_captain/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/05_captain/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  },
+  {
+    "slot": "10_priest",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/10_priest/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/10_priest/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  },
+  {
+    "slot": "11_slinger",
+    "source_action": "Stand_and_Chat",
+    "property": "idle",
+    "clip": "/Game/Pigsty/Models/11_slinger/MixamoIdle.MixamoIdle",
+    "skeleton": "/Game/Pigsty/Models/11_slinger/Humanoid_Skeleton.Humanoid_Skeleton",
+    "seconds": 5.166666507720947
+  }
+]

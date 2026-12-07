@@ -1,0 +1,10 @@
+{
+  "schema": "pigsty.strength-profile.v1",
+  "version": 1,
+  "scenario_weights": {"normal": 0.20, "fast": 0.15, "dense": 0.20, "armor": 0.15, "holy": 0.15, "fire": 0.10, "economy": 0.05},
+  "outcome_weights": {"threat": 0.60, "assets": 0.30, "economy": 0.10},
+  "minimum_reference_gain": 0.01,
+  "minimum_coverage": 0.75,
+  "review_band": 0.25,
+  "note": "Initial editable profile; calibration is not yet established. Report all scene scores and coverage; do not turn saturated references into a fabricated score."
+}

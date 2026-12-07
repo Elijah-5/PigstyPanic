@@ -1,0 +1,277 @@
+﻿key,targets,layout,current_native60,current_steady_projection,candidate_projection,projection_change_percent,basis
+1-1-0,1,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,1,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,3,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,3,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,4,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,4,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,6,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,6,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,8,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,8,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,12,queue,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-1-0,12,compact,29.5,30.0,30.0,0.0,steady charged DPS; charge loss excluded
+1-2-0,1,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,1,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,3,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,3,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,4,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,4,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,6,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,6,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,8,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,8,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,12,queue,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-2-0,12,compact,49.06666666666667,49.23077103654315,49.23077103654315,0.0,steady charged DPS; charge loss excluded
+1-3-1,1,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,1,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,3,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,3,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,4,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,4,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,6,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,6,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,8,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,8,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,12,queue,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-1,12,compact,79.73333333333333,80.00000293438262,80.00000293438262,0.0,steady charged DPS; charge loss excluded
+1-3-2,1,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,1,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,3,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,3,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,4,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,4,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,6,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,6,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,8,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,8,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,12,queue,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-3-2,12,compact,92.08333333333333,94.44444069155955,94.44444069155955,0.0,steady charged DPS; charge loss excluded
+1-4-1,1,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,1,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,3,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,3,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,4,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,4,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,6,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,6,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,8,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,8,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,12,queue,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-1,12,compact,202,210,210,0.0,steady charged DPS; charge loss excluded
+1-4-2,1,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,1,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,3,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,3,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,4,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,4,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,6,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,6,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,8,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,8,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,12,queue,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-4-2,12,compact,170.4,171.42857069871863,171.42857069871863,0.0,steady charged DPS; charge loss excluded
+1-5-1,1,queue,375.3333333333333,400,400,0.0,steady charged DPS; charge loss excluded
+1-5-1,1,compact,375.3333333333333,400,400,0.0,steady charged DPS; charge loss excluded
+1-5-1,3,queue,735.6666666666666,790,790,0.0,steady charged DPS; charge loss excluded
+1-5-1,3,compact,735.6666666666666,790,790,0.0,steady charged DPS; charge loss excluded
+1-5-1,4,queue,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,4,compact,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,6,queue,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,6,compact,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,8,queue,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,8,compact,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,12,queue,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-1,12,compact,798.6666666666666,860,860,0.0,steady charged DPS; charge loss excluded
+1-5-2,1,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,1,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,3,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,3,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,4,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,4,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,6,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,6,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,8,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,8,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,12,queue,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+1-5-2,12,compact,280,281.2500062864275,337.50000754371297,19.999999999999996,steady charged DPS; charge loss excluded
+3-1-0,1,queue,11.916666666666666,11.458332878020093,16.666666004392862,45.45454545454546,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,1,compact,11.916666666666666,11.458332878020093,16.666666004392862,45.45454545454546,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,3,queue,29.791666666666668,28.645832195050232,49.99999801317858,74.54545454545453,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,3,compact,29.791666666666668,28.645832195050232,49.99999801317858,74.54545454545453,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,4,queue,32.770833333333336,31.510415414555254,66.66666401757145,111.5702479338843,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,4,compact,32.770833333333336,40.10416507307033,66.66666401757145,66.23376623376622,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,6,queue,32.770833333333336,31.510415414555254,66.66666401757145,111.5702479338843,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,6,compact,32.770833333333336,51.562497951090414,99.99999602635717,93.93939393939394,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,8,queue,32.770833333333336,31.510415414555254,66.66666401757145,111.5702479338843,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,8,compact,32.770833333333336,63.02083082911051,133.3333280351429,111.5702479338843,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,12,queue,32.770833333333336,31.510415414555254,66.66666401757145,111.5702479338843,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-1-0,12,compact,32.770833333333336,74.4791637071306,199.99999205271433,168.53146853146853,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,1,queue,15.4,15.348836528474829,24.418603568028136,59.09090909090908,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,1,compact,15.4,15.348836528474829,24.418603568028136,59.09090909090908,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,3,queue,40.04002278645833,39.90697533997933,73.25581070408441,83.56643188313943,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,3,compact,40.04002278645833,39.90697533997933,73.25581070408441,83.56643188313943,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,4,queue,45.43004557291667,45.27906803345933,97.67441427211254,115.71648559536439,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,4,compact,45.43004557291667,55.25581186845416,97.67441427211254,76.76767559699071,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,6,queue,45.43004557291667,45.27906803345933,97.67441427211254,115.71648559536439,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,6,compact,45.43004557291667,73.67441643451352,146.51162140816882,98.8636334003373,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,8,queue,45.43004557291667,45.27906803345933,97.67441427211254,115.71648559536439,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,8,compact,45.43004557291667,92.09302100057288,195.34882854422509,112.12120790674236,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,12,queue,45.43004557291667,45.27906803345933,97.67441427211254,115.71648559536439,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-2-0,12,compact,45.43004557291667,113.58139177449286,293.02324281633764,157.98525466047536,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,1,queue,20.166666666666668,19.642857477373013,83.0357156998041,322.72727272727275,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,1,compact,20.166666666666668,19.642857477373013,83.0357156998041,322.72727272727275,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,3,queue,39.325,38.30357243211903,132.10384326673125,244.8864815438391,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,3,compact,39.325,51.071429909492046,135.36431769898812,165.04900673209767,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,4,queue,39.325,38.30357243211903,132.10384326673125,244.8864815438391,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,4,compact,39.325,62.85714486423807,162.61544350933238,158.70637914044164,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,6,queue,39.325,38.30357243211903,132.10384326673125,244.8864815438391,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,6,compact,39.325,81.51785981898409,211.32129613934214,159.23312585560433,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,8,queue,39.325,38.30357243211903,132.10384326673125,244.8864815438391,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,8,compact,39.325,95.26785981898409,253.79601985437213,166.40256256055625,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,12,queue,39.325,38.30357243211903,132.10384326673125,244.8864815438391,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-1,12,compact,39.325,95.26785981898409,253.79601985437213,166.40256256055625,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,1,queue,10,10.0,35.0,250.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,1,compact,10,10.0,35.0,250.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,3,queue,27.5,27.5,105.0,281.8181818181818,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,3,compact,27.5,30.0,105.0,250.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,4,queue,35,35.0,140.0,300.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,4,compact,35,40.0,140.0,250.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,6,queue,45,45.0,210.0,366.6666666666667,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,6,compact,45,57.5,210.0,265.2173913043478,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,8,queue,45,45.0,210.0,366.6666666666667,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,8,compact,45,72.5,280.0,286.2068965517241,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,12,queue,45,45.0,210.0,366.6666666666667,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-3-2,12,compact,45,102.5,420.0,309.7560975609756,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,1,queue,50.1875,49.77272727272727,153.4090909090909,208.21917808219177,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,1,compact,50.1875,49.77272727272727,153.4090909090909,208.21917808219177,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,3,queue,126.74062500000001,125.69318222051317,252.53608696531998,100.91470555839423,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,3,compact,126.74062500000001,140.31818235462362,255.5094592941684,82.09290842182088,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,4,queue,154.240625,152.96590949324045,280.6753320951901,83.48881330816596,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,4,compact,154.240625,181.0909101637927,307.55076759632334,69.83225017652764,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,6,queue,181.740625,180.23863676596773,333.85386293934596,85.2287994015629,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,6,compact,181.740625,257.0113651115786,406.3473889493471,58.104832746573656,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,8,queue,201.740625,200.69318222051317,381.10203664064466,89.89286652593205,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,8,compact,201.740625,327.30681938881224,499.4615654072382,52.597359975540556,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,12,queue,214.240625,214.32954585687682,420.2633596925927,96.0827929777039,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-1,12,compact,214.240625,422.7613648433577,611.9161124851603,44.74267598031068,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,1,queue,21.666666666666668,21.739130885479366,57.60869684652032,165.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,1,compact,21.666666666666668,21.739130885479366,57.60869684652032,165.0,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,3,queue,65,65.2173926564381,222.8260915761635,241.66666666666669,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,3,compact,65,65.2173926564381,222.8260915761635,241.66666666666669,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,4,queue,82.875,83.15217563695857,305.4347889409851,267.32026143790847,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,4,compact,82.875,86.95652354191746,305.4347889409851,251.24999999999997,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,6,queue,101.83333333333333,102.17391516175302,445.652183152327,336.17021276595744,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,6,compact,101.83333333333333,117.39130678158857,445.652183152327,279.6296296296296,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,8,queue,109.41666666666667,109.78261097167079,503.2608799988473,358.41584158415844,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,8,compact,109.41666666666667,144.0217421163008,560.8695768453676,289.4339622641509,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,12,queue,109.41666666666667,109.78261097167079,503.2608799988473,358.41584158415844,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-4-2,12,compact,109.41666666666667,189.67391697580746,791.3043642314489,317.19197707736384,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,1,queue,124.53333333333333,124.99999867379665,303.5999967828393,142.8800000031376,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,1,compact,124.53333333333333,124.99999867379665,303.5999967828393,142.8800000031376,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,3,queue,351.0775,351.89999589845536,510.34727482951564,45.026223579946276,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,3,compact,351.0775,366.1999963492155,512.4254539219876,39.93049126994765,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,4,queue,454.1608333333333,454.8999940805137,595.325701344831,30.869577729531272,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,4,compact,454.1608333333333,482.3999953508377,617.5309088557191,28.01221285390021,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,6,queue,566.4108333333334,568.8999924264848,758.7490927506549,33.371260828185555,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,6,compact,566.4108333333334,714.7999933540821,824.0472781143432,15.283615805259876,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,8,queue,669.4941666666666,671.8999906085431,909.6736880046737,35.38825728822794,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,8,compact,669.4941666666666,936.1999898001552,1026.5920162184648,9.655204806999084,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,12,queue,755.9733333333334,760.1499894089997,1116.2974972172751,46.85226768011568,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-1,12,compact,755.9733333333334,1355.8999825693668,1379.30448303379,1.7261229268601852,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,1,queue,31.5,32.1428586025628,103.57143327492456,222.2222222222222,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,1,compact,31.5,32.1428586025628,103.57143327492456,222.2222222222222,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,3,queue,94.5,96.42857580768839,415.4762093442376,330.86419753086415,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,3,compact,94.5,96.42857580768839,415.4762093442376,330.86419753086415,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,4,queue,120.75,123.21429130982405,571.4285973788941,363.7681159420289,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,4,compact,120.75,128.5714344102512,571.4285973788941,344.4444444444444,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,6,queue,168,171.42857921366823,883.3333734482072,415.2777777777778,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,6,compact,168,192.85715161537678,883.3333734482072,358.0246913580247,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,8,queue,178.5,182.1428654145225,1039.2857614828638,470.5882352941177,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,8,compact,178.5,230.3571533183667,1142.8571947577882,396.1240310077519,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,12,queue,178.5,182.1428654145225,1039.2857614828638,470.5882352941177,"steady geometry projection, no overkill/motion/charge/landing loss"
+3-5-2,12,compact,178.5,294.6428705234923,1557.1429278574865,428.48484848484844,"steady geometry projection, no overkill/motion/charge/landing loss"
+5-1-0,1,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,1,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,3,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,3,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,4,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,4,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,6,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,6,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,8,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,8,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,12,queue,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-1-0,12,compact,8.989485677083334,,8.989485677083334,,unchanged measured baseline
+5-2-0,1,queue,13.0625244140625,,13.0625244140625,,unchanged measured baseline
+5-2-0,1,compact,13.0625244140625,,13.0625244140625,,unchanged measured baseline
+5-2-0,3,queue,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,3,compact,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,4,queue,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,4,compact,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,6,queue,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,6,compact,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,8,queue,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,8,compact,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,12,queue,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-2-0,12,compact,26.125048828125,,26.125048828125,,unchanged measured baseline
+5-3-1,1,queue,11.281844075520834,,11.281844075520834,,unchanged measured baseline
+5-3-1,1,compact,11.281844075520834,,11.281844075520834,,unchanged measured baseline
+5-3-1,3,queue,33.8455322265625,,33.8455322265625,,unchanged measured baseline
+5-3-1,3,compact,33.8455322265625,,33.8455322265625,,unchanged measured baseline
+5-3-1,4,queue,45.129296875,,45.129296875,,unchanged measured baseline
+5-3-1,4,compact,45.129296875,,45.129296875,,unchanged measured baseline
+5-3-1,6,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-1,6,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-1,8,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-1,8,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-1,12,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-1,12,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-3-2,1,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,1,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,3,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,3,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,4,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,4,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,6,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,6,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,8,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,8,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,12,queue,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-3-2,12,compact,22.676432291666668,,17.443409295173097,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-1,1,queue,11.281844075520834,,11.281844075520834,,unchanged measured baseline
+5-4-1,1,compact,11.281844075520834,,11.281844075520834,,unchanged measured baseline
+5-4-1,3,queue,33.8455322265625,,33.8455322265625,,unchanged measured baseline
+5-4-1,3,compact,33.8455322265625,,33.8455322265625,,unchanged measured baseline
+5-4-1,4,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,4,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,6,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,6,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,8,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,8,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,12,queue,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-1,12,compact,45.127376302083334,,45.127376302083334,,unchanged measured baseline
+5-4-2,1,queue,85.2570556640625,,45.82434353011379,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,1,compact,85.2570556640625,,45.82434353011379,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,3,queue,145.34359619140625,,78.83869619211757,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,3,compact,145.34359619140625,,78.83869619211757,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,4,queue,160.68723307291668,,85.86608432379059,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,4,compact,160.68723307291668,,85.86608432379059,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,6,queue,160.68724365234374,,85.86593470940895,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,6,compact,160.68724365234374,,85.86593470940895,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,8,queue,160.5212849934896,,85.86593470940895,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,8,compact,160.5212849934896,,85.86593470940895,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,12,queue,160.52090657552083,,85.86608432379059,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-4-2,12,compact,160.52090657552083,,85.86608432379059,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,1,queue,518.1350366210937,,264.08402394077314,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,1,compact,518.1350366210937,,264.08402394077314,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,3,queue,1090.3659539794921,,568.0227506159767,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,3,compact,1090.3659539794921,,568.0227506159767,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,4,queue,1120.4279595947266,,562.8758433764499,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,4,compact,1120.4279595947266,,562.8758433764499,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,6,queue,1120.4290907796224,,562.8764421022657,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,6,compact,1120.4290907796224,,562.8764421022657,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,8,queue,1120.4302219645183,,562.8776395538976,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,8,compact,1120.4302219645183,,562.8776395538976,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,12,queue,1120.4279595947266,,562.8752446506339,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach
+5-5-2,12,compact,1120.4279595947266,,562.8752446506339,,native no-rage divided by self-vulnerability; upper bound before reduced finisher/target reach

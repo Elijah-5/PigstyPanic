@@ -1,0 +1,32 @@
+{
+	"scenario": "queen-blink-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 1,
+	"corn": 470,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		}
+	],
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"royal queen uses the actual purchase / specialty / evolution interfaces",
+		"base poison, configured shot interval and royal price remain unchanged",
+		"queen traverses the short blink before delivering its first sting",
+		"first actual contact deals an immediate eight-times burst through vulnerability",
+		"pause freezes blink position, contact hold and the next strike",
+		"four contacts deliver 8 / 5 / 3 / 1 bursts in order without multiplying the poison",
+		"all four targets retain ordinary poison DPS and an independent four-second duration",
+		"four-hit blink sortie returns in less than one second",
+		"ordinary queen blink reaches two targets and keeps its original poison-only damage",
+		"a target dying mid-blink is skipped without consuming the eight-times first hit"
+	],
+	"failures": []
+}

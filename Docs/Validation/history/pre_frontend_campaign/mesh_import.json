@@ -1,0 +1,124 @@
+[
+  {
+    "slot": "08_pumpkin_mortar",
+    "mesh": "/Game/Pigsty/Models/08_pumpkin_mortar/Meshy_AI_Pumpkin_Cannon_20261205_texture.Meshy_AI_Pumpkin_Cannon_20261205_texture",
+    "height_cm": 150,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "06_pigsty",
+    "mesh": "/Game/Pigsty/Models/06_pigsty/Meshy_AI_Little_Pig_Barn_20261205_texture.Meshy_AI_Little_Pig_Barn_20261205_texture",
+    "height_cm": 300,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "01_pig",
+    "mesh": "/Game/Pigsty/Models/01_pig/Meshy_AI_Daisy_the_Happy_Pig_20261205_texture.Meshy_AI_Daisy_the_Happy_Pig_20261205_texture",
+    "height_cm": 65,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "07_corn_launcher",
+    "mesh": "/Game/Pigsty/Models/07_corn_launcher/Meshy_AI_Cob_Cannon_20261205_texture.Meshy_AI_Cob_Cannon_20261205_texture",
+    "height_cm": 150,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "09_corn_patch",
+    "mesh": "/Game/Pigsty/Models/09_corn_patch/Meshy_AI_Corn_Patch_Diorama_20261205_texture.Meshy_AI_Corn_Patch_Diorama_20261205_texture",
+    "height_cm": 140,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "02_farmhand",
+    "mesh": "/Game/Pigsty/Models/02_farmhand/Humanoid.Humanoid",
+    "height_cm": 160,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/02_farmhand/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/02_farmhand/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/02_farmhand/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "05_captain",
+    "mesh": "/Game/Pigsty/Models/05_captain/Humanoid.Humanoid",
+    "height_cm": 165,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/05_captain/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/05_captain/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/05_captain/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "04_heavy",
+    "mesh": "/Game/Pigsty/Models/04_heavy/Humanoid.Humanoid",
+    "height_cm": 175,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/04_heavy/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/04_heavy/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/04_heavy/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "03_runner",
+    "mesh": "/Game/Pigsty/Models/03_runner/Humanoid.Humanoid",
+    "height_cm": 155,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/03_runner/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/03_runner/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/03_runner/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "11_slinger",
+    "mesh": "/Game/Pigsty/Models/11_slinger/Humanoid.Humanoid",
+    "height_cm": 160,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/11_slinger/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/11_slinger/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/11_slinger/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "10_priest",
+    "mesh": "/Game/Pigsty/Models/10_priest/Humanoid.Humanoid",
+    "height_cm": 165,
+    "animations": {
+      "idle": "/Game/Pigsty/Models/10_priest/Idle.Idle",
+      "walk": "/Game/Pigsty/Models/10_priest/Walk.Walk",
+      "attack": "/Game/Pigsty/Models/10_priest/Attack.Attack"
+    },
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "14_bee",
+    "mesh": "/Game/Pigsty/Models/14_bee/Meshy_AI_Sunny_Bumblejoy_20261205_texture.Meshy_AI_Sunny_Bumblejoy_20261205_texture",
+    "height_cm": 32,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "12_mud_sprinkler",
+    "mesh": "/Game/Pigsty/Models/12_mud_sprinkler/Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture.Meshy_AI_Teal_Topped_Steam_Barrel_20261205_texture",
+    "height_cm": 150,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  },
+  {
+    "slot": "13_beehive",
+    "mesh": "/Game/Pigsty/Models/13_beehive/Meshy_AI_Golden_Honey_Hive_20261205_texture.Meshy_AI_Golden_Honey_Hive_20261205_texture",
+    "height_cm": 150,
+    "animations": {},
+    "warning": "Check skeleton, feet, facing, cloth clipping and actual animation playback in game."
+  }
+]

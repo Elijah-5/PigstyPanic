@@ -1,0 +1,52 @@
+{
+  "enemies": [
+    {
+      "index": 0,
+      "kind": "<InvaderKind.FARMHAND: 0>",
+      "health": 150.0
+    },
+    {
+      "index": 1,
+      "kind": "<InvaderKind.RUNNER: 1>",
+      "health": 110.0
+    },
+    {
+      "index": 2,
+      "kind": "<InvaderKind.HEAVY: 2>",
+      "health": 520.0
+    },
+    {
+      "index": 3,
+      "kind": "<InvaderKind.CAPTAIN: 3>",
+      "health": 320.0
+    },
+    {
+      "index": 4,
+      "kind": "<InvaderKind.PRIEST: 4>",
+      "health": 240.0
+    },
+    {
+      "index": 5,
+      "kind": "<InvaderKind.SLINGER: 5>",
+      "health": 210.0
+    },
+    {
+      "index": 6,
+      "kind": "<InvaderKind.SABOTEUR: 6>",
+      "health": 230.0
+    }
+  ],
+  "source": "DA_Balance native read-only export",
+  "tier_multipliers": {
+    "1": 1,
+    "2": 1.3,
+    "3": 2,
+    "4": 6
+  },
+  "elite_kinds": [
+    0,
+    2,
+    4,
+    6
+  ]
+}

@@ -1,0 +1,14 @@
+newmtl ShieldFace
+Kd 0.105 0.14 0.145
+illum 2
+Ns 30
+
+newmtl ShieldGold
+Kd 0.68 0.4 0.045
+illum 2
+Ns 30
+
+newmtl ShieldLeaf
+Kd 0.16 0.34 0.045
+illum 2
+Ns 30

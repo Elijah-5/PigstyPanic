@@ -1,0 +1,36 @@
+{
+	"scenario": "queen-blink-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 15,
+	"wave": 1,
+	"corn": 470,
+	"loadout": [
+		{
+			"kind": 5,
+			"tier": 4,
+			"branch": 2,
+			"invested": 530
+		}
+	],
+	"defeated": 1,
+	"sty_health": 400,
+	"checks": [
+		"royal queen uses the actual purchase / specialty / evolution interfaces",
+		"royal poison is reduced thirty percent with longer queen intervals while other branches and price remain unchanged",
+		"queen traverses the short blink before delivering its first sting",
+		"first actual contact deals an immediate burst reduced another forty-five percent through vulnerability",
+		"pause freezes blink position, contact hold and the next strike",
+		"first strike has two ticks; later strikes have one tick and half their enchanted bonus",
+		"all targets retain reduced DPS with four seconds on the first and two seconds on later targets",
+		"four-hit sortie returns after about 1.24 seconds with readable dash and contact timing",
+		"one real second of enchanted poison uses the thirty-percent reduction, not the burst multiplier",
+		"ordinary royal queen blink reaches two targets and applies two immediate ticks to the first target and one to the second",
+		"repeat hits from one hive refresh a single four-second poison without stacking its DPS",
+		"level-three queen delivers two immediate poison ticks",
+		"ordinary worker delivers one immediate poison tick only on actual contact",
+		"a target dying mid-blink is skipped without consuming the reduced first hit"
+	],
+	"failures": []
+}

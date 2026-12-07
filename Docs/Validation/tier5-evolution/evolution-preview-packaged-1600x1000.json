@@ -1,0 +1,48 @@
+{
+  "scenario": "evolution-preview",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 5.9500226974487305,
+  "level": 11,
+  "wave": 0,
+  "corn": 400,
+  "loadout": [
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 90
+    },
+    {
+      "kind": 5,
+      "tier": 5,
+      "branch": 1,
+      "invested": 90
+    }
+  ],
+  "defeated": 0,
+  "remaining_enemies": [],
+  "sty_health": 400,
+  "checks": [
+    "all five original accessory types stay at or below 100 triangles",
+    "Evolution_Solar tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Solar tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Harvest tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Harvest tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Corona tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Corona tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Flower tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Flower tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Bulwark tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Bulwark tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Briar tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Briar tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Sanctuary tier 4 has its shared theme material, non-blocking accents and zero local lights",
+    "Evolution_Sanctuary tier 5 has its shared theme material, non-blocking accents and zero local lights",
+    "five honeycomb cells wrap the hive curve with individual outward-facing normals",
+    "decorative motes use the existing bounded effect pool"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "ce5bd1861c08fb53d04cad5541ce7dd034e8dee7182e9a8440b766fa4740d6bd",
+  "process_exit_code": 0
+}

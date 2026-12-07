@@ -1,0 +1,18 @@
+{
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "previous_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-emperor-support-20261206-031428.app",
+  "bundle_entries": 454,
+  "copied_bundle_matches_tested_source": true,
+  "strict_deep_signature_verified": true,
+  "save_hashes_unchanged": true,
+  "save_hashes": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "84b76e33b16223ad0ee1f63797bf0c9690e2f6372de1244840e11c272e5f0ccf",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "4eb29674d6ef62f80c3e0eacf1a50875ea4bd414c5eb0296542abfb426542c9e",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/SaveGames/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72"
+  },
+  "zip_created": false,
+  "mechanic_checks": 46,
+  "native_visual_checks": 13,
+  "time": "2026-12-06 03:14:28 -0600"
+}

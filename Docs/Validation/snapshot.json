@@ -1,0 +1,41 @@
+{
+  "frontend_archive": true,
+  "archived_at_utc": "2026-12-05T05:44:55.680772+00:00",
+  "source_snapshot_sha256": {
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/PigstyGameplay.Build.cs": "9c4c9bc2b1c7dfff985f2100cd2cf05c80d4c340898f7fdf22b9a56ef1998ca1",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyAnim.cpp": "c2c35386a55b9a07e05dabf5c1d960051bbd3ecd14492800d1852ecaa7d09002",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCampaign.cpp": "7c99007f55e2f009c518d76ab5c6615fc14f60e5af7ba315433b287f32d33645",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCampaignSmoke.cpp": "c33a727f4aa22bbe285dcc4ba000e16527b44f5113ca18f9acecd6ba445ce6ff",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCombat.cpp": "d18c3e3de2be665c3c7a2b87a0bddd54947bd03f53abce86c0884c2bf5c8dc06",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyEffects.cpp": "256642a3be949d9164f9dced3b99b6c546bc3863725324e3e1be60330a1ba9d0",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyFrontend.cpp": "b6a8683a5bd2963742d0c17e549bc9498113d64d590f0cb6788c8a53fcf7e8d1",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyFrontendSmoke.cpp": "78e9386b23cae0437de5220fcb99389e846860c97a94db04600ebba0e1f9bc81",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyGameplay.cpp": "ab3e9a100d9e4db8af744877594cde2262fbc75e663f570415a7f2884949239d",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyIndicators.cpp": "fba262cdac7d751db52495f09ba9017e03d074d4a11e8cf367edc882ebdf2450",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyPlayer.cpp": "f358821828127d0de53af766da179fd8d4322185a88997c5fd94eb7b7708a0b0",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyProduction.cpp": "8f9f77161bdca5f141f4f6e1e4c346be1e6d2b3e88fe1db376440625000436b7",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyShowcase.cpp": "c76e0dc34ad8b1b8d91ae3df203bdf8865c45e06a90175dc18b273063fef6151",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstySmoke.cpp": "66ab4e17f524ebd02e2b39c482bf8ec8b545d8d8d85619530a412a244bfd9fb7",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyTypes.cpp": "a0065f68f5d38cf8ee0498cd7ec40294d80385487706d19c7ae7268d8c6cd7e3",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyUI.cpp": "084efc8ece7577e6b844916da13973fff9b2d16607bcde94936240351e4d0147",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyWorld.cpp": "18fc45da6fb4ee7b4c3d883b33f6460534585792cf43e0dc1b69f33b95f07ea1",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyAnim.h": "3a2af991f51952934e29fc50880f0472cb6cf093d99fc4a2a707171461d3b033",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyEffects.h": "b30c46d6c5e1704e97c3ddcf32e6006ec03424874dfdf86747ad05cf132c66b9",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyFrontend.h": "d97afc232f2e894cd45dec88c7d86f425f69ae768e9a4c00469ca0b918af6164",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyPlayer.h": "1eea01f5f549e2e2a4e7477701f09066a3f135c68fc44f1be81c982269a380fc",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyTypes.h": "d9eddd3eb096b4313ead63f056c15eb2efac6f9ef959ec5f2497010809987f3a",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyWorld.h": "019f4dae40ec44c3aee2a8fe4867e4a1c31585866d541a5853afb010ff8a92c6",
+    "Config/DefaultGame.ini": "ba5108fb39631460b4f1944ab5ae61af4a2522d6488b467f1dbe43b4903eded6",
+    "Config/DefaultEngine.ini": "39d96d20426a8f72ddd95e767976b63126b1665d6149d1a62d4333f6f0aba9dd",
+    "Config/DefaultInput.ini": "a5c10125e5e148d5fdc336504b2c7b075c105af1f65a61fc77c97a4fcfe430db",
+    "Content/Pigsty/Data/DA_Balance.uasset": "63d6e7ebba94584c77d201ef93f207489f25c1fb9234146b38a9ae3090a740ba"
+  },
+  "report_modified_utc": {
+    "frontend-rules": "2026-12-05T05:28:04.820115+00:00",
+    "queue": "2026-12-05T05:28:12.521111+00:00",
+    "frontend-preview": "2026-12-05T05:44:28.953291+00:00",
+    "campaign-L1-A": "2026-12-05T05:30:39.707517+00:00"
+  },
+  "note": "Sources are the archive-time snapshot; individual reports retain their iteration timestamps. Rule/queue and budget checks preceded the last visual-only menu/icon changes. Remaining full-campaign/multi-resolution/performance acceptance was reduced at user request.",
+  "packaged_app_tested": false
+}

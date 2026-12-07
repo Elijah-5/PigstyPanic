@@ -1,0 +1,12 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "source_image": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-e764e234-b92b-411e-96b7-fc62acdc763c.png",
+  "image": "main.png",
+  "prompt": "prompt.txt",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "7172c74c2c0abdaff89c8031ec70e42603498a0272272fde4221dfa7f6ba6f67",
+  "aspect_ratio_preserved": true,
+  "runtime_imported": false
+}

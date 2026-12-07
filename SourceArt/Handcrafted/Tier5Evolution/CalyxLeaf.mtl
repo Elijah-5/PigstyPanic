@@ -1,0 +1,7 @@
+newmtl Edge
+Kd .2 .4 .1
+illum 2
+
+newmtl Leaf
+Kd .2 .4 .1
+illum 2

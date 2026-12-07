@@ -1,0 +1,16 @@
+{
+  "result": "won",
+  "battle_seconds": 758.9445622488856,
+  "core_min_health": 400,
+  "bankroll_identity_valid": true,
+  "previous_same_version_loss_core_hit_lanes": [
+    2
+  ],
+  "interpretation": [
+    "Opening resource transition improved in this successful run; low cash still made purchases meaningful.",
+    "One successful run does not establish all opening strategies or intrinsic tower efficiency.",
+    "Boss wave consumes 53.2 percent of battle time; examine pacing before changing combat strength.",
+    "Observed support attribution is estimated and is not additive to full damage."
+  ],
+  "changes_applied": false
+}

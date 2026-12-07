@@ -1,0 +1,16 @@
+{
+  "tool": "imagegen built-in",
+  "reference": "StatusGrowthAtlas-v2.png",
+  "grid": [
+    2,
+    2
+  ],
+  "cells": [
+    "mud_coat",
+    "nectar_rescue",
+    "forward_harvest",
+    "timed_harvest"
+  ],
+  "transparent": true,
+  "prompt": "Cute low-poly farm UI; dark brown thick outline, teal/gold/green shading; four simple icons; no text; 2x2 equal cells with transparent padding."
+}

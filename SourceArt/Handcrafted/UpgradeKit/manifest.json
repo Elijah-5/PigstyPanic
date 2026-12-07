@@ -1,0 +1,337 @@
+{
+  "version": "handcrafted-kit-1",
+  "unit": "cm",
+  "new_meshy_models": 0,
+  "provenance": "Original manually authored topology generated from the editable Python source; imagegen concept references in SourceArt/Concepts/UpgradeKit-v1.",
+  "meshes": [
+    {
+      "file": "FarmShield.obj",
+      "triangles": 176,
+      "vertices": 96,
+      "parts": [
+        "Frame",
+        "Inset",
+        "LeafRidge",
+        "RearSocket"
+      ],
+      "material_slots": [
+        "ShieldFace",
+        "ShieldGold",
+        "ShieldLeaf",
+        "ShieldMount"
+      ],
+      "bounds_cm": [
+        [
+          -11,
+          -34,
+          -50
+        ],
+        [
+          14.5,
+          34,
+          48
+        ]
+      ]
+    },
+    {
+      "file": "PumpkinPod.obj",
+      "triangles": 264,
+      "vertices": 136,
+      "parts": [
+        "Fruit",
+        "LeafCradle",
+        "Stalk"
+      ],
+      "material_slots": [
+        "LeafEdge",
+        "LeafGreen",
+        "PumpkinOrange",
+        "PumpkinShade"
+      ],
+      "bounds_cm": [
+        [
+          -33,
+          -30,
+          0
+        ],
+        [
+          33,
+          30,
+          70
+        ]
+      ]
+    },
+    {
+      "file": "PumpkinReactor.obj",
+      "triangles": 320,
+      "vertices": 164,
+      "parts": [
+        "Cup",
+        "Seed",
+        "Socket"
+      ],
+      "material_slots": [
+        "ReactorEnergy",
+        "ReactorRim",
+        "ReactorSeed",
+        "ReactorShell"
+      ],
+      "bounds_cm": [
+        [
+          -34.0,
+          -32.335921554035224,
+          0
+        ],
+        [
+          34.0,
+          32.335921554035224,
+          92
+        ]
+      ]
+    }
+  ],
+  "independent_parts": [
+    {
+      "file": "ShieldPanelOnly.obj",
+      "triangles": 164,
+      "vertices": 88,
+      "parts": [
+        "Frame",
+        "Inset",
+        "LeafRidge"
+      ],
+      "material_slots": [
+        "ShieldFace",
+        "ShieldGold",
+        "ShieldLeaf"
+      ],
+      "bounds_cm": [
+        [
+          2,
+          -34,
+          -50
+        ],
+        [
+          14.5,
+          34,
+          48
+        ]
+      ]
+    },
+    {
+      "file": "ShieldSocket.obj",
+      "triangles": 12,
+      "vertices": 8,
+      "parts": [
+        "RearSocket"
+      ],
+      "material_slots": [
+        "ShieldMount"
+      ],
+      "bounds_cm": [
+        [
+          -11,
+          -10,
+          -15
+        ],
+        [
+          2,
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "file": "PumpkinFruit.obj",
+      "triangles": 184,
+      "vertices": 96,
+      "parts": [
+        "Fruit",
+        "Stalk"
+      ],
+      "material_slots": [
+        "LeafGreen",
+        "PumpkinOrange",
+        "PumpkinShade"
+      ],
+      "bounds_cm": [
+        [
+          -32.1,
+          -27.9,
+          8
+        ],
+        [
+          32.1,
+          27.9,
+          70
+        ]
+      ]
+    },
+    {
+      "file": "PumpkinLeafTray.obj",
+      "triangles": 80,
+      "vertices": 40,
+      "parts": [
+        "LeafCradle"
+      ],
+      "material_slots": [
+        "LeafEdge",
+        "LeafGreen"
+      ],
+      "bounds_cm": [
+        [
+          -33,
+          -30,
+          0
+        ],
+        [
+          33,
+          30,
+          15
+        ]
+      ]
+    },
+    {
+      "file": "ReactorSeed.obj",
+      "triangles": 140,
+      "vertices": 72,
+      "parts": [
+        "Seed"
+      ],
+      "material_slots": [
+        "ReactorEnergy",
+        "ReactorSeed"
+      ],
+      "bounds_cm": [
+        [
+          -28.0,
+          -28.0,
+          29
+        ],
+        [
+          28.0,
+          28.0,
+          92
+        ]
+      ]
+    },
+    {
+      "file": "ReactorCup.obj",
+      "triangles": 180,
+      "vertices": 92,
+      "parts": [
+        "Cup",
+        "Socket"
+      ],
+      "material_slots": [
+        "ReactorRim",
+        "ReactorShell"
+      ],
+      "bounds_cm": [
+        [
+          -34.0,
+          -32.335921554035224,
+          0
+        ],
+        [
+          34.0,
+          32.335921554035224,
+          40
+        ]
+      ]
+    }
+  ],
+  "ghost_reuse": {
+    "file": "FarmShieldGhost.obj",
+    "triangles": 176,
+    "vertices": 96,
+    "parts": [
+      "Frame",
+      "Inset",
+      "LeafRidge",
+      "RearSocket"
+    ],
+    "material_slots": [
+      "ShieldGold"
+    ],
+    "bounds_cm": [
+      [
+        -34,
+        -50,
+        -16
+      ],
+      [
+        34,
+        48,
+        9.5
+      ]
+    ]
+  },
+  "pivots": {
+    "FarmShield": "rear centre, front +X, up +Z",
+    "PumpkinPod": "centre of cradle bottom, up +Z",
+    "PumpkinReactor": "centre of mounting foot, energy stripe toward +X"
+  },
+  "palette_linear_rgb": {
+    "ShieldGold": [
+      0.68,
+      0.4,
+      0.045
+    ],
+    "ShieldFace": [
+      0.105,
+      0.14,
+      0.145
+    ],
+    "ShieldLeaf": [
+      0.16,
+      0.34,
+      0.045
+    ],
+    "ShieldMount": [
+      0.12,
+      0.075,
+      0.04
+    ],
+    "PumpkinOrange": [
+      0.9,
+      0.23,
+      0.015
+    ],
+    "PumpkinShade": [
+      0.72,
+      0.155,
+      0.009
+    ],
+    "LeafGreen": [
+      0.1,
+      0.29,
+      0.025
+    ],
+    "LeafEdge": [
+      0.2,
+      0.43,
+      0.05
+    ],
+    "ReactorSeed": [
+      0.12,
+      0.31,
+      0.012
+    ],
+    "ReactorEnergy": [
+      0.38,
+      0.63,
+      0.018
+    ],
+    "ReactorShell": [
+      0.075,
+      0.052,
+      0.035
+    ],
+    "ReactorRim": [
+      0.16,
+      0.115,
+      0.065
+    ]
+  }
+}

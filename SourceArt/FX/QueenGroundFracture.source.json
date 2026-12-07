@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "generated_source": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-74e99a82-4b08-403b-85c8-9622e064a773.png",
+  "sha256": "898a36d139227300a6c7a764f2662df74de16c1b79b84c9cf20cf8641d756214",
+  "size": [
+    1254,
+    1254
+  ],
+  "png_color_type": 6,
+  "png_bit_depth": 8,
+  "prompt": "QueenGroundFracture.prompt.txt"
+}

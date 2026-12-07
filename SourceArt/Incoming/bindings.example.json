@@ -1,0 +1,12 @@
+{
+  "models": {
+    "01_pig": {"file": "pig.fbx", "height_cm": 65, "yaw": -90, "animations": {"idle": "idle.fbx", "walk": "walk.fbx", "run": "run.fbx"}},
+    "02_farmhand": {"file": "farmhand.fbx", "height_cm": 160, "yaw": -90, "animations": {"idle": "idle.fbx", "walk": "walk.fbx", "attack": "attack.fbx"}},
+    "03_runner": {"file": "runner.fbx", "height_cm": 155, "yaw": -90, "animations": {"idle": "idle.fbx", "walk": "walk.fbx", "attack": "attack.fbx"}},
+    "04_heavy": {"file": "heavy.fbx", "height_cm": 175, "yaw": -90, "animations": {"idle": "idle.fbx", "walk": "walk.fbx", "attack": "attack.fbx"}},
+    "05_captain": {"file": "captain.fbx", "height_cm": 165, "yaw": -90, "animations": {"idle": "idle.fbx", "walk": "walk.fbx", "attack": "attack.fbx"}},
+    "06_pigsty": {"file": "pigsty.fbx", "height_cm": 300},
+    "07_corn_launcher": {"file": "corn_launcher.fbx", "height_cm": 150, "yaw": 0},
+    "08_pumpkin_mortar": {"file": "pumpkin_mortar.fbx", "height_cm": 150, "yaw": 0}
+  }
+}

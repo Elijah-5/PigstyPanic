@@ -1,0 +1,144 @@
+{
+  "scenario": "boss20-budget-a",
+  "engine": "5.2.1-26001984+++UE5+Release-5.2",
+  "passed": true,
+  "simulated_seconds": 82.61983489990234,
+  "level": 16,
+  "wave": 8,
+  "corn": 265,
+  "loadout": [
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 405
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 2,
+      "invested": 405
+    },
+    {
+      "kind": 1,
+      "tier": 4,
+      "branch": 1,
+      "invested": 415
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 3,
+      "tier": 4,
+      "branch": 2,
+      "invested": 570
+    },
+    {
+      "kind": 5,
+      "tier": 4,
+      "branch": 1,
+      "invested": 580
+    },
+    {
+      "kind": 4,
+      "tier": 3,
+      "branch": 2,
+      "invested": 240
+    }
+  ],
+  "defeated": 14,
+  "remaining_enemies": [
+    {
+      "kind": 2,
+      "hp": 12543.779296875,
+      "tier": 5,
+      "shield": 0,
+      "progress": 4316.59033203125
+    },
+    {
+      "kind": 4,
+      "hp": 35423.375,
+      "tier": 5,
+      "shield": 0,
+      "progress": 3854
+    },
+    {
+      "kind": 2,
+      "hp": 145.44952392578125,
+      "tier": 4,
+      "shield": 840,
+      "progress": 4256.57666015625
+    },
+    {
+      "kind": 2,
+      "hp": 2699.73046875,
+      "tier": 4,
+      "shield": 125.24523162841797,
+      "progress": 3854
+    },
+    {
+      "kind": 5,
+      "hp": 265.3785400390625,
+      "tier": 3,
+      "shield": 0,
+      "progress": 3750.8095703125
+    },
+    {
+      "kind": 2,
+      "hp": 863.0814208984375,
+      "tier": 4,
+      "shield": 0,
+      "progress": 3854
+    },
+    {
+      "kind": 2,
+      "hp": 3120,
+      "tier": 4,
+      "shield": 52.96561813354492,
+      "progress": 3810
+    },
+    {
+      "kind": 2,
+      "hp": 3120,
+      "tier": 4,
+      "shield": 418.1694641113281,
+      "progress": 3756.095458984375
+    },
+    {
+      "kind": 0,
+      "hp": 900,
+      "tier": 4,
+      "shield": 0,
+      "progress": 3751.885498046875
+    },
+    {
+      "kind": 5,
+      "hp": 418.1667785644531,
+      "tier": 3,
+      "shield": 0,
+      "progress": 3751.367919921875
+    }
+  ],
+  "sty_health": 0,
+  "checks": [
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "short encounter purchases valid paid upgrades",
+    "4500-corn encounter uses actual legal map sites and exact 4460/4235 investments",
+    "paid short encounter advances normally without an immediate setup failure"
+  ],
+  "failures": [],
+  "tested_executable_sha256": "6459ddbd227fce6d7efbd0960c4100f24ae7c8a74e7ee8abf08d02226043acc2",
+  "process_exit_code": 0
+}

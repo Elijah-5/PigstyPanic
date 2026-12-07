@@ -1,0 +1,31 @@
+{
+  "archived_at_utc": "2026-12-05T06:32:43.572386+00:00",
+  "source_sha256": {
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyUI.cpp": "53eb0db1dab02911d343d8d1be28469a86fe1d711542867cba7a361c6ab28e45",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyRigSmoke.cpp": "d509d8b36d0173883763ce75f4ce760ef8cb167647f3b9614ee949e5443032d5",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCampaign.cpp": "7c99007f55e2f009c518d76ab5c6615fc14f60e5af7ba315433b287f32d33645",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyWorld.cpp": "b2a8a9b01975679a0aaf439dad451eeb6d26e83b59732f836930f9a7aaf294f9",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyEffects.cpp": "7edfff83070ecfb89a998df1b3a2fef85a0d3c78ff5dd2f20253644fb52a6f73",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyAnim.cpp": "c2c35386a55b9a07e05dabf5c1d960051bbd3ecd14492800d1852ecaa7d09002",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyShowcase.cpp": "c76e0dc34ad8b1b8d91ae3df203bdf8865c45e06a90175dc18b273063fef6151",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyPlayer.cpp": "b3fa120038b6234e6645535282682be65666270669199436785f38b8f0679ea6",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCampaignSmoke.cpp": "9c9bc03768cfcb6c2eae77684884f3ed9fe47082ee5b5b02873df6b8d57cb054",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyGameplay.cpp": "ab3e9a100d9e4db8af744877594cde2262fbc75e663f570415a7f2884949239d",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstySmoke.cpp": "0263a35815c6c20953bd87cfaf8628aefc0346655700dbd2393c69461d4c6c14",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyFrontendSmoke.cpp": "ea69e25c0313de13dba85489618629a10640f83633ce1dc7148af1efc3765bbd",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyIndicators.cpp": "77866a6b5c2a3ab85cf1cc52172935408b83183475d1e82013de86d24ebfafb3",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyProduction.cpp": "8f9f77161bdca5f141f4f6e1e4c346be1e6d2b3e88fe1db376440625000436b7",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyFrontend.cpp": "fef90099dd7b46e83d7a477f09cdc479f6087d491d83ea81d17983e09987eceb",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyTypes.cpp": "96e5b63433b0d4ffd0d16debbf7116dd4cc94f2de621aabf2be6df30b6b7bdbb",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Private/PigstyCombat.cpp": "f5a3f7983a8460a92230dbe012b35324cfe97b0a0c4461672499661073095de8",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyWorld.h": "d40bb50acee5ca529838c9d5e77e63807878050975cb2dad0b204a1a8947fcf5",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyEffects.h": "b30c46d6c5e1704e97c3ddcf32e6006ec03424874dfdf86747ad05cf132c66b9",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyPlayer.h": "b717c446dafc6b44ce72e00b1a8f632eedd47d3cf61458f078972776fb17b073",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyAnim.h": "3a2af991f51952934e29fc50880f0472cb6cf093d99fc4a2a707171461d3b033",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyTypes.h": "40e41bc585d2f07dcfd728b1c3b6a70f6105df1ea1c0bb0c1a5b892e10587717",
+    "Plugins/PigstyGameplay/Source/PigstyGameplay/Public/PigstyFrontend.h": "d97afc232f2e894cd45dec88c7d86f425f69ae768e9a4c00469ca0b918af6164",
+    "Content/Pigsty/Data/DA_Balance.uasset": "8a6192b4efd97c641c1205a698c49300ef1260f3d50cab9b0249fd806afceaa6"
+  },
+  "limb_motion_gain": 1.0,
+  "notes": "Only basic binding/playback checks and farmhand/runner catalog frames. No campaign, performance or extended playtesting."
+}

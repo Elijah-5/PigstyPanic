@@ -1,0 +1,471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pigsty.playtest.v1",
+  "title": "Pigsty local run summary v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "level",
+    "diagnostic",
+    "battle_seconds",
+    "damage_events",
+    "unknown_damage_events",
+    "totals",
+    "towers",
+    "stages",
+    "waves",
+    "timeline"
+  ],
+  "properties": {
+    "schema": {
+      "const": "pigsty.playtest.v1"
+    },
+    "build_sha1": {
+      "type": "string"
+    },
+    "balance_loaded_stats_sha1": {
+      "type": "string"
+    },
+    "diagnostic": {
+      "type": "boolean",
+      "description": "\u5206\u6790\u9ed8\u8ba4\u6392\u9664\uff1b\u6d4b\u8bd5\u8d44\u91d1\uff0f\u51bb\u7ed3\u4eba\u7269\u4e0d\u80fd\u4f5c\u4e3a\u771f\u4eba\u5f00\u5c40\u6570\u636e\u3002"
+    },
+    "test_slot": {
+      "type": "boolean"
+    },
+    "scenario": {
+      "type": "string"
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "map": {
+      "type": "integer"
+    },
+    "save_slot": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "battle_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "damage_events": {
+      "type": "number",
+      "minimum": 0
+    },
+    "unknown_damage_events": {
+      "type": "number",
+      "minimum": 0
+    },
+    "corn_income": {
+      "type": "number",
+      "minimum": 0
+    },
+    "corn_spent": {
+      "type": "number",
+      "minimum": 0
+    },
+    "repair_spent": {
+      "type": "number",
+      "minimum": 0
+    },
+    "detailed": {
+      "type": "boolean"
+    },
+    "detail_truncated": {
+      "type": "boolean"
+    },
+    "totals": {
+      "$ref": "#/$defs/totals"
+    },
+    "towers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tower"
+      }
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stage"
+      }
+    },
+    "waves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "wave",
+          "duration",
+          "totals"
+        ],
+        "properties": {
+          "wave": {
+            "type": "number",
+            "minimum": 0
+          },
+          "duration": {
+            "type": "number",
+            "minimum": 0
+          },
+          "totals": {
+            "$ref": "#/$defs/totals"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "description": "\u6bcf\u79d2\u91c7\u6837\uff0ctime\u4e3a\u5f00\u5c40\u540e\u7684\u6e38\u620f\u65f6\u95f4\uff0cbattle_time\u4e0d\u542b\u51c6\u5907\uff1b\u6682\u505c\u4e0d\u63a8\u8fdb\u3002",
+      "items": {
+        "type": "object",
+        "required": [
+          "time",
+          "battle_time",
+          "wave",
+          "pressure",
+          "totals"
+        ],
+        "properties": {
+          "time": {
+            "type": "number",
+            "minimum": 0
+          },
+          "battle_time": {
+            "type": "number",
+            "minimum": 0
+          },
+          "wave": {
+            "type": "number",
+            "minimum": 0
+          },
+          "pressure": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "totals": {
+            "$ref": "#/$defs/totals"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "balance_version": {
+      "type": "string",
+      "description": "production or explicit candidate revision; compare matching balance hashes"
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "totals": {
+      "type": "object",
+      "description": "\u751f\u547d\u3001\u76fe\u3001\u673a\u5236\u548c\u8f85\u52a9\u4fdd\u7559\u539f\u59cb\u91cf\uff1b\u4e0d\u8981\u76f4\u63a5\u76f8\u52a0\u5f53\u4f5c\u56fa\u6709\u5f3a\u5ea6\u3002",
+      "properties": {
+        "life": {
+          "type": "number",
+          "minimum": 0
+        },
+        "shield": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mechanic": {
+          "type": "number",
+          "minimum": 0
+        },
+        "amplification_estimate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "healing_prevented": {
+          "type": "number",
+          "minimum": 0
+        },
+        "healing_effective": {
+          "type": "number",
+          "minimum": 0
+        },
+        "healing_requested": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tanked": {
+          "type": "number",
+          "minimum": 0
+        },
+        "blocked": {
+          "type": "number",
+          "minimum": 0
+        },
+        "guard_cost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "control_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "corn_produced": {
+          "type": "number",
+          "minimum": 0
+        },
+        "kills": {
+          "type": "number",
+          "minimum": 0
+        },
+        "hits": {
+          "type": "number",
+          "minimum": 0
+        },
+        "criticals": {
+          "type": "number",
+          "minimum": 0
+        },
+        "attributed_life": {
+          "type": "number",
+          "minimum": 0
+        },
+        "requested_damage": {
+          "type": "number",
+          "minimum": 0
+        },
+        "overkill": {
+          "type": "number",
+          "minimum": 0
+        },
+        "periodic_damage": {
+          "type": "number",
+          "minimum": 0
+        },
+        "damage_by_style": {
+          "type": "object",
+          "description": "0\u666e\u901a\u30011\u5c04\u7ebf\u30012\u7206\u70b8\u30013\u6838\u7206\u30014\u6bd2\u30015\u8702\u540e\u30016\u53cd\u4f24\u30017\u53cd\u5f39\u30018\u5df1\u65b9\u53d7\u4f24",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "life",
+        "shield",
+        "mechanic",
+        "amplification_estimate",
+        "healing_prevented",
+        "healing_effective",
+        "healing_requested",
+        "tanked",
+        "blocked",
+        "guard_cost",
+        "control_seconds",
+        "corn_produced",
+        "kills",
+        "hits",
+        "criticals",
+        "attributed_life",
+        "requested_damage",
+        "overkill",
+        "periodic_damage"
+      ],
+      "additionalProperties": true
+    },
+    "tower": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "tier",
+        "branch",
+        "invested",
+        "alive",
+        "totals"
+      ],
+      "properties": {
+        "id": {
+          "type": "number",
+          "minimum": 0
+        },
+        "kind": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "branch": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "invested": {
+          "type": "number",
+          "minimum": 0
+        },
+        "alive": {
+          "type": "boolean"
+        },
+        "sold": {
+          "type": "boolean"
+        },
+        "totals": {
+          "$ref": "#/$defs/totals"
+        }
+      },
+      "additionalProperties": true
+    },
+    "stage": {
+      "type": "object",
+      "required": [
+        "action",
+        "source",
+        "kind",
+        "tier",
+        "branch",
+        "invested",
+        "time",
+        "battle_time",
+        "wave",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "build",
+            "upgrade",
+            "specialize",
+            "evolve",
+            "sell"
+          ]
+        },
+        "source": {
+          "type": "number",
+          "minimum": 0
+        },
+        "kind": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tier": {
+          "type": "number",
+          "minimum": 0
+        },
+        "branch": {
+          "type": "number",
+          "minimum": 0
+        },
+        "invested": {
+          "type": "number",
+          "minimum": 0
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0
+        },
+        "battle_time": {
+          "type": "number",
+          "minimum": 0
+        },
+        "wave": {
+          "type": "number",
+          "minimum": 0
+        },
+        "opening_wave": {
+          "type": "number",
+          "minimum": 0
+        },
+        "preparing": {
+          "type": "boolean"
+        },
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true
+    },
+    "event": {
+      "description": "events.jsonl\u6bcf\u884c\u4e00\u4e2a\u5bf9\u8c61\uff1b\u9010\u6b21\u4e8b\u4ef6\u53ef\u9009\uff0c\u4e0d\u5f71\u54cdrun.json\u6c47\u603b\u3002",
+      "type": "object",
+      "required": [
+        "type",
+        "source",
+        "wave",
+        "time",
+        "battle_time"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "source": {
+          "type": "number",
+          "minimum": 0
+        },
+        "wave": {
+          "type": "number",
+          "minimum": 0
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0
+        },
+        "battle_time": {
+          "type": "number",
+          "minimum": 0
+        },
+        "target": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "requested": {
+          "type": "number",
+          "minimum": 0
+        },
+        "life": {
+          "type": "number",
+          "minimum": 0
+        },
+        "shield": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mechanic": {
+          "type": "number",
+          "minimum": 0
+        },
+        "overkill": {
+          "type": "number",
+          "minimum": 0
+        },
+        "style": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "critical": {
+          "type": "boolean"
+        },
+        "periodic": {
+          "type": "boolean"
+        },
+        "amount": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

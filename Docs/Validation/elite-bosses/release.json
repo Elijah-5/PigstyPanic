@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "previous_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-elite-bosses-20261205-173923.app",
+  "packaged_checks": 28,
+  "all_bundle_files_match_tested_app": true,
+  "bundle_files": 454,
+  "saves_unchanged": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "5a233684de2e8d0615cf6fc7380e5752fd2e3ecf684e9d4afb080fc9599ef3b3",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "1cff76cbafcb79cd9e97d131e97e322338230247d7064604389d82ee9e614840",
+    "Saved/SaveGames/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72"
+  },
+  "boss_benchmark_scope": "local encounter; budget 3800 reset per boss; normal structures; no repairs; stops on boss body death; not full campaign",
+  "priest_natural_revive_or_weakness_observed": false,
+  "signature_verified": true,
+  "zip_created": false
+}

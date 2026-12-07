@@ -1,0 +1,25 @@
+{
+	"scenario": "escort-crowd",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": false,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 15,
+	"wave": 0,
+	"corn": 480,
+	"loadout": [],
+	"defeated": 0,
+	"sty_health": 10000000,
+	"checks": [
+		"level 15 gate 2: priest and 3 escorts advance with repeated real portal arrivals",
+		"3-escort crowd: portal arrivals clear their birth positions",
+		"escort crowd stays inside the original one-cell road",
+		"6-escort crowd: portal arrivals clear their birth positions",
+		"escort crowd stays inside the original one-cell road",
+		"10-escort crowd: portal arrivals clear their birth positions",
+		"escort crowd stays inside the original one-cell road"
+	],
+	"failures": [
+		"level 15 gate 2: priest and 6 escorts advance with repeated real portal arrivals",
+		"level 15 gate 2: priest and 10 escorts advance with repeated real portal arrivals"
+	]
+}

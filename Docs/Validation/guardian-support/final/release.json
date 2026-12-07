@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PigstyPanic.app",
+  "previous_app": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Build/PreviousApps/PigstyPanic-before-guardian-support-20261205-213406.app",
+  "checks": {
+    "packaged-guardian-rules-L7-A": 25,
+    "packaged-elite-rules-L7-A": 29,
+    "packaged-guardian-preview-L7-A": 3
+  },
+  "bundle_entries_match_tested_app": 454,
+  "signature_verified": true,
+  "save_hashes_unchanged": {
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot1.sav": "47b3833db3b927f040a6b2a3c7f2508ab99508c92a0540bee23c11fde7c43d1e",
+    "/Users/linjingyang/Library/Application Support/Epic/PigstyPanic/Saved/SaveGames/PigstyCampaign_Slot3.sav": "1cff76cbafcb79cd9e97d131e97e322338230247d7064604389d82ee9e614840",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Saved/SaveGames/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72",
+    "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/Content/SaveSeeds/PigstyCampaign.sav": "2e8a0306a52b83edecf040ed25c053846983be7d9538ed01f74ccc39fe2eeb72"
+  },
+  "screenshot_sha256": "fc3431973aa64a1438687b2808c1ee400b42458dc5e505873dd9f518657b31a9",
+  "guardian_triangles": 2800,
+  "guardian_allied_healing": {
+    "level4_range": 0.5,
+    "all_others": 0.25
+  },
+  "test_scope": "targeted rules and short staged support preview, not full campaign or balance acceptance",
+  "zip_created": false
+}

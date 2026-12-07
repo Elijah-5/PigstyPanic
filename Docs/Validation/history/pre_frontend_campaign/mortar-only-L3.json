@@ -1,0 +1,15 @@
+{
+	"scenario": "mortar-only",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 43.066352844238281,
+	"wave": 1,
+	"defeated": 2,
+	"sty_health": 0,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"two fixed first-tier mortars cannot solve the level alone"
+	],
+	"failures": []
+}

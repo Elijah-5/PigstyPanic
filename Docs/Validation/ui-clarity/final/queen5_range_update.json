@@ -1,0 +1,15 @@
+{
+  "old_targeting_cm": 1800.0,
+  "targeting_cm": 1600.0,
+  "finisher_radius_cm": 180,
+  "other_tier_five_stats_unchanged": true,
+  "preserved_stats": {
+    "interval": 1.7999999523162842,
+    "sting_dps": 10.780000686645508,
+    "targets": 2,
+    "health": 560.0,
+    "heal_cut": 0.75,
+    "vulnerability": 0.4000000059604645
+  },
+  "model_and_material_bindings_replaced": false
+}

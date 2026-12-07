@@ -1,0 +1,33 @@
+{
+  "levels": [
+    {
+      "tier": "tier_two",
+      "cover_cm": 700.0,
+      "cooldown": 1.2000000476837158
+    },
+    {
+      "tier": "branch_a",
+      "cover_cm": 850.0,
+      "cooldown": 0.800000011920929
+    },
+    {
+      "tier": "branch_b",
+      "cover_cm": 700.0,
+      "cooldown": 0.800000011920929
+    },
+    {
+      "tier": "tier_four_a",
+      "cover_cm": 1000.0,
+      "cooldown": 0.0
+    },
+    {
+      "tier": "tier_four",
+      "cover_cm": 800.0,
+      "cooldown": 0.0
+    }
+  ],
+  "icon": "/Game/Pigsty/UI/Scarecrow.Scarecrow",
+  "icon_source": "/Users/linjingyang/Get ready for UIUC/26Fall Course/CS415/pigsty/SourceArt/UI/Scarecrow.png",
+  "icon_saved": true,
+  "only_guardian_cover_and_cooldown_updated": true
+}

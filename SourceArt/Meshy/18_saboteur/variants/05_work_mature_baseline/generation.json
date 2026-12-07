@@ -1,0 +1,14 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "date": "2026-12-05",
+  "source_image": "/Users/linjingyang/.codex/generated_images/01a24364-edbf-7c41-b4d9-f26504a28b22/exec-26d38732-7fbc-45d8-977d-0ff65178dc52.png",
+  "edit_target": "../02_work_shorts/main.png",
+  "image": "main.png",
+  "prompt": "prompt.txt",
+  "width": 1024,
+  "height": 1536,
+  "sha256": "cb34332a1a6f57ebe6e12027403a2149c5839079fe42524069721379b594628b",
+  "aspect_ratio_preserved": true,
+  "status": "work-shorts style baseline; underwear pouch change not completed",
+  "runtime_imported": false
+}

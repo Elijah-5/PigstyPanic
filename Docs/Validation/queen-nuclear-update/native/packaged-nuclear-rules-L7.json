@@ -1,0 +1,30 @@
+{
+	"scenario": "nuclear-rules",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 0.30000001192092896,
+	"level": 7,
+	"wave": 1,
+	"corn": 9395,
+	"loadout": [
+		{
+			"kind": 3,
+			"tier": 4,
+			"branch": 1,
+			"invested": 605
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"only the Heavy specialty evolves through the real interface for 280 corn",
+		"25-percent nuclear shells retain normal Heavy damage and interval; Scatter has no fourth tier",
+		"the tower rolls nuclear ammunition per shot rather than firing every shell as nuclear",
+		"a real nuclear projectile lands as the supplied warhead without applying ordinary impact damage",
+		"the 2.5-second fuse freezes on pause and starts with only the central blast",
+		"outward waves deal 100 / 50 / 25 percent once per enemy and do not hit outside seven meters",
+		"nuclear blasts do not damage friendly defenses or the pigsty",
+		"nuclear damage consumes the same finite shared shield through the common splash-damage entry"
+	],
+	"failures": []
+}

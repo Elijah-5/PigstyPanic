@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.uasset binary
+*.umap binary
+*.sav binary
+*.png binary
+*.wav binary

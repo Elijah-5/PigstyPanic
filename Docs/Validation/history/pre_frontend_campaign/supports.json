@@ -1,0 +1,31 @@
+{
+	"scenario": "supports",
+	"engine": "5.2.1-26001984+++UE5+Release-5.2",
+	"passed": true,
+	"simulated_seconds": 11.007480621337891,
+	"level": 1,
+	"wave": 1,
+	"corn": 2005,
+	"loadout": [
+		{
+			"kind": 4,
+			"tier": 1,
+			"branch": 0,
+			"invested": 85
+		},
+		{
+			"kind": 5,
+			"tier": 1,
+			"branch": 0,
+			"invested": 110
+		}
+	],
+	"defeated": 0,
+	"sty_health": 400,
+	"checks": [
+		"six-role campaign balance validates",
+		"native campaign UI exists",
+		"campaign feature capture requested"
+	],
+	"failures": []
+}

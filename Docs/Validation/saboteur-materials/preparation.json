@@ -1,0 +1,26 @@
+{
+  "original_triangles": 6264,
+  "prepared_triangles": 6264,
+  "added_sweat_triangles": 0,
+  "material_slots": 1,
+  "original_vertices_unchanged": true,
+  "original_uvs_unchanged": true,
+  "original_uv_sha256": "c88329e72f2ce27a447dab9e192392f7e58bfdfa9e5f1f805e8c29bafda7cc87",
+  "heat_colored_loops": 377,
+  "vertex_color_layers": 1,
+  "sweat": [],
+  "blush_tint": {
+    "green_reduction": 0.26,
+    "blue_reduction": 0.1
+  },
+  "source_rigged": false,
+  "repair_uv_pixel_bounds_top_left": [
+    966,
+    482,
+    1086,
+    586
+  ],
+  "repair_feather_pixels": 4,
+  "ai_repair_is_local_only": true,
+  "original_source_retained": true
+}
